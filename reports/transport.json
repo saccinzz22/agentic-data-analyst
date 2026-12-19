@@ -1,0 +1,891 @@
+{
+  "summary": {
+    "n": 32,
+    "correct": 32,
+    "answerable": 24,
+    "executed": 24,
+    "numeric_correct": 24,
+    "tool_matches": 32,
+    "recovered": 3,
+    "recoverable": 3,
+    "mean_ms": 2.215
+  },
+  "rows": [
+    {
+      "question": "What is the total cost?",
+      "expected": [
+        [
+          138853
+        ]
+      ],
+      "actual": [
+        [
+          138853.0
+        ]
+      ],
+      "tool": "sum",
+      "target": "sum",
+      "correct": true,
+      "executed": true,
+      "retry_case": false,
+      "retried": false,
+      "ms": 3.418
+    },
+    {
+      "question": "Mean distance",
+      "expected": [
+        [
+          421.44363636363636
+        ]
+      ],
+      "actual": [
+        [
+          421.443636
+        ]
+      ],
+      "tool": "mean",
+      "target": "mean",
+      "correct": true,
+      "executed": true,
+      "retry_case": false,
+      "retried": false,
+      "ms": 0.844
+    },
+    {
+      "question": "Show maximum duration",
+      "expected": [
+        [
+          300
+        ]
+      ],
+      "actual": [
+        [
+          300.0
+        ]
+      ],
+      "tool": "max",
+      "target": "max",
+      "correct": true,
+      "executed": true,
+      "retry_case": false,
+      "retried": false,
+      "ms": 0.709
+    },
+    {
+      "question": "Minimum cost",
+      "expected": [
+        [
+          5
+        ]
+      ],
+      "actual": [
+        [
+          5.0
+        ]
+      ],
+      "tool": "min",
+      "target": "min",
+      "correct": true,
+      "executed": true,
+      "retry_case": false,
+      "retried": false,
+      "ms": 0.682
+    },
+    {
+      "question": "Median distance",
+      "expected": [
+        [
+          410
+        ]
+      ],
+      "actual": [
+        [
+          410.0
+        ]
+      ],
+      "tool": "median",
+      "target": "median",
+      "correct": true,
+      "executed": true,
+      "retry_case": false,
+      "retried": false,
+      "ms": 0.759
+    },
+    {
+      "question": "Standard deviation of duration",
+      "expected": [
+        [
+          86.32315360343637
+        ]
+      ],
+      "actual": [
+        [
+          86.323154
+        ]
+      ],
+      "tool": "std",
+      "target": "std",
+      "correct": true,
+      "executed": true,
+      "retry_case": false,
+      "retried": false,
+      "ms": 0.894
+    },
+    {
+      "question": "How many trips?",
+      "expected": [
+        [
+          275
+        ]
+      ],
+      "actual": [
+        [
+          275.0
+        ]
+      ],
+      "tool": "count",
+      "target": "count",
+      "correct": true,
+      "executed": true,
+      "retry_case": false,
+      "retried": false,
+      "ms": 0.929
+    },
+    {
+      "question": "Show column carrier",
+      "expected": [
+        [
+          "Road"
+        ],
+        [
+          "Rail"
+        ],
+        [
+          "Sea"
+        ],
+        [
+          "Rail"
+        ],
+        [
+          "Road"
+        ],
+        [
+          "Road"
+        ],
+        [
+          "Sea"
+        ],
+        [
+          "Sea"
+        ],
+        [
+          "Sea"
+        ],
+        [
+          "Road"
+        ]
+      ],
+      "actual": [
+        [
+          "Road"
+        ],
+        [
+          "Rail"
+        ],
+        [
+          "Sea"
+        ],
+        [
+          "Rail"
+        ],
+        [
+          "Road"
+        ],
+        [
+          "Road"
+        ],
+        [
+          "Sea"
+        ],
+        [
+          "Sea"
+        ],
+        [
+          "Sea"
+        ],
+        [
+          "Road"
+        ]
+      ],
+      "tool": "preview",
+      "target": "preview",
+      "correct": true,
+      "executed": true,
+      "retry_case": false,
+      "retried": false,
+      "ms": 1.066
+    },
+    {
+      "question": "List columns with blanks",
+      "expected": [
+        [
+          "date",
+          0
+        ],
+        [
+          "depot",
+          0
+        ],
+        [
+          "carrier",
+          0
+        ],
+        [
+          "distance",
+          0
+        ],
+        [
+          "duration",
+          0
+        ],
+        [
+          "cost",
+          0
+        ],
+        [
+          "rating",
+          22
+        ]
+      ],
+      "actual": [
+        [
+          "date",
+          0
+        ],
+        [
+          "depot",
+          0
+        ],
+        [
+          "carrier",
+          0
+        ],
+        [
+          "distance",
+          0
+        ],
+        [
+          "duration",
+          0
+        ],
+        [
+          "cost",
+          0
+        ],
+        [
+          "rating",
+          22
+        ]
+      ],
+      "tool": "missing",
+      "target": "missing",
+      "correct": true,
+      "executed": true,
+      "retry_case": false,
+      "retried": false,
+      "ms": 0.797
+    },
+    {
+      "question": "Number of trips per depot",
+      "expected": [
+        [
+          "Hill",
+          101
+        ],
+        [
+          "Port",
+          88
+        ],
+        [
+          "Bay",
+          86
+        ]
+      ],
+      "actual": [
+        [
+          "Hill",
+          101
+        ],
+        [
+          "Port",
+          88
+        ],
+        [
+          "Bay",
+          86
+        ]
+      ],
+      "tool": "count",
+      "target": "count",
+      "correct": true,
+      "executed": true,
+      "retry_case": false,
+      "retried": false,
+      "ms": 1.424
+    },
+    {
+      "question": "Total cost across carriers",
+      "expected": [
+        [
+          "Sea",
+          57912
+        ],
+        [
+          "Road",
+          51266
+        ],
+        [
+          "Rail",
+          29675
+        ]
+      ],
+      "actual": [
+        [
+          "Sea",
+          57912
+        ],
+        [
+          "Road",
+          51266
+        ],
+        [
+          "Rail",
+          29675
+        ]
+      ],
+      "tool": "sum",
+      "target": "sum",
+      "correct": true,
+      "executed": true,
+      "retry_case": false,
+      "retried": false,
+      "ms": 1.171
+    },
+    {
+      "question": "Average duration by depot",
+      "expected": [
+        [
+          "Hill",
+          166.9108910891089
+        ],
+        [
+          "Bay",
+          155.6046511627907
+        ],
+        [
+          "Port",
+          155.35227272727272
+        ]
+      ],
+      "actual": [
+        [
+          "Hill",
+          166.910891
+        ],
+        [
+          "Bay",
+          155.604651
+        ],
+        [
+          "Port",
+          155.352273
+        ]
+      ],
+      "tool": "mean",
+      "target": "mean",
+      "correct": true,
+      "executed": true,
+      "retry_case": false,
+      "retried": false,
+      "ms": 1.108
+    },
+    {
+      "question": "Top 2 carriers by distance",
+      "expected": [
+        [
+          "Sea",
+          46277
+        ],
+        [
+          "Road",
+          41501
+        ]
+      ],
+      "actual": [
+        [
+          "Sea",
+          46277
+        ],
+        [
+          "Road",
+          41501
+        ]
+      ],
+      "tool": "sum",
+      "target": "sum",
+      "correct": true,
+      "executed": true,
+      "retry_case": false,
+      "retried": false,
+      "ms": 1.062
+    },
+    {
+      "question": "Bottom 2 depots by cost",
+      "expected": [
+        [
+          "Bay",
+          39930
+        ],
+        [
+          "Port",
+          45604
+        ]
+      ],
+      "actual": [
+        [
+          "Bay",
+          39930
+        ],
+        [
+          "Port",
+          45604
+        ]
+      ],
+      "tool": "sum",
+      "target": "sum",
+      "correct": true,
+      "executed": true,
+      "retry_case": false,
+      "retried": false,
+      "ms": 1.006
+    },
+    {
+      "question": "Which carrier has the lowest average cost?",
+      "expected": [
+        [
+          "Rail",
+          430.07246376811594
+        ]
+      ],
+      "actual": [
+        [
+          "Rail",
+          430.072464
+        ]
+      ],
+      "tool": "mean",
+      "target": "mean",
+      "correct": true,
+      "executed": true,
+      "retry_case": false,
+      "retried": false,
+      "ms": 1.023
+    },
+    {
+      "question": "Monthly cost trend",
+      "expected": [
+        [
+          "2026-01",
+          23313
+        ],
+        [
+          "2026-02",
+          22488
+        ],
+        [
+          "2026-03",
+          22351
+        ],
+        [
+          "2026-04",
+          25660
+        ],
+        [
+          "2026-05",
+          22207
+        ],
+        [
+          "2026-06",
+          22834
+        ]
+      ],
+      "actual": [
+        [
+          "2026-01",
+          23313
+        ],
+        [
+          "2026-02",
+          22488
+        ],
+        [
+          "2026-03",
+          22351
+        ],
+        [
+          "2026-04",
+          25660
+        ],
+        [
+          "2026-05",
+          22207
+        ],
+        [
+          "2026-06",
+          22834
+        ]
+      ],
+      "tool": "sum",
+      "target": "sum",
+      "correct": true,
+      "executed": true,
+      "retry_case": false,
+      "retried": false,
+      "ms": 18.533
+    },
+    {
+      "question": "Monthly mean distance for carrier = Rail",
+      "expected": [
+        [
+          "2026-01",
+          401.1
+        ],
+        [
+          "2026-02",
+          497.84615384615387
+        ],
+        [
+          "2026-03",
+          485.9166666666667
+        ],
+        [
+          "2026-04",
+          273.7
+        ],
+        [
+          "2026-05",
+          426.27272727272725
+        ],
+        [
+          "2026-06",
+          336.84615384615387
+        ]
+      ],
+      "actual": [
+        [
+          "2026-01",
+          401.1
+        ],
+        [
+          "2026-02",
+          497.846154
+        ],
+        [
+          "2026-03",
+          485.916667
+        ],
+        [
+          "2026-04",
+          273.7
+        ],
+        [
+          "2026-05",
+          426.272727
+        ],
+        [
+          "2026-06",
+          336.846154
+        ]
+      ],
+      "tool": "mean",
+      "target": "mean",
+      "correct": true,
+      "executed": true,
+      "retry_case": false,
+      "retried": false,
+      "ms": 6.371
+    },
+    {
+      "question": "Total distance by depot where carrier = Road",
+      "expected": [
+        [
+          "Hill",
+          15699
+        ],
+        [
+          "Bay",
+          14327
+        ],
+        [
+          "Port",
+          11475
+        ]
+      ],
+      "actual": [
+        [
+          "Hill",
+          15699
+        ],
+        [
+          "Bay",
+          14327
+        ],
+        [
+          "Port",
+          11475
+        ]
+      ],
+      "tool": "sum",
+      "target": "sum",
+      "correct": true,
+      "executed": true,
+      "retry_case": false,
+      "retried": false,
+      "ms": 1.377
+    },
+    {
+      "question": "Average cost in Port",
+      "expected": [
+        [
+          518.2272727272727
+        ]
+      ],
+      "actual": [
+        [
+          518.227273
+        ]
+      ],
+      "tool": "mean",
+      "target": "mean",
+      "correct": true,
+      "executed": true,
+      "retry_case": false,
+      "retried": false,
+      "ms": 1.678
+    },
+    {
+      "question": "Number of trips for depot = Bay",
+      "expected": [
+        [
+          86
+        ]
+      ],
+      "actual": [
+        [
+          86.0
+        ]
+      ],
+      "tool": "count",
+      "target": "count",
+      "correct": true,
+      "executed": true,
+      "retry_case": false,
+      "retried": false,
+      "ms": 0.871
+    },
+    {
+      "question": "Cost growth by depot",
+      "expected": [
+        [
+          "Bay",
+          3262
+        ],
+        [
+          "Port",
+          -231
+        ],
+        [
+          "Hill",
+          -3510
+        ]
+      ],
+      "actual": [
+        [
+          "Bay",
+          3262
+        ],
+        [
+          "Port",
+          -231
+        ],
+        [
+          "Hill",
+          -3510
+        ]
+      ],
+      "tool": "growth",
+      "target": "growth",
+      "correct": true,
+      "executed": true,
+      "retry_case": false,
+      "retried": false,
+      "ms": 17.463
+    },
+    {
+      "question": "Avrage duration",
+      "expected": [
+        [
+          159.67636363636365
+        ]
+      ],
+      "actual": [
+        [
+          159.676364
+        ]
+      ],
+      "tool": "mean",
+      "target": "mean",
+      "correct": true,
+      "executed": true,
+      "retry_case": true,
+      "retried": true,
+      "ms": 0.984
+    },
+    {
+      "question": "Totla distance",
+      "expected": [
+        [
+          115897
+        ]
+      ],
+      "actual": [
+        [
+          115897.0
+        ]
+      ],
+      "tool": "sum",
+      "target": "sum",
+      "correct": true,
+      "executed": true,
+      "retry_case": true,
+      "retried": true,
+      "ms": 0.822
+    },
+    {
+      "question": "Avrage cost for Rail",
+      "expected": [
+        [
+          430.07246376811594
+        ]
+      ],
+      "actual": [
+        [
+          430.072464
+        ]
+      ],
+      "tool": "mean",
+      "target": "mean",
+      "correct": true,
+      "executed": true,
+      "retry_case": true,
+      "retried": true,
+      "ms": 1.779
+    },
+    {
+      "question": "Estimate demand next year",
+      "expected": [],
+      "actual": [],
+      "tool": "clarify",
+      "target": "clarify",
+      "correct": true,
+      "executed": false,
+      "retry_case": false,
+      "retried": false,
+      "ms": 0.447
+    },
+    {
+      "question": "Find average profit",
+      "expected": [],
+      "actual": [],
+      "tool": "clarify",
+      "target": "clarify",
+      "correct": true,
+      "executed": false,
+      "retry_case": false,
+      "retried": false,
+      "ms": 0.498
+    },
+    {
+      "question": "Which depot is doing well?",
+      "expected": [],
+      "actual": [],
+      "tool": "clarify",
+      "target": "clarify",
+      "correct": true,
+      "executed": false,
+      "retry_case": false,
+      "retried": false,
+      "ms": 0.496
+    },
+    {
+      "question": "Average cost and distance",
+      "expected": [],
+      "actual": [],
+      "tool": "clarify",
+      "target": "clarify",
+      "correct": true,
+      "executed": false,
+      "retry_case": false,
+      "retried": false,
+      "ms": 0.48
+    },
+    {
+      "question": "Total cost for carrier = Air",
+      "expected": [],
+      "actual": [],
+      "tool": "clarify",
+      "target": "clarify",
+      "correct": true,
+      "executed": false,
+      "retry_case": false,
+      "retried": false,
+      "ms": 0.807
+    },
+    {
+      "question": "Import a file and run a script",
+      "expected": [],
+      "actual": [],
+      "tool": "clarify",
+      "target": "clarify",
+      "correct": true,
+      "executed": false,
+      "retry_case": false,
+      "retried": false,
+      "ms": 0.421
+    },
+    {
+      "question": "Count unique depots",
+      "expected": [],
+      "actual": [],
+      "tool": "clarify",
+      "target": "clarify",
+      "correct": true,
+      "executed": false,
+      "retry_case": false,
+      "retried": false,
+      "ms": 0.479
+    },
+    {
+      "question": "Show cost above 200",
+      "expected": [],
+      "actual": [],
+      "tool": "clarify",
+      "target": "clarify",
+      "correct": true,
+      "executed": false,
+      "retry_case": false,
+      "retried": false,
+      "ms": 0.479
+    }
+  ]
+}

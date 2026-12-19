@@ -33,7 +33,7 @@ flowchart LR
 
 [First run](reports/first-workspace.json) · [Regression run](reports/workspace.json) · [Evaluation script](evaluate_workspace.py)
 
-The local planner matched **41/42** authored cases initially. “Bottom 2 regions by revenue” exposed an ambiguity between a grouping column and a measure. After fixing grouping precedence the same suite matched **42/42**, including **33/33** executed and numerically correct analyses, nine expected clarifications and **4/4** recoverable spelling cases. Mean local runtime was **2.15 ms** excluding network, chart rendering and Gemini. SQLite and Python statistics supplied independent references. This regression suite measures known cases. A new holdout with unfamiliar schemas is needed to estimate generalization.
+The local planner matched **41/42** authored cases initially. “Bottom 2 regions by revenue” exposed an ambiguity between a grouping column and a measure. After fixing grouping precedence the same suite matched **42/42**, including **33/33** executed and numerically correct analyses, nine expected clarifications and **4/4** recoverable spelling cases. Mean local runtime was **2.15 ms** excluding network, chart rendering and Gemini. SQLite and Python statistics supplied independent references. This regression suite measures known cases. A separate [transport evaluation](reports/transport.json) uses 275 new synthetic trips, seed 2026 and [32 fresh questions](evaluate_holdout.py) written after freezing the planner at eb976a3. The first run matched 32/32 decisions, 24/24 executed calculations and 3/3 designated spelling recoveries. Eight cases required clarification. Mean local planner and execution time was 2.215 ms. The references use the same tolerances as the first suite (absolute 1e-5, relative 1e-7). Both suites are author-designed and exclude multi-turn accuracy and cloud planning. Results do not predict performance on arbitrary files.
 
 ## Run locally
 
@@ -44,6 +44,7 @@ uv venv .demo --python 3.12
 uv pip install --python .demo/bin/python -r requirements-demo.txt pytest
 .demo/bin/python -m pytest -q tests/test_workspace.py
 .demo/bin/python evaluate_workspace.py
+.demo/bin/python evaluate_holdout.py
 (cd web && npm ci && npm run build)
 .demo/bin/python -m uvicorn demo:app --port 8000
 ```
