@@ -4,7 +4,7 @@
 
 The free service sleeps when idle. Allow about a minute for the first request.
 
-A question like “Which product generated the highest revenue?” requires choosing the measure, grouping the rows, sorting the totals and checking the result. Pivot turns that question into a typed plan and runs it against a small CSV. Try **Online sales**, **Compare revenue across categories**, then **Now by region**. Inspect Analysis steps, switch between chart and table, export JSON or reset the session.
+A question like “Which product generated the highest revenue?” requires choosing the measure, grouping the rows, sorting the totals and checking the result. Pivot turns that question into a typed plan and runs it against a small CSV. Try **Online sales**, **Compare total revenue across categories**, then **Now by region**. Inspect Analysis steps, switch between chart and table, export JSON or reset the session.
 
 ![Sales categories and their computed revenue](docs/dashboard.png)
 

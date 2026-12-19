@@ -10,7 +10,7 @@ SAMPLES = {
         "Which product generated the highest revenue?",
         "Show monthly sales trends",
         "Which region has the highest average order value?",
-        "Compare revenue across categories",
+        "Compare total revenue across categories",
         "Which category experienced the largest growth?",
         "Show the top five customers by total spending",
     ],

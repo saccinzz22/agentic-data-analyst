@@ -136,3 +136,16 @@ def test_cloud_proposal_is_only_a_plan(monkeypatch):
     r = analyse(sample("sales"), "Total revenue by category", cloud=True)
     assert "Gemini tool proposal" in r["steps"]
     assert r["rows"][0] == {"category": "Tech", "sum revenue": 111165}
+
+
+def test_explicit_aggregation_wins(monkeypatch):
+    from workspace import agent
+
+    monkeypatch.setattr(
+        agent,
+        "proposal",
+        lambda state: agent.Plan(operation="mean", metric="revenue", group="category"),
+    )
+    result = analyse(sample("sales"), "Compare total revenue across categories", cloud=True)
+    assert result["rows"][0]["sum revenue"] == 111165
+    assert "Conflicting aggregation in cloud plan" in result["steps"]
