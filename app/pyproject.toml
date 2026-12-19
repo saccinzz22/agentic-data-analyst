@@ -1,0 +1,17 @@
+[project]
+name = "olist-local-app"
+version = "0.1.0"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "olist-bi-analyst",
+    "fastapi>=0.115,<1",
+    "uvicorn>=0.34,<1",
+    "streamlit>=1.47,<2",
+    "httpx>=0.27,<1",
+]
+
+[tool.uv.sources]
+olist-bi-analyst = {path = "..", editable = true}
+
+[dependency-groups]
+dev = ["pytest>=8,<10","ruff>=0.11,<1"]

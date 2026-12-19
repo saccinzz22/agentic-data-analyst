@@ -1,0 +1,182 @@
+[
+  [
+    "H01",
+    "easy",
+    "Count sellers based in MG."
+  ],
+  [
+    "H02",
+    "easy",
+    "How many orders in July 2018 were missing a carrier timestamp?"
+  ],
+  [
+    "H03",
+    "easy",
+    "What was the maximum payment value on a single payment record during 2017?"
+  ],
+  [
+    "H04",
+    "easy",
+    "How many reviews with a rating of 5 were linked to delivered orders in Q1 2018?"
+  ],
+  [
+    "H05",
+    "easy",
+    "How much did buyers pay in July 2018, across all payment records?"
+  ],
+  [
+    "H06",
+    "easy",
+    "Count the orders in BA in Q2 2017 across all statuses."
+  ],
+  [
+    "H07",
+    "easy",
+    "What was average order value in PR during Q1 2018?"
+  ],
+  [
+    "H08",
+    "easy",
+    "How many orders placed in Q2 2017 were invoiced?"
+  ],
+  [
+    "H09",
+    "easy",
+    "Give me total freight on all shipped orders."
+  ],
+  [
+    "H10",
+    "easy",
+    "Number of distinct products sold on delivered orders in Q4 2017?"
+  ],
+  [
+    "H11",
+    "easy",
+    "How many unique buyers in GO placed orders in 2017?"
+  ],
+  [
+    "H12",
+    "easy",
+    "How many products in the catalog have no category name?"
+  ],
+  [
+    "H13",
+    "intermediate",
+    "Show order counts by status in November 2017 from highest to lowest. Use alphabetical tie breaks."
+  ],
+  [
+    "H14",
+    "intermediate",
+    "Top 6 customer cities by item revenue in Q2 2017. Return city and BRL, highest first."
+  ],
+  [
+    "H15",
+    "intermediate",
+    "For July 2018, give delivered item sales by day of week. ISO weekday number then BRL, Monday first."
+  ],
+  [
+    "H16",
+    "intermediate",
+    "Monthly freight on delivered orders from January through March 2017. Return YYYY-MM and BRL in chronological order."
+  ],
+  [
+    "H17",
+    "intermediate",
+    "Break down total payments by payment type in Q1 2018. Highest amount first, ties by type."
+  ],
+  [
+    "H18",
+    "intermediate",
+    "Which three customer states had the lowest cancellation rate in 2017? Show state and percentage, lowest rate first, ties by state."
+  ],
+  [
+    "H19",
+    "intermediate",
+    "Top 4 named categories by total freight for delivered orders in Q2 2017. Category and freight descending."
+  ],
+  [
+    "H20",
+    "intermediate",
+    "Show the monthly number of orders for 2017 in RJ. Return YYYY-MM and count, earliest first."
+  ],
+  [
+    "H21",
+    "intermediate",
+    "What was the late delivery rate in SP for Q1 2018? Use only delivered orders with known dates and return percent."
+  ],
+  [
+    "H22",
+    "intermediate",
+    "Which 4 sellers have the most distinct delivered orders in July 2018? Return seller ID and order count, descending then seller ID ascending."
+  ],
+  [
+    "H23",
+    "intermediate",
+    "Give monthly mean review score across review records on orders purchased during Q2 2017, YYYY-MM then score in date order."
+  ],
+  [
+    "H24",
+    "intermediate",
+    "For each payment type, give the average number of installments per payment record in 2017. Type then average, descending by average."
+  ],
+  [
+    "H25",
+    "advanced",
+    "How many delivered orders in 2017 had at least 3 distinct products?"
+  ],
+  [
+    "H26",
+    "advanced",
+    "In Q2 2017, how many delivered orders had multiple payment types?"
+  ],
+  [
+    "H27",
+    "advanced",
+    "What was the average order value for orders with multiple sellers in Q1 2018?"
+  ],
+  [
+    "H28",
+    "advanced",
+    "What percentage of delivered item sales in July 2018 was accounted for by the top 7 sellers?"
+  ],
+  [
+    "H29",
+    "advanced",
+    "Calculate the Pearson correlation between delivery time in days and order-level mean review score for delivered orders in Q1 2018."
+  ],
+  [
+    "H30",
+    "advanced",
+    "Month-over-month growth rate of item revenue from October through December 2017. Use September as the base. Give YYYY-MM and percentage in date order."
+  ],
+  [
+    "H31",
+    "advanced",
+    "For the February 2017 delivered customer cohort, what was retention in June 2017 as a percentage?"
+  ],
+  [
+    "H32",
+    "advanced",
+    "Which 3 sellers had the highest late delivery rates among those with at least 50 distinct delivered orders with dates known in 2017? Seller and percentage, highest first, ties by seller."
+  ],
+  [
+    "H33",
+    "advanced",
+    "Top 3 named categories by percentage growth of delivered item sales between March 2017 and March 2018. Require positive revenue in both. Category name and rate, highest first."
+  ],
+  [
+    "H34",
+    "advanced",
+    "How many sellers reached at least 65 distinct delivered orders during Q1 2018?"
+  ],
+  [
+    "H35",
+    "advanced",
+    "How many people placed delivered orders in both Q1 and Q2 of 2017?"
+  ],
+  [
+    "H36",
+    "advanced",
+    "For delivered orders in Q2 2017, how many have an absolute difference above BRL 2 between payments and total item prices plus freight? Include orders with both facts."
+  ]
+]

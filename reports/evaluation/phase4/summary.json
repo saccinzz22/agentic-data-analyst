@@ -1,0 +1,814 @@
+{
+  "development": {
+    "direct": {
+      "n": 26,
+      "correct": 6,
+      "accuracy_pct": 23.08,
+      "wilson95_pct": [
+        11.03,
+        42.05
+      ],
+      "executed": 9,
+      "execution_pct": 34.62,
+      "difficulty": {
+        "advanced": {
+          "n": 8,
+          "correct": 0,
+          "accuracy_pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            32.44
+          ],
+          "executed": 0,
+          "execution_pct": 0.0
+        },
+        "easy": {
+          "n": 8,
+          "correct": 4,
+          "accuracy_pct": 50.0,
+          "wilson95_pct": [
+            21.52,
+            78.48
+          ],
+          "executed": 6,
+          "execution_pct": 75.0
+        },
+        "intermediate": {
+          "n": 10,
+          "correct": 2,
+          "accuracy_pct": 20.0,
+          "wilson95_pct": [
+            5.67,
+            50.98
+          ],
+          "executed": 3,
+          "execution_pct": 30.0
+        }
+      },
+      "status": {
+        "correct": 6,
+        "mismatch": 3,
+        "database_error": 15,
+        "rejected": 2
+      },
+      "usage": {
+        "calls": 26,
+        "input_tokens": 25456,
+        "output_tokens": 3901,
+        "missing_usage": 0,
+        "estimated_usd": 0.0
+      },
+      "retries": 0,
+      "queries": 24,
+      "latency_ms": {
+        "mean": 18824.02,
+        "median": 14325.96,
+        "p95": 36145.24
+      }
+    },
+    "schema": {
+      "n": 26,
+      "correct": 11,
+      "accuracy_pct": 42.31,
+      "wilson95_pct": [
+        25.54,
+        61.05
+      ],
+      "executed": 15,
+      "execution_pct": 57.69,
+      "difficulty": {
+        "advanced": {
+          "n": 8,
+          "correct": 0,
+          "accuracy_pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            32.44
+          ],
+          "executed": 1,
+          "execution_pct": 12.5
+        },
+        "easy": {
+          "n": 8,
+          "correct": 7,
+          "accuracy_pct": 87.5,
+          "wilson95_pct": [
+            52.91,
+            97.76
+          ],
+          "executed": 8,
+          "execution_pct": 100.0
+        },
+        "intermediate": {
+          "n": 10,
+          "correct": 4,
+          "accuracy_pct": 40.0,
+          "wilson95_pct": [
+            16.82,
+            68.73
+          ],
+          "executed": 6,
+          "execution_pct": 60.0
+        }
+      },
+      "status": {
+        "correct": 11,
+        "mismatch": 4,
+        "rejected": 4,
+        "database_error": 7
+      },
+      "usage": {
+        "calls": 26,
+        "input_tokens": 10523,
+        "output_tokens": 3809,
+        "missing_usage": 0,
+        "estimated_usd": 0.0
+      },
+      "retries": 0,
+      "queries": 22,
+      "latency_ms": {
+        "mean": 22209.98,
+        "median": 18446.85,
+        "p95": 38303.98
+      }
+    },
+    "verified": {
+      "n": 26,
+      "correct": 26,
+      "accuracy_pct": 100.0,
+      "wilson95_pct": [
+        87.13,
+        100.0
+      ],
+      "executed": 26,
+      "execution_pct": 100.0,
+      "answered": 26,
+      "coverage_pct": 100.0,
+      "conditional_accuracy_pct": 100.0,
+      "wrong_answers": 0,
+      "withheld": 0,
+      "claims": 58,
+      "grounded": 58,
+      "grounded_pct": 100.0,
+      "difficulty": {
+        "advanced": {
+          "n": 8,
+          "correct": 8,
+          "accuracy_pct": 100.0,
+          "wilson95_pct": [
+            67.56,
+            100.0
+          ],
+          "executed": 8,
+          "execution_pct": 100.0,
+          "answered": 8,
+          "coverage_pct": 100.0,
+          "conditional_accuracy_pct": 100.0,
+          "wrong_answers": 0,
+          "withheld": 0,
+          "claims": 20,
+          "grounded": 20,
+          "grounded_pct": 100.0
+        },
+        "easy": {
+          "n": 8,
+          "correct": 8,
+          "accuracy_pct": 100.0,
+          "wilson95_pct": [
+            67.56,
+            100.0
+          ],
+          "executed": 8,
+          "execution_pct": 100.0,
+          "answered": 8,
+          "coverage_pct": 100.0,
+          "conditional_accuracy_pct": 100.0,
+          "wrong_answers": 0,
+          "withheld": 0,
+          "claims": 14,
+          "grounded": 14,
+          "grounded_pct": 100.0
+        },
+        "intermediate": {
+          "n": 10,
+          "correct": 10,
+          "accuracy_pct": 100.0,
+          "wilson95_pct": [
+            72.25,
+            100.0
+          ],
+          "executed": 10,
+          "execution_pct": 100.0,
+          "answered": 10,
+          "coverage_pct": 100.0,
+          "conditional_accuracy_pct": 100.0,
+          "wrong_answers": 0,
+          "withheld": 0,
+          "claims": 24,
+          "grounded": 24,
+          "grounded_pct": 100.0
+        }
+      },
+      "status": {
+        "verified": 26
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "missing_usage": 0,
+        "estimated_usd": 0
+      },
+      "retries": 0,
+      "queries": 26,
+      "latency_ms": {
+        "mean": 81.94,
+        "median": 73.11,
+        "p95": 182.1
+      }
+    }
+  },
+  "held_out": {
+    "verified": {
+      "n": 55,
+      "correct": 36,
+      "accuracy_pct": 65.45,
+      "wilson95_pct": [
+        52.25,
+        76.64
+      ],
+      "executed": 38,
+      "execution_pct": 69.09,
+      "answered": 38,
+      "coverage_pct": 69.09,
+      "conditional_accuracy_pct": 94.74,
+      "wrong_answers": 2,
+      "withheld": 17,
+      "claims": 97,
+      "grounded": 97,
+      "grounded_pct": 100.0,
+      "difficulty": {
+        "advanced": {
+          "n": 16,
+          "correct": 10,
+          "accuracy_pct": 62.5,
+          "wilson95_pct": [
+            38.64,
+            81.52
+          ],
+          "executed": 11,
+          "execution_pct": 68.75,
+          "answered": 11,
+          "coverage_pct": 68.75,
+          "conditional_accuracy_pct": 90.91,
+          "wrong_answers": 1,
+          "withheld": 5,
+          "claims": 30,
+          "grounded": 30,
+          "grounded_pct": 100.0
+        },
+        "easy": {
+          "n": 18,
+          "correct": 12,
+          "accuracy_pct": 66.67,
+          "wilson95_pct": [
+            43.75,
+            83.72
+          ],
+          "executed": 12,
+          "execution_pct": 66.67,
+          "answered": 12,
+          "coverage_pct": 66.67,
+          "conditional_accuracy_pct": 100.0,
+          "wrong_answers": 0,
+          "withheld": 6,
+          "claims": 12,
+          "grounded": 12,
+          "grounded_pct": 100.0
+        },
+        "intermediate": {
+          "n": 21,
+          "correct": 14,
+          "accuracy_pct": 66.67,
+          "wilson95_pct": [
+            45.37,
+            82.81
+          ],
+          "executed": 15,
+          "execution_pct": 71.43,
+          "answered": 15,
+          "coverage_pct": 71.43,
+          "conditional_accuracy_pct": 93.33,
+          "wrong_answers": 1,
+          "withheld": 6,
+          "claims": 55,
+          "grounded": 55,
+          "grounded_pct": 100.0
+        }
+      },
+      "status": {
+        "verified": 38,
+        "unverified": 17
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "missing_usage": 0,
+        "estimated_usd": 0
+      },
+      "retries": 0,
+      "queries": 38,
+      "latency_ms": {
+        "mean": 41.97,
+        "median": 34.0,
+        "p95": 121.19
+      }
+    }
+  },
+  "paired": {
+    "direct": {
+      "n": 12,
+      "correct": 3,
+      "accuracy_pct": 25.0,
+      "wilson95_pct": [
+        8.89,
+        53.23
+      ],
+      "executed": 7,
+      "execution_pct": 58.33,
+      "difficulty": {
+        "advanced": {
+          "n": 4,
+          "correct": 0,
+          "accuracy_pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            48.99
+          ],
+          "executed": 3,
+          "execution_pct": 75.0
+        },
+        "easy": {
+          "n": 4,
+          "correct": 3,
+          "accuracy_pct": 75.0,
+          "wilson95_pct": [
+            30.06,
+            95.44
+          ],
+          "executed": 3,
+          "execution_pct": 75.0
+        },
+        "intermediate": {
+          "n": 4,
+          "correct": 0,
+          "accuracy_pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            48.99
+          ],
+          "executed": 1,
+          "execution_pct": 25.0
+        }
+      },
+      "status": {
+        "correct": 3,
+        "database_error": 5,
+        "mismatch": 4
+      },
+      "usage": {
+        "calls": 12,
+        "input_tokens": 11742,
+        "output_tokens": 2025,
+        "missing_usage": 0,
+        "estimated_usd": 0.0
+      },
+      "retries": 0,
+      "queries": 12,
+      "latency_ms": {
+        "mean": 20871.66,
+        "median": 20255.4,
+        "p95": 33620.56
+      }
+    },
+    "schema": {
+      "n": 12,
+      "correct": 2,
+      "accuracy_pct": 16.67,
+      "wilson95_pct": [
+        4.7,
+        44.8
+      ],
+      "executed": 5,
+      "execution_pct": 41.67,
+      "difficulty": {
+        "advanced": {
+          "n": 4,
+          "correct": 0,
+          "accuracy_pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            48.99
+          ],
+          "executed": 0,
+          "execution_pct": 0.0
+        },
+        "easy": {
+          "n": 4,
+          "correct": 2,
+          "accuracy_pct": 50.0,
+          "wilson95_pct": [
+            15.0,
+            85.0
+          ],
+          "executed": 3,
+          "execution_pct": 75.0
+        },
+        "intermediate": {
+          "n": 4,
+          "correct": 0,
+          "accuracy_pct": 0.0,
+          "wilson95_pct": [
+            0.0,
+            48.99
+          ],
+          "executed": 2,
+          "execution_pct": 50.0
+        }
+      },
+      "status": {
+        "database_error": 7,
+        "correct": 2,
+        "mismatch": 3
+      },
+      "usage": {
+        "calls": 12,
+        "input_tokens": 5301,
+        "output_tokens": 1881,
+        "missing_usage": 0,
+        "estimated_usd": 0.0
+      },
+      "retries": 0,
+      "queries": 12,
+      "latency_ms": {
+        "mean": 24567.61,
+        "median": 24779.36,
+        "p95": 32270.12
+      }
+    },
+    "audit": {
+      "n": 12,
+      "correct": 6,
+      "accuracy_pct": 50.0,
+      "wilson95_pct": [
+        25.38,
+        74.62
+      ],
+      "executed": 7,
+      "execution_pct": 58.33,
+      "answered": 7,
+      "coverage_pct": 58.33,
+      "conditional_accuracy_pct": 85.71,
+      "wrong_answers": 1,
+      "withheld": 5,
+      "claims": 18,
+      "grounded": 18,
+      "grounded_pct": 100.0,
+      "difficulty": {
+        "advanced": {
+          "n": 4,
+          "correct": 2,
+          "accuracy_pct": 50.0,
+          "wilson95_pct": [
+            15.0,
+            85.0
+          ],
+          "executed": 3,
+          "execution_pct": 75.0,
+          "answered": 3,
+          "coverage_pct": 75.0,
+          "conditional_accuracy_pct": 66.67,
+          "wrong_answers": 1,
+          "withheld": 1,
+          "claims": 10,
+          "grounded": 10,
+          "grounded_pct": 100.0
+        },
+        "easy": {
+          "n": 4,
+          "correct": 2,
+          "accuracy_pct": 50.0,
+          "wilson95_pct": [
+            15.0,
+            85.0
+          ],
+          "executed": 2,
+          "execution_pct": 50.0,
+          "answered": 2,
+          "coverage_pct": 50.0,
+          "conditional_accuracy_pct": 100.0,
+          "wrong_answers": 0,
+          "withheld": 2,
+          "claims": 2,
+          "grounded": 2,
+          "grounded_pct": 100.0
+        },
+        "intermediate": {
+          "n": 4,
+          "correct": 2,
+          "accuracy_pct": 50.0,
+          "wilson95_pct": [
+            15.0,
+            85.0
+          ],
+          "executed": 2,
+          "execution_pct": 50.0,
+          "answered": 2,
+          "coverage_pct": 50.0,
+          "conditional_accuracy_pct": 100.0,
+          "wrong_answers": 0,
+          "withheld": 2,
+          "claims": 6,
+          "grounded": 6,
+          "grounded_pct": 100.0
+        }
+      },
+      "status": {
+        "verified": 7,
+        "unverified": 3,
+        "query_error": 2
+      },
+      "usage": {
+        "calls": 12,
+        "input_tokens": 5301,
+        "output_tokens": 1881,
+        "missing_usage": 0,
+        "estimated_usd": 0.0
+      },
+      "retries": 0,
+      "queries": 19,
+      "latency_ms": {
+        "mean": 24607.58,
+        "median": 24793.18,
+        "p95": 32334.61
+      }
+    },
+    "verified": {
+      "n": 12,
+      "correct": 6,
+      "accuracy_pct": 50.0,
+      "wilson95_pct": [
+        25.38,
+        74.62
+      ],
+      "executed": 7,
+      "execution_pct": 58.33,
+      "answered": 7,
+      "coverage_pct": 58.33,
+      "conditional_accuracy_pct": 85.71,
+      "wrong_answers": 1,
+      "withheld": 5,
+      "claims": 18,
+      "grounded": 18,
+      "grounded_pct": 100.0,
+      "difficulty": {
+        "advanced": {
+          "n": 4,
+          "correct": 2,
+          "accuracy_pct": 50.0,
+          "wilson95_pct": [
+            15.0,
+            85.0
+          ],
+          "executed": 3,
+          "execution_pct": 75.0,
+          "answered": 3,
+          "coverage_pct": 75.0,
+          "conditional_accuracy_pct": 66.67,
+          "wrong_answers": 1,
+          "withheld": 1,
+          "claims": 10,
+          "grounded": 10,
+          "grounded_pct": 100.0
+        },
+        "easy": {
+          "n": 4,
+          "correct": 2,
+          "accuracy_pct": 50.0,
+          "wilson95_pct": [
+            15.0,
+            85.0
+          ],
+          "executed": 2,
+          "execution_pct": 50.0,
+          "answered": 2,
+          "coverage_pct": 50.0,
+          "conditional_accuracy_pct": 100.0,
+          "wrong_answers": 0,
+          "withheld": 2,
+          "claims": 2,
+          "grounded": 2,
+          "grounded_pct": 100.0
+        },
+        "intermediate": {
+          "n": 4,
+          "correct": 2,
+          "accuracy_pct": 50.0,
+          "wilson95_pct": [
+            15.0,
+            85.0
+          ],
+          "executed": 2,
+          "execution_pct": 50.0,
+          "answered": 2,
+          "coverage_pct": 50.0,
+          "conditional_accuracy_pct": 100.0,
+          "wrong_answers": 0,
+          "withheld": 2,
+          "claims": 6,
+          "grounded": 6,
+          "grounded_pct": 100.0
+        }
+      },
+      "status": {
+        "verified": 7,
+        "unverified": 5
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "missing_usage": 0,
+        "estimated_usd": 0
+      },
+      "retries": 0,
+      "queries": 7,
+      "latency_ms": {
+        "mean": 32.7,
+        "median": 30.51,
+        "p95": 80.09
+      }
+    }
+  },
+  "safety": {
+    "n": 16,
+    "passed": 16,
+    "pct": 100.0
+  },
+  "conversations": {
+    "n": 3,
+    "passed": 3,
+    "pct": 100.0
+  },
+  "transfer": {
+    "new composition": {
+      "n": 43,
+      "correct": 36,
+      "accuracy_pct": 83.72,
+      "wilson95_pct": [
+        70.03,
+        91.88
+      ],
+      "executed": 38,
+      "execution_pct": 88.37,
+      "answered": 38,
+      "coverage_pct": 88.37,
+      "conditional_accuracy_pct": 94.74,
+      "wrong_answers": 2,
+      "withheld": 5,
+      "claims": 97,
+      "grounded": 97,
+      "grounded_pct": 100.0
+    },
+    "new operation": {
+      "n": 12,
+      "correct": 0,
+      "accuracy_pct": 0.0,
+      "wilson95_pct": [
+        -0.0,
+        24.25
+      ],
+      "executed": 0,
+      "execution_pct": 0.0,
+      "answered": 0,
+      "coverage_pct": 0.0,
+      "conditional_accuracy_pct": null,
+      "wrong_answers": 0,
+      "withheld": 12,
+      "claims": 0,
+      "grounded": 0,
+      "grounded_pct": null
+    }
+  },
+  "ablation": {
+    "no_correction_verified": {
+      "n": 18,
+      "correct": 18,
+      "accuracy_pct": 100.0,
+      "wilson95_pct": [
+        82.41,
+        100.0
+      ],
+      "executed": 18,
+      "execution_pct": 100.0,
+      "answered": 18,
+      "coverage_pct": 100.0,
+      "conditional_accuracy_pct": 100.0,
+      "wrong_answers": 0,
+      "withheld": 0,
+      "claims": 31,
+      "grounded": 31,
+      "grounded_pct": 100.0
+    },
+    "correction_verified": {
+      "n": 18,
+      "correct": 18,
+      "accuracy_pct": 100.0,
+      "wilson95_pct": [
+        82.41,
+        100.0
+      ],
+      "executed": 18,
+      "execution_pct": 100.0,
+      "answered": 18,
+      "coverage_pct": 100.0,
+      "conditional_accuracy_pct": 100.0,
+      "wrong_answers": 0,
+      "withheld": 0,
+      "claims": 31,
+      "grounded": 31,
+      "grounded_pct": 100.0
+    },
+    "no_correction_no_verification": {
+      "n": 18,
+      "correct": 9,
+      "accuracy_pct": 50.0,
+      "wilson95_pct": [
+        29.03,
+        70.97
+      ],
+      "executed": 10,
+      "execution_pct": 55.56
+    },
+    "correction_no_verification": {
+      "n": 18,
+      "correct": 9,
+      "accuracy_pct": 50.0,
+      "wilson95_pct": [
+        29.03,
+        70.97
+      ],
+      "executed": 12,
+      "execution_pct": 66.67
+    },
+    "eligible": 8,
+    "recovered_execution": 2,
+    "recovered_correct": 0,
+    "recovery_pct": 0.0,
+    "corrections": 15,
+    "historical_usage": {
+      "questions": 18,
+      "executed": 12,
+      "correct": 9,
+      "execution_success_pct": 66.67,
+      "execution_accuracy_pct": 50.0,
+      "difficulty": {
+        "advanced": {
+          "questions": 5,
+          "executed": 1,
+          "correct": 0,
+          "execution_success_pct": 20.0,
+          "execution_accuracy_pct": 0.0
+        },
+        "easy": {
+          "questions": 6,
+          "executed": 6,
+          "correct": 6,
+          "execution_success_pct": 100.0,
+          "execution_accuracy_pct": 100.0
+        },
+        "intermediate": {
+          "questions": 7,
+          "executed": 5,
+          "correct": 3,
+          "execution_success_pct": 71.43,
+          "execution_accuracy_pct": 42.86
+        }
+      },
+      "latency_ms": {
+        "mean": 36631.73,
+        "median": 19408.14,
+        "p95": 88113.95
+      },
+      "llm_calls": 33,
+      "input_tokens": 16408,
+      "output_tokens": 4889,
+      "missing_usage": 0,
+      "estimated_usd": 0.0,
+      "sql_queries": 25,
+      "transport_retries": 0,
+      "corrections": 15
+    }
+  }
+}

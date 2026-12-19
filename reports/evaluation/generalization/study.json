@@ -1,0 +1,6746 @@
+{
+  "started": "2026-12-15T16:36:35.239297+00:00",
+  "finished": "2026-12-15T16:36:41.055130+00:00",
+  "inputs": {
+    "runtime.json": "7e874519d15404e32b58f83dd6f786e972581a04bf91e485a74988c8414e2895",
+    "holdout.json": "87f3c4658a377025d5bb4186da653196a0a0abcf2fd5fbe94de454932d4c6f7d",
+    "reference.json": "c131d6e4243dbf6c35fe605e51a5bca9fab5cf377a05f229f044c675865cb443",
+    "crosscheck.py": "0b8c2d4d17be4dce3d56e51fe37203f01561f7008f51aba281a7824eb6ba89ae"
+  },
+  "study": {
+    "runtime": {
+      "insights/__init__.py": "97d4917c21df8ad0dc455a42c5ed500203fd19ef340d982208510a9d0d9adc8c",
+      "insights/agent.py": "9c04b53af60d6cbd9102cd03c4057e5948ccba3cd5509cbb17de5cd700724b9b",
+      "insights/measures.py": "7423846a90bb697b35a938f7b308aff6d326ca2280d3eb00e1f500de3b269169",
+      "validation/run.py": "26dafbfdd43632bd7695107d21aca23bc9999ba609ac9e1f471bb5eb73dc4175",
+      "validation/development.json": "d321a360a5e4febd6923ee4d10a3537a5db8abbd55ea258db2a64001aec3b0e2",
+      "evaluation/benchmark/phase4/experiment.lock.json": "e022a5fd7220cd6e106681ab0dcb6031a093b1a91702aa66727f3e8da72ae938"
+    },
+    "truth": {
+      "H01": [
+        [
+          244
+        ]
+      ],
+      "H02": [
+        [
+          73
+        ]
+      ],
+      "H03": [
+        [
+          "13664.08"
+        ]
+      ],
+      "H04": [
+        [
+          11020
+        ]
+      ],
+      "H05": [
+        [
+          "1066540.75"
+        ]
+      ],
+      "H06": [
+        [
+          326
+        ]
+      ],
+      "H07": [
+        [
+          "129.0549023255813953"
+        ]
+      ],
+      "H08": [
+        [
+          41
+        ]
+      ],
+      "H09": [
+        [
+          "26401.90"
+        ]
+      ],
+      "H10": [
+        [
+          8431
+        ]
+      ],
+      "H11": [
+        [
+          927
+        ]
+      ],
+      "H12": [
+        [
+          610
+        ]
+      ],
+      "H13": [
+        [
+          "delivered",
+          7289
+        ],
+        [
+          "unavailable",
+          84
+        ],
+        [
+          "shipped",
+          72
+        ],
+        [
+          "canceled",
+          37
+        ],
+        [
+          "invoiced",
+          35
+        ],
+        [
+          "processing",
+          25
+        ],
+        [
+          "created",
+          2
+        ]
+      ],
+      "H14": [
+        [
+          "sao paulo",
+          "156094.54"
+        ],
+        [
+          "rio de janeiro",
+          "93227.35"
+        ],
+        [
+          "belo horizonte",
+          "27558.07"
+        ],
+        [
+          "brasilia",
+          "22857.42"
+        ],
+        [
+          "salvador",
+          "21576.27"
+        ],
+        [
+          "porto alegre",
+          "19194.48"
+        ]
+      ],
+      "H15": [
+        [
+          "1",
+          "149126.54"
+        ],
+        [
+          "2",
+          "158469.26"
+        ],
+        [
+          "3",
+          "133913.03"
+        ],
+        [
+          "4",
+          "121213.23"
+        ],
+        [
+          "5",
+          "106386.92"
+        ],
+        [
+          "6",
+          "76018.68"
+        ],
+        [
+          "7",
+          "122825.80"
+        ]
+      ],
+      "H16": [
+        [
+          "2017-01",
+          "15684.01"
+        ],
+        [
+          "2017-02",
+          "37015.92"
+        ],
+        [
+          "2017-03",
+          "55132.10"
+        ]
+      ],
+      "H17": [
+        [
+          "credit_card",
+          "2581453.48"
+        ],
+        [
+          "boleto",
+          "579495.40"
+        ],
+        [
+          "voucher",
+          "78782.57"
+        ],
+        [
+          "debit_card",
+          "27388.19"
+        ]
+      ],
+      "H18": [
+        [
+          "AC",
+          "0E-20"
+        ],
+        [
+          "AM",
+          "0E-20"
+        ],
+        [
+          "AP",
+          "0E-20"
+        ]
+      ],
+      "H19": [
+        [
+          "cama_mesa_banho",
+          "17172.67"
+        ],
+        [
+          "esporte_lazer",
+          "15787.66"
+        ],
+        [
+          "moveis_decoracao",
+          "14779.01"
+        ],
+        [
+          "beleza_saude",
+          "14380.57"
+        ]
+      ],
+      "H20": [
+        [
+          "2017-01",
+          97
+        ],
+        [
+          "2017-02",
+          254
+        ],
+        [
+          "2017-03",
+          395
+        ],
+        [
+          "2017-04",
+          338
+        ],
+        [
+          "2017-05",
+          488
+        ],
+        [
+          "2017-06",
+          412
+        ],
+        [
+          "2017-07",
+          571
+        ],
+        [
+          "2017-08",
+          562
+        ],
+        [
+          "2017-09",
+          609
+        ],
+        [
+          "2017-10",
+          668
+        ],
+        [
+          "2017-11",
+          1048
+        ],
+        [
+          "2017-12",
+          783
+        ]
+      ],
+      "H21": [
+        [
+          "6.70319421776637910900"
+        ]
+      ],
+      "H22": [
+        [
+          "6560211a19b47992c3666cc44a7e94c0",
+          196
+        ],
+        [
+          "1025f0e2d44d7041d6cf58b6550e0bfa",
+          105
+        ],
+        [
+          "4a3ca9315b744ce9f8e9374361493884",
+          78
+        ],
+        [
+          "06a2c3af7b3aee5d69171b0e14f0ee87",
+          71
+        ]
+      ],
+      "H23": [
+        [
+          "2017-04",
+          "4.0438596491228070"
+        ],
+        [
+          "2017-05",
+          "4.1425870915473940"
+        ],
+        [
+          "2017-06",
+          "4.1476923076923077"
+        ]
+      ],
+      "H24": [
+        [
+          "credit_card",
+          "3.7492478592918306"
+        ],
+        [
+          "boleto",
+          "1.00000000000000000000"
+        ],
+        [
+          "debit_card",
+          "1.00000000000000000000"
+        ],
+        [
+          "voucher",
+          "1.00000000000000000000"
+        ]
+      ],
+      "H25": [
+        [
+          190
+        ]
+      ],
+      "H26": [
+        [
+          251
+        ]
+      ],
+      "H27": [
+        [
+          "213.2653719008264463"
+        ]
+      ],
+      "H28": [
+        [
+          "11.1960645908364718"
+        ]
+      ],
+      "H29": [
+        [
+          -0.4433494277277785
+        ]
+      ],
+      "H30": [
+        [
+          "2017-10",
+          "6.7250579836502100"
+        ],
+        [
+          "2017-11",
+          "52.3746935295484700"
+        ],
+        [
+          "2017-12",
+          "-26.49740393308180059000"
+        ]
+      ],
+      "H31": [
+        [
+          "0.42997542997542997500"
+        ]
+      ],
+      "H32": [
+        [
+          "712e6ed8aa4aa1fa65dab41fed5737e4",
+          "25.49019607843137254900"
+        ],
+        [
+          "8160255418d5aaa7dbdc9f4c64ebda44",
+          "25.00000000000000000000"
+        ],
+        [
+          "dd7ddc04e1b6c2c614352b383efe2d36",
+          "16.94915254237288135600"
+        ]
+      ],
+      "H33": [
+        [
+          "construcao_ferramentas_construcao",
+          "24184.2673521850899700"
+        ],
+        [
+          "agro_industria_e_comercio",
+          "6194.6700817172826000"
+        ],
+        [
+          "eletrodomesticos",
+          "3052.4385572933290800"
+        ]
+      ],
+      "H34": [
+        [
+          62
+        ]
+      ],
+      "H35": [
+        [
+          48
+        ]
+      ],
+      "H36": [
+        [
+          44
+        ]
+      ]
+    },
+    "original": {
+      "summary": {
+        "questions": 36,
+        "correct": 16,
+        "answered": 20,
+        "wrong": 4,
+        "withheld": 16,
+        "accuracy": 44.44,
+        "interval": [
+          29.54,
+          60.42
+        ],
+        "conditional": 80.0,
+        "claims": 55,
+        "queries": 20
+      },
+      "difficulty": {
+        "easy": {
+          "questions": 12,
+          "correct": 5,
+          "answered": 7,
+          "wrong": 2,
+          "withheld": 5,
+          "accuracy": 41.67,
+          "interval": [
+            19.33,
+            68.05
+          ],
+          "conditional": 71.43,
+          "claims": 7,
+          "queries": 7
+        },
+        "intermediate": {
+          "questions": 12,
+          "correct": 7,
+          "answered": 8,
+          "wrong": 1,
+          "withheld": 4,
+          "accuracy": 58.33,
+          "interval": [
+            31.95,
+            80.67
+          ],
+          "conditional": 87.5,
+          "claims": 37,
+          "queries": 8
+        },
+        "advanced": {
+          "questions": 12,
+          "correct": 4,
+          "answered": 5,
+          "wrong": 1,
+          "withheld": 7,
+          "accuracy": 33.33,
+          "interval": [
+            13.81,
+            60.94
+          ],
+          "conditional": 80.0,
+          "claims": 11,
+          "queries": 5
+        }
+      },
+      "rows": [
+        {
+          "id": "H01",
+          "difficulty": "easy",
+          "status": "unverified",
+          "answered": false,
+          "correct": false,
+          "queries": 0,
+          "latency_ms": 5.27,
+          "message": "The requested calculation is outside verified coverage. No result was issued.",
+          "claims": 0,
+          "trace": [
+            "plan",
+            "no_metric_contract",
+            "finish"
+          ]
+        },
+        {
+          "id": "H02",
+          "difficulty": "easy",
+          "status": "verified",
+          "answered": true,
+          "correct": false,
+          "queries": 1,
+          "latency_ms": 28.44,
+          "message": "The data show 6,292 orders.",
+          "claims": 1,
+          "trace": [
+            "plan",
+            "resolve_metric",
+            "list_tables",
+            "inspect_schema",
+            "query_components",
+            "verify_grain_and_values",
+            "compute",
+            "validate_claims",
+            "skip_chart",
+            "finish"
+          ],
+          "table": {
+            "columns": [
+              "orders"
+            ],
+            "rows": [
+              [
+                6292
+              ]
+            ],
+            "sources": [
+              [
+                0
+              ]
+            ],
+            "formula": "amount"
+          },
+          "evidence": [
+            [
+              6292,
+              6292
+            ]
+          ],
+          "sql": "SELECT COUNT(DISTINCT o.order_id) AS amount, COUNT(*) AS observations FROM orders AS o WHERE TO_CHAR(o.order_purchase_timestamp, 'YYYY-MM') IN ('2018-07')",
+          "answer": {
+            "answer": "The data show 6,292 orders.",
+            "findings": [],
+            "claims": [
+              {
+                "label": "Orders",
+                "value": 6292,
+                "unit": "count",
+                "result_row": 0,
+                "evidence_rows": [
+                  0
+                ]
+              }
+            ],
+            "source_tables": [
+              "orders"
+            ],
+            "assumptions": [
+              "Purchase years 2018, calendar months 7."
+            ],
+            "limitations": [
+              "The snapshot has sparse boundary months and partial first and last years."
+            ]
+          }
+        },
+        {
+          "id": "H03",
+          "difficulty": "easy",
+          "status": "unverified",
+          "answered": false,
+          "correct": false,
+          "queries": 0,
+          "latency_ms": 0.62,
+          "message": "The requested calculation is outside verified coverage. No result was issued.",
+          "claims": 0,
+          "trace": [
+            "plan",
+            "no_metric_contract",
+            "finish"
+          ]
+        },
+        {
+          "id": "H04",
+          "difficulty": "easy",
+          "status": "unverified",
+          "answered": false,
+          "correct": false,
+          "queries": 0,
+          "latency_ms": 0.72,
+          "message": "The requested calculation is outside verified coverage. No result was issued.",
+          "claims": 0,
+          "trace": [
+            "plan",
+            "no_metric_contract",
+            "finish"
+          ]
+        },
+        {
+          "id": "H05",
+          "difficulty": "easy",
+          "status": "unverified",
+          "answered": false,
+          "correct": false,
+          "queries": 0,
+          "latency_ms": 0.76,
+          "message": "The requested calculation is outside verified coverage. No result was issued.",
+          "claims": 0,
+          "trace": [
+            "plan",
+            "no_metric_contract",
+            "finish"
+          ]
+        },
+        {
+          "id": "H06",
+          "difficulty": "easy",
+          "status": "verified",
+          "answered": true,
+          "correct": true,
+          "queries": 1,
+          "latency_ms": 30.16,
+          "message": "The data show 326 orders.",
+          "claims": 1,
+          "trace": [
+            "plan",
+            "resolve_metric",
+            "list_tables",
+            "inspect_schema",
+            "query_components",
+            "verify_grain_and_values",
+            "compute",
+            "validate_claims",
+            "skip_chart",
+            "finish"
+          ],
+          "table": {
+            "columns": [
+              "orders"
+            ],
+            "rows": [
+              [
+                326
+              ]
+            ],
+            "sources": [
+              [
+                0
+              ]
+            ],
+            "formula": "amount"
+          },
+          "evidence": [
+            [
+              326,
+              326
+            ]
+          ],
+          "sql": "SELECT COUNT(DISTINCT o.order_id) AS amount, COUNT(*) AS observations FROM orders AS o JOIN customers AS c ON c.customer_id = o.customer_id WHERE c.customer_state = 'BA' AND TO_CHAR(o.order_purchase_timestamp, 'YYYY-MM') IN ('2017-04', '2017-05', '2017-06')",
+          "answer": {
+            "answer": "The data show 326 orders.",
+            "findings": [],
+            "claims": [
+              {
+                "label": "Orders",
+                "value": 326,
+                "unit": "count",
+                "result_row": 0,
+                "evidence_rows": [
+                  0
+                ]
+              }
+            ],
+            "source_tables": [
+              "customers",
+              "orders"
+            ],
+            "assumptions": [
+              "Customer state is BA.",
+              "Purchase years 2017, calendar months 4, 5, 6."
+            ],
+            "limitations": []
+          }
+        },
+        {
+          "id": "H07",
+          "difficulty": "easy",
+          "status": "verified",
+          "answered": true,
+          "correct": true,
+          "queries": 1,
+          "latency_ms": 36.39,
+          "message": "Average order value was BRL 129.05.",
+          "claims": 1,
+          "trace": [
+            "plan",
+            "resolve_metric",
+            "list_tables",
+            "inspect_schema",
+            "query_components",
+            "verify_grain_and_values",
+            "compute",
+            "validate_claims",
+            "skip_chart",
+            "finish"
+          ],
+          "table": {
+            "columns": [
+              "aov"
+            ],
+            "rows": [
+              [
+                "129.05"
+              ]
+            ],
+            "sources": [
+              [
+                0
+              ]
+            ],
+            "formula": "amount / observations"
+          },
+          "evidence": [
+            [
+              "138734.02",
+              1075
+            ]
+          ],
+          "sql": "SELECT SUM(x.price) AS amount, COUNT(DISTINCT o.order_id) AS observations FROM orders AS o JOIN customers AS c ON c.customer_id = o.customer_id JOIN order_items AS x ON x.order_id = o.order_id WHERE o.order_status = 'delivered' AND c.customer_state = 'PR' AND TO_CHAR(o.order_purchase_timestamp, 'YYYY-MM') IN ('2018-01', '2018-02', '2018-03')",
+          "answer": {
+            "answer": "Average order value was BRL 129.05.",
+            "findings": [],
+            "claims": [
+              {
+                "label": "Average order value",
+                "value": "129.05",
+                "unit": "BRL",
+                "result_row": 0,
+                "evidence_rows": [
+                  0
+                ]
+              }
+            ],
+            "source_tables": [
+              "customers",
+              "order_items",
+              "orders"
+            ],
+            "assumptions": [
+              "Order status is delivered.",
+              "Customer state is PR.",
+              "Item prices exclude freight and use the purchase date.",
+              "Purchase years 2018, calendar months 1, 2, 3."
+            ],
+            "limitations": [
+              "The snapshot has sparse boundary months and partial first and last years."
+            ]
+          }
+        },
+        {
+          "id": "H08",
+          "difficulty": "easy",
+          "status": "verified",
+          "answered": true,
+          "correct": true,
+          "queries": 1,
+          "latency_ms": 12.51,
+          "message": "The data show 41 orders.",
+          "claims": 1,
+          "trace": [
+            "plan",
+            "resolve_metric",
+            "list_tables",
+            "inspect_schema",
+            "query_components",
+            "verify_grain_and_values",
+            "compute",
+            "validate_claims",
+            "skip_chart",
+            "finish"
+          ],
+          "table": {
+            "columns": [
+              "orders"
+            ],
+            "rows": [
+              [
+                41
+              ]
+            ],
+            "sources": [
+              [
+                0
+              ]
+            ],
+            "formula": "amount"
+          },
+          "evidence": [
+            [
+              41,
+              41
+            ]
+          ],
+          "sql": "SELECT COUNT(DISTINCT o.order_id) AS amount, COUNT(*) AS observations FROM orders AS o WHERE o.order_status = 'invoiced' AND TO_CHAR(o.order_purchase_timestamp, 'YYYY-MM') IN ('2017-04', '2017-05', '2017-06')",
+          "answer": {
+            "answer": "The data show 41 orders.",
+            "findings": [],
+            "claims": [
+              {
+                "label": "Orders",
+                "value": 41,
+                "unit": "count",
+                "result_row": 0,
+                "evidence_rows": [
+                  0
+                ]
+              }
+            ],
+            "source_tables": [
+              "orders"
+            ],
+            "assumptions": [
+              "Order status is invoiced.",
+              "Purchase years 2017, calendar months 4, 5, 6."
+            ],
+            "limitations": []
+          }
+        },
+        {
+          "id": "H09",
+          "difficulty": "easy",
+          "status": "verified",
+          "answered": true,
+          "correct": true,
+          "queries": 1,
+          "latency_ms": 19.47,
+          "message": "Freight was BRL 26,401.90.",
+          "claims": 1,
+          "trace": [
+            "plan",
+            "resolve_metric",
+            "list_tables",
+            "inspect_schema",
+            "query_components",
+            "verify_grain_and_values",
+            "compute",
+            "validate_claims",
+            "skip_chart",
+            "finish"
+          ],
+          "table": {
+            "columns": [
+              "freight"
+            ],
+            "rows": [
+              [
+                "26401.90"
+              ]
+            ],
+            "sources": [
+              [
+                0
+              ]
+            ],
+            "formula": "amount"
+          },
+          "evidence": [
+            [
+              "26401.90",
+              1185
+            ]
+          ],
+          "sql": "SELECT SUM(x.freight_value) AS amount, COUNT(*) AS observations FROM orders AS o JOIN order_items AS x ON x.order_id = o.order_id WHERE o.order_status = 'shipped'",
+          "answer": {
+            "answer": "Freight was BRL 26,401.90.",
+            "findings": [],
+            "claims": [
+              {
+                "label": "Freight",
+                "value": "26401.90",
+                "unit": "BRL",
+                "result_row": 0,
+                "evidence_rows": [
+                  0
+                ]
+              }
+            ],
+            "source_tables": [
+              "order_items",
+              "orders"
+            ],
+            "assumptions": [
+              "Order status is shipped."
+            ],
+            "limitations": [
+              "The snapshot has sparse boundary months and partial first and last years."
+            ]
+          }
+        },
+        {
+          "id": "H10",
+          "difficulty": "easy",
+          "status": "verified",
+          "answered": true,
+          "correct": true,
+          "queries": 1,
+          "latency_ms": 36.83,
+          "message": "The data show 8,431 distinct products.",
+          "claims": 1,
+          "trace": [
+            "plan",
+            "resolve_metric",
+            "list_tables",
+            "inspect_schema",
+            "query_components",
+            "verify_grain_and_values",
+            "compute",
+            "validate_claims",
+            "skip_chart",
+            "finish"
+          ],
+          "table": {
+            "columns": [
+              "products"
+            ],
+            "rows": [
+              [
+                8431
+              ]
+            ],
+            "sources": [
+              [
+                0
+              ]
+            ],
+            "formula": "amount"
+          },
+          "evidence": [
+            [
+              8431,
+              19876
+            ]
+          ],
+          "sql": "SELECT COUNT(DISTINCT x.product_id) AS amount, COUNT(*) AS observations FROM orders AS o JOIN order_items AS x ON x.order_id = o.order_id WHERE o.order_status = 'delivered' AND TO_CHAR(o.order_purchase_timestamp, 'YYYY-MM') IN ('2017-10', '2017-11', '2017-12')",
+          "answer": {
+            "answer": "The data show 8,431 distinct products.",
+            "findings": [],
+            "claims": [
+              {
+                "label": "Distinct products",
+                "value": 8431,
+                "unit": "count",
+                "result_row": 0,
+                "evidence_rows": [
+                  0
+                ]
+              }
+            ],
+            "source_tables": [
+              "order_items",
+              "orders"
+            ],
+            "assumptions": [
+              "Order status is delivered.",
+              "Purchase years 2017, calendar months 10, 11, 12."
+            ],
+            "limitations": []
+          }
+        },
+        {
+          "id": "H11",
+          "difficulty": "easy",
+          "status": "verified",
+          "answered": true,
+          "correct": false,
+          "queries": 1,
+          "latency_ms": 24.98,
+          "message": "The data show 45,101 orders.",
+          "claims": 1,
+          "trace": [
+            "plan",
+            "resolve_metric",
+            "list_tables",
+            "inspect_schema",
+            "query_components",
+            "verify_grain_and_values",
+            "compute",
+            "validate_claims",
+            "skip_chart",
+            "finish"
+          ],
+          "table": {
+            "columns": [
+              "orders"
+            ],
+            "rows": [
+              [
+                45101
+              ]
+            ],
+            "sources": [
+              [
+                0
+              ]
+            ],
+            "formula": "amount"
+          },
+          "evidence": [
+            [
+              45101,
+              45101
+            ]
+          ],
+          "sql": "SELECT COUNT(DISTINCT o.order_id) AS amount, COUNT(*) AS observations FROM orders AS o WHERE EXTRACT(YEAR FROM o.order_purchase_timestamp) = 2017",
+          "answer": {
+            "answer": "The data show 45,101 orders.",
+            "findings": [],
+            "claims": [
+              {
+                "label": "Orders",
+                "value": 45101,
+                "unit": "count",
+                "result_row": 0,
+                "evidence_rows": [
+                  0
+                ]
+              }
+            ],
+            "source_tables": [
+              "orders"
+            ],
+            "assumptions": [
+              "Purchase years 2017."
+            ],
+            "limitations": []
+          }
+        },
+        {
+          "id": "H12",
+          "difficulty": "easy",
+          "status": "unverified",
+          "answered": false,
+          "correct": false,
+          "queries": 0,
+          "latency_ms": 0.57,
+          "message": "The requested calculation is outside verified coverage. No result was issued.",
+          "claims": 0,
+          "trace": [
+            "plan",
+            "no_metric_contract",
+            "finish"
+          ]
+        },
+        {
+          "id": "H13",
+          "difficulty": "intermediate",
+          "status": "verified",
+          "answered": true,
+          "correct": false,
+          "queries": 1,
+          "latency_ms": 109.07,
+          "message": "created had the lowest order count in this selection (2).",
+          "claims": 7,
+          "trace": [
+            "plan",
+            "resolve_metric",
+            "list_tables",
+            "inspect_schema",
+            "query_components",
+            "verify_grain_and_values",
+            "compute",
+            "validate_claims",
+            "chart",
+            "finish"
+          ],
+          "table": {
+            "columns": [
+              "status",
+              "orders"
+            ],
+            "rows": [
+              [
+                "created",
+                2
+              ],
+              [
+                "processing",
+                25
+              ],
+              [
+                "invoiced",
+                35
+              ],
+              [
+                "canceled",
+                37
+              ],
+              [
+                "shipped",
+                72
+              ],
+              [
+                "unavailable",
+                84
+              ],
+              [
+                "delivered",
+                7289
+              ]
+            ],
+            "sources": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ],
+              [
+                6
+              ]
+            ],
+            "formula": "amount"
+          },
+          "evidence": [
+            [
+              "created",
+              2,
+              2
+            ],
+            [
+              "processing",
+              25,
+              25
+            ],
+            [
+              "invoiced",
+              35,
+              35
+            ],
+            [
+              "canceled",
+              37,
+              37
+            ],
+            [
+              "shipped",
+              72,
+              72
+            ],
+            [
+              "unavailable",
+              84,
+              84
+            ],
+            [
+              "delivered",
+              7289,
+              7289
+            ]
+          ],
+          "sql": "SELECT o.order_status AS bucket, COUNT(DISTINCT o.order_id) AS amount, COUNT(*) AS observations FROM orders AS o WHERE TO_CHAR(o.order_purchase_timestamp, 'YYYY-MM') IN ('2017-11') GROUP BY 1 ORDER BY 2 ASC, 1",
+          "answer": {
+            "answer": "created had the lowest order count in this selection (2).",
+            "findings": [
+              "Highest observed value in this selection was 7,289 (delivered).",
+              "Lowest observed value in this selection was 2 (created)."
+            ],
+            "claims": [
+              {
+                "label": "created",
+                "value": 2,
+                "unit": "count",
+                "result_row": 0,
+                "evidence_rows": [
+                  0
+                ]
+              },
+              {
+                "label": "processing",
+                "value": 25,
+                "unit": "count",
+                "result_row": 1,
+                "evidence_rows": [
+                  1
+                ]
+              },
+              {
+                "label": "invoiced",
+                "value": 35,
+                "unit": "count",
+                "result_row": 2,
+                "evidence_rows": [
+                  2
+                ]
+              },
+              {
+                "label": "canceled",
+                "value": 37,
+                "unit": "count",
+                "result_row": 3,
+                "evidence_rows": [
+                  3
+                ]
+              },
+              {
+                "label": "shipped",
+                "value": 72,
+                "unit": "count",
+                "result_row": 4,
+                "evidence_rows": [
+                  4
+                ]
+              },
+              {
+                "label": "unavailable",
+                "value": 84,
+                "unit": "count",
+                "result_row": 5,
+                "evidence_rows": [
+                  5
+                ]
+              },
+              {
+                "label": "delivered",
+                "value": 7289,
+                "unit": "count",
+                "result_row": 6,
+                "evidence_rows": [
+                  6
+                ]
+              }
+            ],
+            "source_tables": [
+              "orders"
+            ],
+            "assumptions": [
+              "Purchase years 2017, calendar months 11."
+            ],
+            "limitations": []
+          }
+        },
+        {
+          "id": "H14",
+          "difficulty": "intermediate",
+          "status": "unverified",
+          "answered": false,
+          "correct": false,
+          "queries": 0,
+          "latency_ms": 0.7,
+          "message": "The requested calculation is outside verified coverage. No result was issued.",
+          "claims": 0,
+          "trace": [
+            "plan",
+            "no_metric_contract",
+            "finish"
+          ]
+        },
+        {
+          "id": "H15",
+          "difficulty": "intermediate",
+          "status": "unverified",
+          "answered": false,
+          "correct": false,
+          "queries": 0,
+          "latency_ms": 0.6,
+          "message": "The requested calculation is outside verified coverage. No result was issued.",
+          "claims": 0,
+          "trace": [
+            "plan",
+            "no_metric_contract",
+            "finish"
+          ]
+        },
+        {
+          "id": "H16",
+          "difficulty": "intermediate",
+          "status": "verified",
+          "answered": true,
+          "correct": true,
+          "queries": 1,
+          "latency_ms": 74.74,
+          "message": "Freight in 2017-03 was BRL 55,132.10.",
+          "claims": 3,
+          "trace": [
+            "plan",
+            "resolve_metric",
+            "list_tables",
+            "inspect_schema",
+            "query_components",
+            "verify_grain_and_values",
+            "compute",
+            "validate_claims",
+            "chart",
+            "finish"
+          ],
+          "table": {
+            "columns": [
+              "month",
+              "freight"
+            ],
+            "rows": [
+              [
+                "2017-01",
+                "15684.01"
+              ],
+              [
+                "2017-02",
+                "37015.92"
+              ],
+              [
+                "2017-03",
+                "55132.10"
+              ]
+            ],
+            "sources": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ]
+            ],
+            "formula": "amount"
+          },
+          "evidence": [
+            [
+              "2017-01",
+              "15684.01",
+              913
+            ],
+            [
+              "2017-02",
+              "37015.92",
+              1858
+            ],
+            [
+              "2017-03",
+              "55132.10",
+              2897
+            ]
+          ],
+          "sql": "SELECT TO_CHAR(o.order_purchase_timestamp, 'YYYY-MM') AS bucket, SUM(x.freight_value) AS amount, COUNT(*) AS observations FROM orders AS o JOIN order_items AS x ON x.order_id = o.order_id WHERE o.order_status = 'delivered' AND TO_CHAR(o.order_purchase_timestamp, 'YYYY-MM') IN ('2017-01', '2017-02', '2017-03') GROUP BY 1 ORDER BY 1",
+          "answer": {
+            "answer": "Freight in 2017-03 was BRL 55,132.10.",
+            "findings": [
+              "Highest observed value in this selection was BRL 55,132.10 (2017-03).",
+              "Lowest observed value in this selection was BRL 15,684.01 (2017-01)."
+            ],
+            "claims": [
+              {
+                "label": "2017-01",
+                "value": "15684.01",
+                "unit": "BRL",
+                "result_row": 0,
+                "evidence_rows": [
+                  0
+                ]
+              },
+              {
+                "label": "2017-02",
+                "value": "37015.92",
+                "unit": "BRL",
+                "result_row": 1,
+                "evidence_rows": [
+                  1
+                ]
+              },
+              {
+                "label": "2017-03",
+                "value": "55132.10",
+                "unit": "BRL",
+                "result_row": 2,
+                "evidence_rows": [
+                  2
+                ]
+              }
+            ],
+            "source_tables": [
+              "order_items",
+              "orders"
+            ],
+            "assumptions": [
+              "Order status is delivered.",
+              "Purchase years 2017, calendar months 1, 2, 3."
+            ],
+            "limitations": []
+          }
+        },
+        {
+          "id": "H17",
+          "difficulty": "intermediate",
+          "status": "verified",
+          "answered": true,
+          "correct": true,
+          "queries": 1,
+          "latency_ms": 43.98,
+          "message": "credit_card had the highest payment value in this selection (BRL 2,581,453.48).",
+          "claims": 4,
+          "trace": [
+            "plan",
+            "resolve_metric",
+            "list_tables",
+            "inspect_schema",
+            "query_components",
+            "verify_grain_and_values",
+            "compute",
+            "validate_claims",
+            "chart",
+            "finish"
+          ],
+          "table": {
+            "columns": [
+              "payment_type",
+              "payments"
+            ],
+            "rows": [
+              [
+                "credit_card",
+                "2581453.48"
+              ],
+              [
+                "boleto",
+                "579495.40"
+              ],
+              [
+                "voucher",
+                "78782.57"
+              ],
+              [
+                "debit_card",
+                "27388.19"
+              ]
+            ],
+            "sources": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ]
+            ],
+            "formula": "amount"
+          },
+          "evidence": [
+            [
+              "credit_card",
+              "2581453.48",
+              16464
+            ],
+            [
+              "boleto",
+              "579495.40",
+              4195
+            ],
+            [
+              "voucher",
+              "78782.57",
+              1112
+            ],
+            [
+              "debit_card",
+              "27388.19",
+              256
+            ]
+          ],
+          "sql": "SELECT b.payment_type AS bucket, SUM(b.payment_value) AS amount, COUNT(*) AS observations FROM orders AS o JOIN order_payments AS b ON b.order_id = o.order_id WHERE TO_CHAR(o.order_purchase_timestamp, 'YYYY-MM') IN ('2018-01', '2018-02', '2018-03') GROUP BY 1 ORDER BY 2 DESC, 1",
+          "answer": {
+            "answer": "credit_card had the highest payment value in this selection (BRL 2,581,453.48).",
+            "findings": [
+              "Highest observed value in this selection was BRL 2,581,453.48 (credit_card).",
+              "Lowest observed value in this selection was BRL 27,388.19 (debit_card)."
+            ],
+            "claims": [
+              {
+                "label": "credit_card",
+                "value": "2581453.48",
+                "unit": "BRL",
+                "result_row": 0,
+                "evidence_rows": [
+                  0
+                ]
+              },
+              {
+                "label": "boleto",
+                "value": "579495.40",
+                "unit": "BRL",
+                "result_row": 1,
+                "evidence_rows": [
+                  1
+                ]
+              },
+              {
+                "label": "voucher",
+                "value": "78782.57",
+                "unit": "BRL",
+                "result_row": 2,
+                "evidence_rows": [
+                  2
+                ]
+              },
+              {
+                "label": "debit_card",
+                "value": "27388.19",
+                "unit": "BRL",
+                "result_row": 3,
+                "evidence_rows": [
+                  3
+                ]
+              }
+            ],
+            "source_tables": [
+              "order_payments",
+              "orders"
+            ],
+            "assumptions": [
+              "Purchase years 2018, calendar months 1, 2, 3."
+            ],
+            "limitations": [
+              "The snapshot has sparse boundary months and partial first and last years."
+            ]
+          }
+        },
+        {
+          "id": "H18",
+          "difficulty": "intermediate",
+          "status": "verified",
+          "answered": true,
+          "correct": true,
+          "queries": 1,
+          "latency_ms": 58.01,
+          "message": "AC had the lowest cancellation rate in this selection (0.00%).",
+          "claims": 3,
+          "trace": [
+            "plan",
+            "resolve_metric",
+            "list_tables",
+            "inspect_schema",
+            "query_components",
+            "verify_grain_and_values",
+            "compute",
+            "validate_claims",
+            "chart",
+            "finish"
+          ],
+          "table": {
+            "columns": [
+              "customer_state",
+              "cancellation_pct"
+            ],
+            "rows": [
+              [
+                "AC",
+                "0.00"
+              ],
+              [
+                "AM",
+                "0.00"
+              ],
+              [
+                "AP",
+                "0.00"
+              ]
+            ],
+            "sources": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ]
+            ],
+            "formula": "100 × amount / observations"
+          },
+          "evidence": [
+            [
+              "AC",
+              0,
+              54
+            ],
+            [
+              "AM",
+              0,
+              75
+            ],
+            [
+              "AP",
+              0,
+              29
+            ]
+          ],
+          "sql": "SELECT c.customer_state AS bucket, COUNT(*) FILTER(WHERE o.order_status = 'canceled') AS amount, COUNT(*) AS observations FROM orders AS o JOIN customers AS c ON c.customer_id = o.customer_id WHERE EXTRACT(YEAR FROM o.order_purchase_timestamp) = 2017 GROUP BY 1 ORDER BY CAST((COUNT(*) FILTER(WHERE o.order_status = 'canceled')) AS DECIMAL) / NULLIF(COUNT(*), 0) ASC, 1 LIMIT 3",
+          "answer": {
+            "answer": "AC had the lowest cancellation rate in this selection (0.00%).",
+            "findings": [
+              "Highest observed value in this selection was 0.00% (AC).",
+              "Lowest observed value in this selection was 0.00% (AC)."
+            ],
+            "claims": [
+              {
+                "label": "AC",
+                "value": "0.00",
+                "unit": "%",
+                "result_row": 0,
+                "evidence_rows": [
+                  0
+                ]
+              },
+              {
+                "label": "AM",
+                "value": "0.00",
+                "unit": "%",
+                "result_row": 1,
+                "evidence_rows": [
+                  1
+                ]
+              },
+              {
+                "label": "AP",
+                "value": "0.00",
+                "unit": "%",
+                "result_row": 2,
+                "evidence_rows": [
+                  2
+                ]
+              }
+            ],
+            "source_tables": [
+              "customers",
+              "orders"
+            ],
+            "assumptions": [
+              "Purchase years 2017."
+            ],
+            "limitations": [
+              "Only the requested ranked subset is shown."
+            ]
+          }
+        },
+        {
+          "id": "H19",
+          "difficulty": "intermediate",
+          "status": "unverified",
+          "answered": false,
+          "correct": false,
+          "queries": 0,
+          "latency_ms": 0.77,
+          "message": "The requested calculation is outside verified coverage. No result was issued.",
+          "claims": 0,
+          "trace": [
+            "plan",
+            "no_metric_contract",
+            "finish"
+          ]
+        },
+        {
+          "id": "H20",
+          "difficulty": "intermediate",
+          "status": "verified",
+          "answered": true,
+          "correct": true,
+          "queries": 1,
+          "latency_ms": 56.63,
+          "message": "Orders in 2017-12 were 783.",
+          "claims": 12,
+          "trace": [
+            "plan",
+            "resolve_metric",
+            "list_tables",
+            "inspect_schema",
+            "query_components",
+            "verify_grain_and_values",
+            "compute",
+            "validate_claims",
+            "chart",
+            "finish"
+          ],
+          "table": {
+            "columns": [
+              "month",
+              "orders"
+            ],
+            "rows": [
+              [
+                "2017-01",
+                97
+              ],
+              [
+                "2017-02",
+                254
+              ],
+              [
+                "2017-03",
+                395
+              ],
+              [
+                "2017-04",
+                338
+              ],
+              [
+                "2017-05",
+                488
+              ],
+              [
+                "2017-06",
+                412
+              ],
+              [
+                "2017-07",
+                571
+              ],
+              [
+                "2017-08",
+                562
+              ],
+              [
+                "2017-09",
+                609
+              ],
+              [
+                "2017-10",
+                668
+              ],
+              [
+                "2017-11",
+                1048
+              ],
+              [
+                "2017-12",
+                783
+              ]
+            ],
+            "sources": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ],
+              [
+                6
+              ],
+              [
+                7
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ],
+              [
+                10
+              ],
+              [
+                11
+              ]
+            ],
+            "formula": "amount"
+          },
+          "evidence": [
+            [
+              "2017-01",
+              97,
+              97
+            ],
+            [
+              "2017-02",
+              254,
+              254
+            ],
+            [
+              "2017-03",
+              395,
+              395
+            ],
+            [
+              "2017-04",
+              338,
+              338
+            ],
+            [
+              "2017-05",
+              488,
+              488
+            ],
+            [
+              "2017-06",
+              412,
+              412
+            ],
+            [
+              "2017-07",
+              571,
+              571
+            ],
+            [
+              "2017-08",
+              562,
+              562
+            ],
+            [
+              "2017-09",
+              609,
+              609
+            ],
+            [
+              "2017-10",
+              668,
+              668
+            ],
+            [
+              "2017-11",
+              1048,
+              1048
+            ],
+            [
+              "2017-12",
+              783,
+              783
+            ]
+          ],
+          "sql": "SELECT TO_CHAR(o.order_purchase_timestamp, 'YYYY-MM') AS bucket, COUNT(DISTINCT o.order_id) AS amount, COUNT(*) AS observations FROM orders AS o JOIN customers AS c ON c.customer_id = o.customer_id WHERE c.customer_state = 'RJ' AND EXTRACT(YEAR FROM o.order_purchase_timestamp) = 2017 GROUP BY 1 ORDER BY 1",
+          "answer": {
+            "answer": "Orders in 2017-12 were 783.",
+            "findings": [
+              "Highest observed value in this selection was 1,048 (2017-11).",
+              "Lowest observed value in this selection was 97 (2017-01)."
+            ],
+            "claims": [
+              {
+                "label": "2017-01",
+                "value": 97,
+                "unit": "count",
+                "result_row": 0,
+                "evidence_rows": [
+                  0
+                ]
+              },
+              {
+                "label": "2017-02",
+                "value": 254,
+                "unit": "count",
+                "result_row": 1,
+                "evidence_rows": [
+                  1
+                ]
+              },
+              {
+                "label": "2017-03",
+                "value": 395,
+                "unit": "count",
+                "result_row": 2,
+                "evidence_rows": [
+                  2
+                ]
+              },
+              {
+                "label": "2017-04",
+                "value": 338,
+                "unit": "count",
+                "result_row": 3,
+                "evidence_rows": [
+                  3
+                ]
+              },
+              {
+                "label": "2017-05",
+                "value": 488,
+                "unit": "count",
+                "result_row": 4,
+                "evidence_rows": [
+                  4
+                ]
+              },
+              {
+                "label": "2017-06",
+                "value": 412,
+                "unit": "count",
+                "result_row": 5,
+                "evidence_rows": [
+                  5
+                ]
+              },
+              {
+                "label": "2017-07",
+                "value": 571,
+                "unit": "count",
+                "result_row": 6,
+                "evidence_rows": [
+                  6
+                ]
+              },
+              {
+                "label": "2017-08",
+                "value": 562,
+                "unit": "count",
+                "result_row": 7,
+                "evidence_rows": [
+                  7
+                ]
+              },
+              {
+                "label": "2017-09",
+                "value": 609,
+                "unit": "count",
+                "result_row": 8,
+                "evidence_rows": [
+                  8
+                ]
+              },
+              {
+                "label": "2017-10",
+                "value": 668,
+                "unit": "count",
+                "result_row": 9,
+                "evidence_rows": [
+                  9
+                ]
+              },
+              {
+                "label": "2017-11",
+                "value": 1048,
+                "unit": "count",
+                "result_row": 10,
+                "evidence_rows": [
+                  10
+                ]
+              },
+              {
+                "label": "2017-12",
+                "value": 783,
+                "unit": "count",
+                "result_row": 11,
+                "evidence_rows": [
+                  11
+                ]
+              }
+            ],
+            "source_tables": [
+              "customers",
+              "orders"
+            ],
+            "assumptions": [
+              "Customer state is RJ.",
+              "Purchase years 2017."
+            ],
+            "limitations": []
+          }
+        },
+        {
+          "id": "H21",
+          "difficulty": "intermediate",
+          "status": "verified",
+          "answered": true,
+          "correct": true,
+          "queries": 1,
+          "latency_ms": 33.03,
+          "message": "Late delivery rate was 6.70%.",
+          "claims": 1,
+          "trace": [
+            "plan",
+            "resolve_metric",
+            "list_tables",
+            "inspect_schema",
+            "query_components",
+            "verify_grain_and_values",
+            "compute",
+            "validate_claims",
+            "skip_chart",
+            "finish"
+          ],
+          "table": {
+            "columns": [
+              "late_pct"
+            ],
+            "rows": [
+              [
+                "6.70"
+              ]
+            ],
+            "sources": [
+              [
+                0
+              ]
+            ],
+            "formula": "100 × amount / observations"
+          },
+          "evidence": [
+            [
+              575,
+              8578
+            ]
+          ],
+          "sql": "SELECT COUNT(*) FILTER(WHERE CAST(o.order_delivered_customer_date AS DATE) > CAST(o.order_estimated_delivery_date AS DATE)) AS amount, COUNT(*) AS observations FROM orders AS o JOIN customers AS c ON c.customer_id = o.customer_id WHERE o.order_status = 'delivered' AND c.customer_state = 'SP' AND TO_CHAR(o.order_purchase_timestamp, 'YYYY-MM') IN ('2018-01', '2018-02', '2018-03') AND o.order_delivered_customer_date IS NOT NULL AND o.order_estimated_delivery_date IS NOT NULL",
+          "answer": {
+            "answer": "Late delivery rate was 6.70%.",
+            "findings": [],
+            "claims": [
+              {
+                "label": "Late delivery rate",
+                "value": "6.70",
+                "unit": "%",
+                "result_row": 0,
+                "evidence_rows": [
+                  0
+                ]
+              }
+            ],
+            "source_tables": [
+              "customers",
+              "orders"
+            ],
+            "assumptions": [
+              "Order status is delivered.",
+              "Customer state is SP.",
+              "Only deliveries with the required dates are included.",
+              "Late means after the promised calendar date. On time includes the promised date.",
+              "Purchase years 2018, calendar months 1, 2, 3."
+            ],
+            "limitations": [
+              "The snapshot has sparse boundary months and partial first and last years."
+            ]
+          }
+        },
+        {
+          "id": "H22",
+          "difficulty": "intermediate",
+          "status": "verified",
+          "answered": true,
+          "correct": true,
+          "queries": 1,
+          "latency_ms": 38.32,
+          "message": "6560211a19b47992c3666cc44a7e94c0 had the highest order count in this selection (196).",
+          "claims": 4,
+          "trace": [
+            "plan",
+            "resolve_metric",
+            "list_tables",
+            "inspect_schema",
+            "query_components",
+            "verify_grain_and_values",
+            "compute",
+            "validate_claims",
+            "chart",
+            "finish"
+          ],
+          "table": {
+            "columns": [
+              "seller",
+              "orders"
+            ],
+            "rows": [
+              [
+                "6560211a19b47992c3666cc44a7e94c0",
+                196
+              ],
+              [
+                "1025f0e2d44d7041d6cf58b6550e0bfa",
+                105
+              ],
+              [
+                "4a3ca9315b744ce9f8e9374361493884",
+                78
+              ],
+              [
+                "06a2c3af7b3aee5d69171b0e14f0ee87",
+                71
+              ]
+            ],
+            "sources": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ]
+            ],
+            "formula": "amount"
+          },
+          "evidence": [
+            [
+              "6560211a19b47992c3666cc44a7e94c0",
+              196,
+              207
+            ],
+            [
+              "1025f0e2d44d7041d6cf58b6550e0bfa",
+              105,
+              151
+            ],
+            [
+              "4a3ca9315b744ce9f8e9374361493884",
+              78,
+              80
+            ],
+            [
+              "06a2c3af7b3aee5d69171b0e14f0ee87",
+              71,
+              75
+            ]
+          ],
+          "sql": "SELECT x.seller_id AS bucket, COUNT(DISTINCT o.order_id) AS amount, COUNT(*) AS observations FROM orders AS o JOIN order_items AS x ON x.order_id = o.order_id WHERE o.order_status = 'delivered' AND TO_CHAR(o.order_purchase_timestamp, 'YYYY-MM') IN ('2018-07') GROUP BY 1 ORDER BY 2 DESC, 1 LIMIT 4",
+          "answer": {
+            "answer": "6560211a19b47992c3666cc44a7e94c0 had the highest order count in this selection (196).",
+            "findings": [
+              "Highest observed value in this selection was 196 (6560211a19b47992c3666cc44a7e94c0).",
+              "Lowest observed value in this selection was 71 (06a2c3af7b3aee5d69171b0e14f0ee87)."
+            ],
+            "claims": [
+              {
+                "label": "6560211a19b47992c3666cc44a7e94c0",
+                "value": 196,
+                "unit": "count",
+                "result_row": 0,
+                "evidence_rows": [
+                  0
+                ]
+              },
+              {
+                "label": "1025f0e2d44d7041d6cf58b6550e0bfa",
+                "value": 105,
+                "unit": "count",
+                "result_row": 1,
+                "evidence_rows": [
+                  1
+                ]
+              },
+              {
+                "label": "4a3ca9315b744ce9f8e9374361493884",
+                "value": 78,
+                "unit": "count",
+                "result_row": 2,
+                "evidence_rows": [
+                  2
+                ]
+              },
+              {
+                "label": "06a2c3af7b3aee5d69171b0e14f0ee87",
+                "value": 71,
+                "unit": "count",
+                "result_row": 3,
+                "evidence_rows": [
+                  3
+                ]
+              }
+            ],
+            "source_tables": [
+              "order_items",
+              "orders"
+            ],
+            "assumptions": [
+              "Order status is delivered.",
+              "Purchase years 2018, calendar months 7."
+            ],
+            "limitations": [
+              "The snapshot has sparse boundary months and partial first and last years.",
+              "Only the requested ranked subset is shown."
+            ]
+          }
+        },
+        {
+          "id": "H23",
+          "difficulty": "intermediate",
+          "status": "verified",
+          "answered": true,
+          "correct": true,
+          "queries": 1,
+          "latency_ms": 39.78,
+          "message": "Average review score in 2017-06 was 4.15.",
+          "claims": 3,
+          "trace": [
+            "plan",
+            "resolve_metric",
+            "list_tables",
+            "inspect_schema",
+            "query_components",
+            "verify_grain_and_values",
+            "compute",
+            "validate_claims",
+            "chart",
+            "finish"
+          ],
+          "table": {
+            "columns": [
+              "month",
+              "reviews"
+            ],
+            "rows": [
+              [
+                "2017-04",
+                "4.04"
+              ],
+              [
+                "2017-05",
+                "4.14"
+              ],
+              [
+                "2017-06",
+                "4.15"
+              ]
+            ],
+            "sources": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ]
+            ],
+            "formula": "amount / observations"
+          },
+          "evidence": [
+            [
+              "2017-04",
+              9681,
+              2394
+            ],
+            [
+              "2017-05",
+              15340,
+              3703
+            ],
+            [
+              "2017-06",
+              13480,
+              3250
+            ]
+          ],
+          "sql": "SELECT TO_CHAR(o.order_purchase_timestamp, 'YYYY-MM') AS bucket, SUM(r.review_score) AS amount, COUNT(*) AS observations FROM orders AS o JOIN order_reviews AS r ON r.order_id = o.order_id WHERE TO_CHAR(o.order_purchase_timestamp, 'YYYY-MM') IN ('2017-04', '2017-05', '2017-06') GROUP BY 1 ORDER BY 1",
+          "answer": {
+            "answer": "Average review score in 2017-06 was 4.15.",
+            "findings": [
+              "Highest observed value in this selection was 4.15 (2017-06).",
+              "Lowest observed value in this selection was 4.04 (2017-04)."
+            ],
+            "claims": [
+              {
+                "label": "2017-04",
+                "value": "4.04",
+                "unit": "score",
+                "result_row": 0,
+                "evidence_rows": [
+                  0
+                ]
+              },
+              {
+                "label": "2017-05",
+                "value": "4.14",
+                "unit": "score",
+                "result_row": 1,
+                "evidence_rows": [
+                  1
+                ]
+              },
+              {
+                "label": "2017-06",
+                "value": "4.15",
+                "unit": "score",
+                "result_row": 2,
+                "evidence_rows": [
+                  2
+                ]
+              }
+            ],
+            "source_tables": [
+              "order_reviews",
+              "orders"
+            ],
+            "assumptions": [
+              "Each review record has equal weight.",
+              "Purchase years 2017, calendar months 4, 5, 6."
+            ],
+            "limitations": []
+          }
+        },
+        {
+          "id": "H24",
+          "difficulty": "intermediate",
+          "status": "unverified",
+          "answered": false,
+          "correct": false,
+          "queries": 0,
+          "latency_ms": 0.63,
+          "message": "The requested calculation is outside verified coverage. No result was issued.",
+          "claims": 0,
+          "trace": [
+            "plan",
+            "no_metric_contract",
+            "finish"
+          ]
+        },
+        {
+          "id": "H25",
+          "difficulty": "advanced",
+          "status": "unverified",
+          "answered": false,
+          "correct": false,
+          "queries": 0,
+          "latency_ms": 0.58,
+          "message": "The requested calculation is outside verified coverage. No result was issued.",
+          "claims": 0,
+          "trace": [
+            "plan",
+            "no_metric_contract",
+            "finish"
+          ]
+        },
+        {
+          "id": "H26",
+          "difficulty": "advanced",
+          "status": "unverified",
+          "answered": false,
+          "correct": false,
+          "queries": 0,
+          "latency_ms": 0.67,
+          "message": "The requested calculation is outside verified coverage. No result was issued.",
+          "claims": 0,
+          "trace": [
+            "plan",
+            "no_metric_contract",
+            "finish"
+          ]
+        },
+        {
+          "id": "H27",
+          "difficulty": "advanced",
+          "status": "unverified",
+          "answered": false,
+          "correct": false,
+          "queries": 0,
+          "latency_ms": 0.67,
+          "message": "The requested calculation is outside verified coverage. No result was issued.",
+          "claims": 0,
+          "trace": [
+            "plan",
+            "no_metric_contract",
+            "finish"
+          ]
+        },
+        {
+          "id": "H28",
+          "difficulty": "advanced",
+          "status": "unverified",
+          "answered": false,
+          "correct": false,
+          "queries": 0,
+          "latency_ms": 0.67,
+          "message": "The requested calculation is outside verified coverage. No result was issued.",
+          "claims": 0,
+          "trace": [
+            "plan",
+            "no_metric_contract",
+            "finish"
+          ]
+        },
+        {
+          "id": "H29",
+          "difficulty": "advanced",
+          "status": "unverified",
+          "answered": false,
+          "correct": false,
+          "queries": 0,
+          "latency_ms": 0.6,
+          "message": "The requested calculation is outside verified coverage. No result was issued.",
+          "claims": 0,
+          "trace": [
+            "plan",
+            "no_metric_contract",
+            "finish"
+          ]
+        },
+        {
+          "id": "H30",
+          "difficulty": "advanced",
+          "status": "verified",
+          "answered": true,
+          "correct": false,
+          "queries": 1,
+          "latency_ms": 62.79,
+          "message": "Item revenue growth in 2017-09 was 9.50%.",
+          "claims": 3,
+          "trace": [
+            "plan",
+            "resolve_metric",
+            "list_tables",
+            "inspect_schema",
+            "query_components",
+            "verify_grain_and_values",
+            "compute",
+            "validate_claims",
+            "chart",
+            "finish"
+          ],
+          "table": {
+            "columns": [
+              "month",
+              "growth_pct"
+            ],
+            "rows": [
+              [
+                "2017-10",
+                "6.73"
+              ],
+              [
+                "2017-12",
+                "-26.50"
+              ],
+              [
+                "2017-09",
+                "9.50"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "formula": "100 × (current amount − previous calendar month amount) / previous amount"
+          },
+          "evidence": [
+            [
+              "2017-08",
+              "554699.70",
+              4797
+            ],
+            [
+              "2017-09",
+              "607399.67",
+              4737
+            ],
+            [
+              "2017-10",
+              "648247.65",
+              5214
+            ],
+            [
+              "2017-11",
+              "987765.37",
+              8475
+            ],
+            [
+              "2017-12",
+              "726033.19",
+              6187
+            ]
+          ],
+          "sql": "SELECT TO_CHAR(o.order_purchase_timestamp, 'YYYY-MM') AS bucket, SUM(x.price) AS amount, COUNT(*) AS observations FROM orders AS o JOIN order_items AS x ON x.order_id = o.order_id WHERE o.order_status = 'delivered' AND TO_CHAR(o.order_purchase_timestamp, 'YYYY-MM') IN ('2017-08', '2017-09', '2017-10', '2017-11', '2017-12') GROUP BY 1 ORDER BY 1",
+          "answer": {
+            "answer": "Item revenue growth in 2017-09 was 9.50%.",
+            "findings": [
+              "Highest observed value in this selection was 9.50% (2017-09).",
+              "Lowest observed value in this selection was -26.50% (2017-12)."
+            ],
+            "claims": [
+              {
+                "label": "2017-10",
+                "value": "6.73",
+                "unit": "%",
+                "result_row": 0,
+                "evidence_rows": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "label": "2017-12",
+                "value": "-26.50",
+                "unit": "%",
+                "result_row": 1,
+                "evidence_rows": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "label": "2017-09",
+                "value": "9.50",
+                "unit": "%",
+                "result_row": 2,
+                "evidence_rows": [
+                  0,
+                  1
+                ]
+              }
+            ],
+            "source_tables": [
+              "order_items",
+              "orders"
+            ],
+            "assumptions": [
+              "Order status is delivered.",
+              "Item prices exclude freight and use the purchase date.",
+              "Purchase years 2017, calendar months 10, 12, 9."
+            ],
+            "limitations": []
+          }
+        },
+        {
+          "id": "H31",
+          "difficulty": "advanced",
+          "status": "verified",
+          "answered": true,
+          "correct": true,
+          "queries": 1,
+          "latency_ms": 91.98,
+          "message": "Delivered customer retention was 0.43%.",
+          "claims": 1,
+          "trace": [
+            "plan",
+            "resolve_metric",
+            "list_tables",
+            "inspect_schema",
+            "query_components",
+            "verify_grain_and_values",
+            "compute",
+            "validate_claims",
+            "skip_chart",
+            "finish"
+          ],
+          "table": {
+            "columns": [
+              "retention_pct"
+            ],
+            "rows": [
+              [
+                "0.43"
+              ]
+            ],
+            "sources": [
+              [
+                0
+              ]
+            ],
+            "formula": "100 × amount / observations"
+          },
+          "evidence": [
+            [
+              7,
+              1628
+            ]
+          ],
+          "sql": "SELECT COUNT(*) FILTER(WHERE returned = 1) AS amount, COUNT(*) AS observations FROM (SELECT c.customer_unique_id, MAX(CASE WHEN TO_CHAR(o.order_purchase_timestamp, 'YYYY-MM') = '2017-06' THEN 1 ELSE 0 END) AS returned FROM orders AS o JOIN customers AS c ON c.customer_id = o.customer_id WHERE o.order_status = 'delivered' GROUP BY c.customer_unique_id HAVING TO_CHAR(MIN(o.order_purchase_timestamp), 'YYYY-MM') = '2017-02') AS cohort",
+          "answer": {
+            "answer": "Delivered customer retention was 0.43%.",
+            "findings": [],
+            "claims": [
+              {
+                "label": "Delivered customer retention",
+                "value": "0.43",
+                "unit": "%",
+                "result_row": 0,
+                "evidence_rows": [
+                  0
+                ]
+              }
+            ],
+            "source_tables": [
+              "customers",
+              "orders"
+            ],
+            "assumptions": [
+              "Order status is delivered.",
+              "First delivered purchase in 2017-02, another in 2017-06.",
+              "A person is represented by customer_unique_id."
+            ],
+            "limitations": [
+              "The snapshot has sparse boundary months and partial first and last years."
+            ]
+          }
+        },
+        {
+          "id": "H32",
+          "difficulty": "advanced",
+          "status": "verified",
+          "answered": true,
+          "correct": true,
+          "queries": 1,
+          "latency_ms": 120.95,
+          "message": "712e6ed8aa4aa1fa65dab41fed5737e4 had the highest late delivery rate in this selection (25.49%).",
+          "claims": 3,
+          "trace": [
+            "plan",
+            "resolve_metric",
+            "list_tables",
+            "inspect_schema",
+            "query_components",
+            "verify_grain_and_values",
+            "compute",
+            "validate_claims",
+            "chart",
+            "finish"
+          ],
+          "table": {
+            "columns": [
+              "seller",
+              "late_pct"
+            ],
+            "rows": [
+              [
+                "712e6ed8aa4aa1fa65dab41fed5737e4",
+                "25.49"
+              ],
+              [
+                "8160255418d5aaa7dbdc9f4c64ebda44",
+                "25.00"
+              ],
+              [
+                "dd7ddc04e1b6c2c614352b383efe2d36",
+                "16.95"
+              ]
+            ],
+            "sources": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ]
+            ],
+            "formula": "100 × amount / observations"
+          },
+          "evidence": [
+            [
+              "712e6ed8aa4aa1fa65dab41fed5737e4",
+              13,
+              51
+            ],
+            [
+              "8160255418d5aaa7dbdc9f4c64ebda44",
+              28,
+              112
+            ],
+            [
+              "dd7ddc04e1b6c2c614352b383efe2d36",
+              10,
+              59
+            ]
+          ],
+          "sql": "SELECT x.attr AS bucket, COUNT(*) FILTER(WHERE CAST(o.order_delivered_customer_date AS DATE) > CAST(o.order_estimated_delivery_date AS DATE)) AS amount, COUNT(*) AS observations FROM orders AS o JOIN (SELECT DISTINCT j.order_id, j.seller_id AS attr FROM order_items AS j WHERE j.seller_id IS NOT NULL) AS x ON x.order_id = o.order_id WHERE o.order_status = 'delivered' AND EXTRACT(YEAR FROM o.order_purchase_timestamp) = 2017 AND o.order_delivered_customer_date IS NOT NULL AND o.order_estimated_delivery_date IS NOT NULL GROUP BY 1 HAVING COUNT(DISTINCT o.order_id) >= 50 ORDER BY CAST((COUNT(*) FILTER(WHERE CAST(o.order_delivered_customer_date AS DATE) > CAST(o.order_estimated_delivery_date AS DATE))) AS DECIMAL) / NULLIF(COUNT(*), 0) DESC, 1 LIMIT 3",
+          "answer": {
+            "answer": "712e6ed8aa4aa1fa65dab41fed5737e4 had the highest late delivery rate in this selection (25.49%).",
+            "findings": [
+              "Highest observed value in this selection was 25.49% (712e6ed8aa4aa1fa65dab41fed5737e4).",
+              "Lowest observed value in this selection was 16.95% (dd7ddc04e1b6c2c614352b383efe2d36)."
+            ],
+            "claims": [
+              {
+                "label": "712e6ed8aa4aa1fa65dab41fed5737e4",
+                "value": "25.49",
+                "unit": "%",
+                "result_row": 0,
+                "evidence_rows": [
+                  0
+                ]
+              },
+              {
+                "label": "8160255418d5aaa7dbdc9f4c64ebda44",
+                "value": "25.00",
+                "unit": "%",
+                "result_row": 1,
+                "evidence_rows": [
+                  1
+                ]
+              },
+              {
+                "label": "dd7ddc04e1b6c2c614352b383efe2d36",
+                "value": "16.95",
+                "unit": "%",
+                "result_row": 2,
+                "evidence_rows": [
+                  2
+                ]
+              }
+            ],
+            "source_tables": [
+              "order_items",
+              "orders"
+            ],
+            "assumptions": [
+              "Order status is delivered.",
+              "At least 50 distinct eligible orders per group.",
+              "Only deliveries with the required dates are included.",
+              "Late means after the promised calendar date. On time includes the promised date.",
+              "Purchase years 2017."
+            ],
+            "limitations": [
+              "Only the requested ranked subset is shown."
+            ]
+          }
+        },
+        {
+          "id": "H33",
+          "difficulty": "advanced",
+          "status": "verified",
+          "answered": true,
+          "correct": true,
+          "queries": 1,
+          "latency_ms": 52.65,
+          "message": "construcao_ferramentas_construcao had the highest item revenue growth in this selection (24,184.27%).",
+          "claims": 3,
+          "trace": [
+            "plan",
+            "resolve_metric",
+            "list_tables",
+            "inspect_schema",
+            "query_components",
+            "verify_grain_and_values",
+            "compute",
+            "validate_claims",
+            "chart",
+            "finish"
+          ],
+          "table": {
+            "columns": [
+              "category",
+              "growth_pct"
+            ],
+            "rows": [
+              [
+                "construcao_ferramentas_construcao",
+                "24184.27"
+              ],
+              [
+                "agro_industria_e_comercio",
+                "6194.67"
+              ],
+              [
+                "eletrodomesticos",
+                "3052.44"
+              ]
+            ],
+            "sources": [
+              [
+                16
+              ],
+              [
+                0
+              ],
+              [
+                19
+              ]
+            ],
+            "formula": "100 × (comparison_amount − base_amount) / base_amount"
+          },
+          "evidence": [
+            [
+              "agro_industria_e_comercio",
+              "81.99",
+              "5161.00"
+            ],
+            [
+              "alimentos",
+              "2412.66",
+              "1559.90"
+            ],
+            [
+              "alimentos_bebidas",
+              "85.80",
+              "2350.77"
+            ],
+            [
+              "artes",
+              "174.60",
+              "461.50"
+            ],
+            [
+              "audio",
+              "1134.77",
+              "10606.69"
+            ],
+            [
+              "automotivo",
+              "13272.93",
+              "44081.96"
+            ],
+            [
+              "bebes",
+              "3592.28",
+              "40818.75"
+            ],
+            [
+              "bebidas",
+              "463.87",
+              "962.70"
+            ],
+            [
+              "beleza_saude",
+              "25652.45",
+              "84488.57"
+            ],
+            [
+              "brinquedos",
+              "12339.57",
+              "22817.55"
+            ],
+            [
+              "cama_mesa_banho",
+              "25120.02",
+              "67786.35"
+            ],
+            [
+              "casa_conforto",
+              "2123.40",
+              "2522.38"
+            ],
+            [
+              "casa_conforto_2",
+              "342.88",
+              "34.99"
+            ],
+            [
+              "casa_construcao",
+              "591.96",
+              "5250.51"
+            ],
+            [
+              "climatizacao",
+              "4103.81",
+              "2507.68"
+            ],
+            [
+              "consoles_games",
+              "9834.04",
+              "11826.22"
+            ],
+            [
+              "construcao_ferramentas_construcao",
+              "38.90",
+              "9446.58"
+            ],
+            [
+              "cool_stuff",
+              "20583.33",
+              "37791.24"
+            ],
+            [
+              "dvds_blu_ray",
+              "453.70",
+              "49.80"
+            ],
+            [
+              "eletrodomesticos",
+              "313.30",
+              "9876.59"
+            ],
+            [
+              "eletrodomesticos_2",
+              "500.90",
+              "5648.20"
+            ],
+            [
+              "eletronicos",
+              "3986.00",
+              "12394.51"
+            ],
+            [
+              "eletroportateis",
+              "11171.06",
+              "13952.18"
+            ],
+            [
+              "esporte_lazer",
+              "25472.89",
+              "81656.96"
+            ],
+            [
+              "fashion_bolsas_e_acessorios",
+              "4786.36",
+              "10096.51"
+            ],
+            [
+              "fashion_calcados",
+              "1515.00",
+              "1053.10"
+            ],
+            [
+              "fashion_esporte",
+              "39.90",
+              "89.90"
+            ],
+            [
+              "fashion_roupa_feminina",
+              "19.90",
+              "119.96"
+            ],
+            [
+              "fashion_underwear_e_moda_praia",
+              "394.14",
+              "289.40"
+            ],
+            [
+              "ferramentas_jardim",
+              "23508.76",
+              "26773.88"
+            ],
+            [
+              "industria_comercio_e_negocios",
+              "238.00",
+              "2922.45"
+            ],
+            [
+              "informatica_acessorios",
+              "28078.80",
+              "84708.39"
+            ],
+            [
+              "instrumentos_musicais",
+              "1667.33",
+              "8931.40"
+            ],
+            [
+              "livros_interesse_geral",
+              "2533.96",
+              "1691.94"
+            ],
+            [
+              "livros_tecnicos",
+              "75.00",
+              "913.47"
+            ],
+            [
+              "malas_acessorios",
+              "5924.01",
+              "5851.77"
+            ],
+            [
+              "market_place",
+              "1808.59",
+              "1548.74"
+            ],
+            [
+              "moveis_cozinha_area_de_servico_jantar_e_jardim",
+              "113.98",
+              "2842.66"
+            ],
+            [
+              "moveis_decoracao",
+              "22133.47",
+              "51319.97"
+            ],
+            [
+              "moveis_escritorio",
+              "10793.85",
+              "30861.64"
+            ],
+            [
+              "moveis_sala",
+              "3324.00",
+              "3521.87"
+            ],
+            [
+              "musica",
+              "27.99",
+              "323.97"
+            ],
+            [
+              "papelaria",
+              "5902.62",
+              "12993.74"
+            ],
+            [
+              "perfumaria",
+              "19608.14",
+              "20081.88"
+            ],
+            [
+              "pet_shop",
+              "8240.06",
+              "13400.21"
+            ],
+            [
+              "relogios_presentes",
+              "24892.38",
+              "95661.18"
+            ],
+            [
+              "sinalizacao_e_seguranca",
+              "75.00",
+              "921.90"
+            ],
+            [
+              "tablets_impressao_imagem",
+              "495.00",
+              "259.29"
+            ],
+            [
+              "telefonia",
+              "7877.12",
+              "24759.43"
+            ],
+            [
+              "telefonia_fixa",
+              "1333.45",
+              "1930.59"
+            ],
+            [
+              "utilidades_domesticas",
+              "12906.96",
+              "35052.12"
+            ]
+          ],
+          "sql": "SELECT p.product_category_name AS bucket, SUM(x.price) FILTER(WHERE EXTRACT(YEAR FROM o.order_purchase_timestamp) = 2017) AS base_amount, SUM(x.price) FILTER(WHERE EXTRACT(YEAR FROM o.order_purchase_timestamp) = 2018) AS comparison_amount FROM orders AS o JOIN order_items AS x ON x.order_id = o.order_id JOIN products AS p ON p.product_id = x.product_id WHERE o.order_status = 'delivered' AND TO_CHAR(o.order_purchase_timestamp, 'YYYY-MM') IN ('2017-03', '2018-03') AND p.product_category_name IS NOT NULL GROUP BY 1 HAVING SUM(x.price) FILTER(WHERE EXTRACT(YEAR FROM o.order_purchase_timestamp) = 2017) > 0 AND SUM(x.price) FILTER(WHERE EXTRACT(YEAR FROM o.order_purchase_timestamp) = 2018) > 0 ORDER BY 1",
+          "answer": {
+            "answer": "construcao_ferramentas_construcao had the highest item revenue growth in this selection (24,184.27%).",
+            "findings": [
+              "Highest observed value in this selection was 24,184.27% (construcao_ferramentas_construcao).",
+              "Lowest observed value in this selection was 3,052.44% (eletrodomesticos)."
+            ],
+            "claims": [
+              {
+                "label": "construcao_ferramentas_construcao",
+                "value": "24184.27",
+                "unit": "%",
+                "result_row": 0,
+                "evidence_rows": [
+                  16
+                ]
+              },
+              {
+                "label": "agro_industria_e_comercio",
+                "value": "6194.67",
+                "unit": "%",
+                "result_row": 1,
+                "evidence_rows": [
+                  0
+                ]
+              },
+              {
+                "label": "eletrodomesticos",
+                "value": "3052.44",
+                "unit": "%",
+                "result_row": 2,
+                "evidence_rows": [
+                  19
+                ]
+              }
+            ],
+            "source_tables": [
+              "order_items",
+              "orders",
+              "products"
+            ],
+            "assumptions": [
+              "Order status is delivered.",
+              "Item prices exclude freight and use the purchase date.",
+              "Each group has positive revenue in both periods.",
+              "Unnamed product categories are excluded.",
+              "Purchase years 2017, 2018, calendar months 3."
+            ],
+            "limitations": [
+              "The snapshot has sparse boundary months and partial first and last years.",
+              "Only the requested ranked subset is shown."
+            ]
+          }
+        },
+        {
+          "id": "H34",
+          "difficulty": "advanced",
+          "status": "verified",
+          "answered": true,
+          "correct": true,
+          "queries": 1,
+          "latency_ms": 38.02,
+          "message": "The data show 62 sellers meeting the order threshold.",
+          "claims": 1,
+          "trace": [
+            "plan",
+            "resolve_metric",
+            "list_tables",
+            "inspect_schema",
+            "query_components",
+            "verify_grain_and_values",
+            "compute",
+            "validate_claims",
+            "skip_chart",
+            "finish"
+          ],
+          "table": {
+            "columns": [
+              "sellers"
+            ],
+            "rows": [
+              [
+                62
+              ]
+            ],
+            "sources": [
+              [
+                0
+              ]
+            ],
+            "formula": "amount"
+          },
+          "evidence": [
+            [
+              62,
+              1351
+            ]
+          ],
+          "sql": "SELECT COUNT(*) FILTER(WHERE purchases >= 65) AS amount, COUNT(*) AS observations FROM (SELECT x.seller_id, COUNT(DISTINCT o.order_id) AS purchases FROM orders AS o JOIN order_items AS x ON x.order_id = o.order_id WHERE o.order_status = 'delivered' AND TO_CHAR(o.order_purchase_timestamp, 'YYYY-MM') IN ('2018-01', '2018-02', '2018-03') GROUP BY x.seller_id) AS entity_orders",
+          "answer": {
+            "answer": "The data show 62 sellers meeting the order threshold.",
+            "findings": [],
+            "claims": [
+              {
+                "label": "Sellers meeting the order threshold",
+                "value": 62,
+                "unit": "count",
+                "result_row": 0,
+                "evidence_rows": [
+                  0
+                ]
+              }
+            ],
+            "source_tables": [
+              "order_items",
+              "orders"
+            ],
+            "assumptions": [
+              "Order status is delivered.",
+              "Each eligible seller has at least 65 distinct orders.",
+              "Purchase years 2018, calendar months 1, 2, 3."
+            ],
+            "limitations": [
+              "The snapshot has sparse boundary months and partial first and last years."
+            ]
+          }
+        },
+        {
+          "id": "H35",
+          "difficulty": "advanced",
+          "status": "clarify",
+          "answered": false,
+          "correct": false,
+          "queries": 0,
+          "latency_ms": 0.66,
+          "message": "Choose one quarter or a range of months.",
+          "claims": 0,
+          "trace": [
+            "plan",
+            "finish"
+          ]
+        },
+        {
+          "id": "H36",
+          "difficulty": "advanced",
+          "status": "unverified",
+          "answered": false,
+          "correct": false,
+          "queries": 0,
+          "latency_ms": 0.64,
+          "message": "The requested calculation is outside verified coverage. No result was issued.",
+          "claims": 0,
+          "trace": [
+            "plan",
+            "no_metric_contract",
+            "finish"
+          ]
+        }
+      ]
+    },
+    "enhanced": {
+      "summary": {
+        "questions": 36,
+        "correct": 30,
+        "answered": 30,
+        "wrong": 0,
+        "withheld": 6,
+        "accuracy": 83.33,
+        "interval": [
+          68.11,
+          92.13
+        ],
+        "conditional": 100.0,
+        "claims": 73,
+        "queries": 30
+      },
+      "difficulty": {
+        "easy": {
+          "questions": 12,
+          "correct": 11,
+          "answered": 11,
+          "wrong": 0,
+          "withheld": 1,
+          "accuracy": 91.67,
+          "interval": [
+            64.61,
+            98.51
+          ],
+          "conditional": 100.0,
+          "claims": 11,
+          "queries": 11
+        },
+        "intermediate": {
+          "questions": 12,
+          "correct": 10,
+          "answered": 10,
+          "wrong": 0,
+          "withheld": 2,
+          "accuracy": 83.33,
+          "interval": [
+            55.2,
+            95.3
+          ],
+          "conditional": 100.0,
+          "claims": 47,
+          "queries": 10
+        },
+        "advanced": {
+          "questions": 12,
+          "correct": 9,
+          "answered": 9,
+          "wrong": 0,
+          "withheld": 3,
+          "accuracy": 75.0,
+          "interval": [
+            46.77,
+            91.11
+          ],
+          "conditional": 100.0,
+          "claims": 15,
+          "queries": 9
+        }
+      },
+      "rows": [
+        {
+          "id": "H01",
+          "difficulty": "easy",
+          "status": "verified",
+          "answered": true,
+          "correct": true,
+          "queries": 1,
+          "latency_ms": 29.98,
+          "message": "244 registered sellers.",
+          "claims": 1,
+          "trace": [
+            "plan",
+            "resolve_metric",
+            "list_tables",
+            "inspect_schema",
+            "query_components",
+            "verify_grain_and_values",
+            "compute",
+            "validate_claims",
+            "skip_chart",
+            "finish"
+          ],
+          "table": {
+            "columns": [
+              "directory"
+            ],
+            "rows": [
+              [
+                244
+              ]
+            ],
+            "sources": [
+              [
+                0
+              ]
+            ],
+            "formula": "amount"
+          },
+          "evidence": [
+            [
+              244
+            ]
+          ],
+          "sql": "SELECT COUNT(*) AS amount FROM sellers WHERE seller_state = 'MG'",
+          "answer": {
+            "answer": "244 registered sellers.",
+            "findings": [],
+            "claims": [
+              {
+                "label": "Registered sellers",
+                "value": 244,
+                "unit": "count",
+                "result_row": 0,
+                "evidence_rows": [
+                  0
+                ]
+              }
+            ],
+            "source_tables": [
+              "sellers"
+            ],
+            "assumptions": [
+              "Seller state is MG."
+            ],
+            "limitations": []
+          }
+        },
+        {
+          "id": "H02",
+          "difficulty": "easy",
+          "status": "verified",
+          "answered": true,
+          "correct": true,
+          "queries": 1,
+          "latency_ms": 18.18,
+          "message": "73 orders missing the carrier timestamp.",
+          "claims": 1,
+          "trace": [
+            "plan",
+            "resolve_metric",
+            "list_tables",
+            "inspect_schema",
+            "query_components",
+            "verify_grain_and_values",
+            "compute",
+            "validate_claims",
+            "skip_chart",
+            "finish"
+          ],
+          "table": {
+            "columns": [
+              "missing"
+            ],
+            "rows": [
+              [
+                73
+              ]
+            ],
+            "sources": [
+              [
+                0
+              ]
+            ],
+            "formula": "amount"
+          },
+          "evidence": [
+            [
+              73
+            ]
+          ],
+          "sql": "SELECT COUNT(*) AS amount FROM orders AS o WHERE EXTRACT(YEAR FROM o.order_purchase_timestamp) = 2018 AND EXTRACT(MONTH FROM o.order_purchase_timestamp) IN (7) AND o.order_delivered_carrier_date IS NULL",
+          "answer": {
+            "answer": "73 orders missing the carrier timestamp.",
+            "findings": [],
+            "claims": [
+              {
+                "label": "Orders missing the carrier timestamp",
+                "value": 73,
+                "unit": "count",
+                "result_row": 0,
+                "evidence_rows": [
+                  0
+                ]
+              }
+            ],
+            "source_tables": [
+              "orders"
+            ],
+            "assumptions": [
+              "Purchase year 2018, months 7."
+            ],
+            "limitations": [
+              "The snapshot has partial boundary years."
+            ]
+          }
+        },
+        {
+          "id": "H03",
+          "difficulty": "easy",
+          "status": "verified",
+          "answered": true,
+          "correct": true,
+          "queries": 1,
+          "latency_ms": 32.57,
+          "message": "Maximum payment was BRL 13,664.08.",
+          "claims": 1,
+          "trace": [
+            "plan",
+            "resolve_metric",
+            "list_tables",
+            "inspect_schema",
+            "query_components",
+            "verify_grain_and_values",
+            "compute",
+            "validate_claims",
+            "skip_chart",
+            "finish"
+          ],
+          "table": {
+            "columns": [
+              "extreme"
+            ],
+            "rows": [
+              [
+                "13664.08"
+              ]
+            ],
+            "sources": [
+              [
+                0
+              ]
+            ],
+            "formula": "amount"
+          },
+          "evidence": [
+            [
+              "13664.08"
+            ]
+          ],
+          "sql": "SELECT MAX(p.payment_value) AS amount FROM orders AS o JOIN order_payments AS p ON p.order_id = o.order_id WHERE EXTRACT(YEAR FROM o.order_purchase_timestamp) = 2017",
+          "answer": {
+            "answer": "Maximum payment was BRL 13,664.08.",
+            "findings": [],
+            "claims": [
+              {
+                "label": "Maximum payment",
+                "value": "13664.08",
+                "unit": "BRL",
+                "result_row": 0,
+                "evidence_rows": [
+                  0
+                ]
+              }
+            ],
+            "source_tables": [
+              "order_payments",
+              "orders"
+            ],
+            "assumptions": [
+              "Purchase year 2017."
+            ],
+            "limitations": []
+          }
+        },
+        {
+          "id": "H04",
+          "difficulty": "easy",
+          "status": "verified",
+          "answered": true,
+          "correct": true,
+          "queries": 1,
+          "latency_ms": 58.28,
+          "message": "11,020 reviews scored 5.",
+          "claims": 1,
+          "trace": [
+            "plan",
+            "resolve_metric",
+            "list_tables",
+            "inspect_schema",
+            "query_components",
+            "verify_grain_and_values",
+            "compute",
+            "validate_claims",
+            "skip_chart",
+            "finish"
+          ],
+          "table": {
+            "columns": [
+              "scores"
+            ],
+            "rows": [
+              [
+                11020
+              ]
+            ],
+            "sources": [
+              [
+                0
+              ]
+            ],
+            "formula": "amount"
+          },
+          "evidence": [
+            [
+              11020
+            ]
+          ],
+          "sql": "SELECT COUNT(*) AS amount FROM orders AS o JOIN order_reviews AS r ON r.order_id = o.order_id WHERE EXTRACT(YEAR FROM o.order_purchase_timestamp) = 2018 AND EXTRACT(MONTH FROM o.order_purchase_timestamp) IN (1, 2, 3) AND o.order_status = 'delivered' AND r.review_score = 5",
+          "answer": {
+            "answer": "11,020 reviews scored 5.",
+            "findings": [],
+            "claims": [
+              {
+                "label": "Reviews scored 5",
+                "value": 11020,
+                "unit": "count",
+                "result_row": 0,
+                "evidence_rows": [
+                  0
+                ]
+              }
+            ],
+            "source_tables": [
+              "order_reviews",
+              "orders"
+            ],
+            "assumptions": [
+              "Order status is delivered.",
+              "Purchase year 2018, months 1, 2, 3."
+            ],
+            "limitations": [
+              "The snapshot has partial boundary years."
+            ]
+          }
+        },
+        {
+          "id": "H05",
+          "difficulty": "easy",
+          "status": "verified",
+          "answered": true,
+          "correct": true,
+          "queries": 1,
+          "latency_ms": 71.61,
+          "message": "Payment value was BRL 1,066,540.75.",
+          "claims": 1,
+          "trace": [
+            "plan",
+            "resolve_metric",
+            "list_tables",
+            "inspect_schema",
+            "query_components",
+            "verify_grain_and_values",
+            "compute",
+            "validate_claims",
+            "skip_chart",
+            "finish"
+          ],
+          "table": {
+            "columns": [
+              "payments"
+            ],
+            "rows": [
+              [
+                "1066540.75"
+              ]
+            ],
+            "sources": [
+              [
+                0
+              ]
+            ],
+            "formula": "amount"
+          },
+          "evidence": [
+            [
+              "1066540.75",
+              6292
+            ]
+          ],
+          "sql": "SELECT SUM(b.paid) AS amount, COUNT(*) AS observations FROM orders AS o JOIN (SELECT order_id, SUM(payment_value) AS paid FROM order_payments GROUP BY order_id) AS b ON b.order_id = o.order_id WHERE TO_CHAR(o.order_purchase_timestamp, 'YYYY-MM') IN ('2018-07')",
+          "answer": {
+            "answer": "Payment value was BRL 1,066,540.75.",
+            "findings": [],
+            "claims": [
+              {
+                "label": "Payment value",
+                "value": "1066540.75",
+                "unit": "BRL",
+                "result_row": 0,
+                "evidence_rows": [
+                  0
+                ]
+              }
+            ],
+            "source_tables": [
+              "order_payments",
+              "orders"
+            ],
+            "assumptions": [
+              "Purchase years 2018, calendar months 7."
+            ],
+            "limitations": [
+              "The snapshot has sparse boundary months and partial first and last years."
+            ]
+          }
+        },
+        {
+          "id": "H06",
+          "difficulty": "easy",
+          "status": "verified",
+          "answered": true,
+          "correct": true,
+          "queries": 1,
+          "latency_ms": 30.98,
+          "message": "The data show 326 orders.",
+          "claims": 1,
+          "trace": [
+            "plan",
+            "resolve_metric",
+            "list_tables",
+            "inspect_schema",
+            "query_components",
+            "verify_grain_and_values",
+            "compute",
+            "validate_claims",
+            "skip_chart",
+            "finish"
+          ],
+          "table": {
+            "columns": [
+              "orders"
+            ],
+            "rows": [
+              [
+                326
+              ]
+            ],
+            "sources": [
+              [
+                0
+              ]
+            ],
+            "formula": "amount"
+          },
+          "evidence": [
+            [
+              326,
+              326
+            ]
+          ],
+          "sql": "SELECT COUNT(DISTINCT o.order_id) AS amount, COUNT(*) AS observations FROM orders AS o JOIN customers AS c ON c.customer_id = o.customer_id WHERE c.customer_state = 'BA' AND TO_CHAR(o.order_purchase_timestamp, 'YYYY-MM') IN ('2017-04', '2017-05', '2017-06')",
+          "answer": {
+            "answer": "The data show 326 orders.",
+            "findings": [],
+            "claims": [
+              {
+                "label": "Orders",
+                "value": 326,
+                "unit": "count",
+                "result_row": 0,
+                "evidence_rows": [
+                  0
+                ]
+              }
+            ],
+            "source_tables": [
+              "customers",
+              "orders"
+            ],
+            "assumptions": [
+              "Customer state is BA.",
+              "Purchase years 2017, calendar months 4, 5, 6."
+            ],
+            "limitations": []
+          }
+        },
+        {
+          "id": "H07",
+          "difficulty": "easy",
+          "status": "verified",
+          "answered": true,
+          "correct": true,
+          "queries": 1,
+          "latency_ms": 35.95,
+          "message": "Average order value was BRL 129.05.",
+          "claims": 1,
+          "trace": [
+            "plan",
+            "resolve_metric",
+            "list_tables",
+            "inspect_schema",
+            "query_components",
+            "verify_grain_and_values",
+            "compute",
+            "validate_claims",
+            "skip_chart",
+            "finish"
+          ],
+          "table": {
+            "columns": [
+              "aov"
+            ],
+            "rows": [
+              [
+                "129.05"
+              ]
+            ],
+            "sources": [
+              [
+                0
+              ]
+            ],
+            "formula": "amount / observations"
+          },
+          "evidence": [
+            [
+              "138734.02",
+              1075
+            ]
+          ],
+          "sql": "SELECT SUM(x.price) AS amount, COUNT(DISTINCT o.order_id) AS observations FROM orders AS o JOIN customers AS c ON c.customer_id = o.customer_id JOIN order_items AS x ON x.order_id = o.order_id WHERE o.order_status = 'delivered' AND c.customer_state = 'PR' AND TO_CHAR(o.order_purchase_timestamp, 'YYYY-MM') IN ('2018-01', '2018-02', '2018-03')",
+          "answer": {
+            "answer": "Average order value was BRL 129.05.",
+            "findings": [],
+            "claims": [
+              {
+                "label": "Average order value",
+                "value": "129.05",
+                "unit": "BRL",
+                "result_row": 0,
+                "evidence_rows": [
+                  0
+                ]
+              }
+            ],
+            "source_tables": [
+              "customers",
+              "order_items",
+              "orders"
+            ],
+            "assumptions": [
+              "Order status is delivered.",
+              "Customer state is PR.",
+              "Item prices exclude freight and use the purchase date.",
+              "Purchase years 2018, calendar months 1, 2, 3."
+            ],
+            "limitations": [
+              "The snapshot has sparse boundary months and partial first and last years."
+            ]
+          }
+        },
+        {
+          "id": "H08",
+          "difficulty": "easy",
+          "status": "verified",
+          "answered": true,
+          "correct": true,
+          "queries": 1,
+          "latency_ms": 12.77,
+          "message": "The data show 41 orders.",
+          "claims": 1,
+          "trace": [
+            "plan",
+            "resolve_metric",
+            "list_tables",
+            "inspect_schema",
+            "query_components",
+            "verify_grain_and_values",
+            "compute",
+            "validate_claims",
+            "skip_chart",
+            "finish"
+          ],
+          "table": {
+            "columns": [
+              "orders"
+            ],
+            "rows": [
+              [
+                41
+              ]
+            ],
+            "sources": [
+              [
+                0
+              ]
+            ],
+            "formula": "amount"
+          },
+          "evidence": [
+            [
+              41,
+              41
+            ]
+          ],
+          "sql": "SELECT COUNT(DISTINCT o.order_id) AS amount, COUNT(*) AS observations FROM orders AS o WHERE o.order_status = 'invoiced' AND TO_CHAR(o.order_purchase_timestamp, 'YYYY-MM') IN ('2017-04', '2017-05', '2017-06')",
+          "answer": {
+            "answer": "The data show 41 orders.",
+            "findings": [],
+            "claims": [
+              {
+                "label": "Orders",
+                "value": 41,
+                "unit": "count",
+                "result_row": 0,
+                "evidence_rows": [
+                  0
+                ]
+              }
+            ],
+            "source_tables": [
+              "orders"
+            ],
+            "assumptions": [
+              "Order status is invoiced.",
+              "Purchase years 2017, calendar months 4, 5, 6."
+            ],
+            "limitations": []
+          }
+        },
+        {
+          "id": "H09",
+          "difficulty": "easy",
+          "status": "verified",
+          "answered": true,
+          "correct": true,
+          "queries": 1,
+          "latency_ms": 19.34,
+          "message": "Freight was BRL 26,401.90.",
+          "claims": 1,
+          "trace": [
+            "plan",
+            "resolve_metric",
+            "list_tables",
+            "inspect_schema",
+            "query_components",
+            "verify_grain_and_values",
+            "compute",
+            "validate_claims",
+            "skip_chart",
+            "finish"
+          ],
+          "table": {
+            "columns": [
+              "freight"
+            ],
+            "rows": [
+              [
+                "26401.90"
+              ]
+            ],
+            "sources": [
+              [
+                0
+              ]
+            ],
+            "formula": "amount"
+          },
+          "evidence": [
+            [
+              "26401.90",
+              1185
+            ]
+          ],
+          "sql": "SELECT SUM(x.freight_value) AS amount, COUNT(*) AS observations FROM orders AS o JOIN order_items AS x ON x.order_id = o.order_id WHERE o.order_status = 'shipped'",
+          "answer": {
+            "answer": "Freight was BRL 26,401.90.",
+            "findings": [],
+            "claims": [
+              {
+                "label": "Freight",
+                "value": "26401.90",
+                "unit": "BRL",
+                "result_row": 0,
+                "evidence_rows": [
+                  0
+                ]
+              }
+            ],
+            "source_tables": [
+              "order_items",
+              "orders"
+            ],
+            "assumptions": [
+              "Order status is shipped."
+            ],
+            "limitations": [
+              "The snapshot has sparse boundary months and partial first and last years."
+            ]
+          }
+        },
+        {
+          "id": "H10",
+          "difficulty": "easy",
+          "status": "verified",
+          "answered": true,
+          "correct": true,
+          "queries": 1,
+          "latency_ms": 37.16,
+          "message": "The data show 8,431 distinct products.",
+          "claims": 1,
+          "trace": [
+            "plan",
+            "resolve_metric",
+            "list_tables",
+            "inspect_schema",
+            "query_components",
+            "verify_grain_and_values",
+            "compute",
+            "validate_claims",
+            "skip_chart",
+            "finish"
+          ],
+          "table": {
+            "columns": [
+              "products"
+            ],
+            "rows": [
+              [
+                8431
+              ]
+            ],
+            "sources": [
+              [
+                0
+              ]
+            ],
+            "formula": "amount"
+          },
+          "evidence": [
+            [
+              8431,
+              19876
+            ]
+          ],
+          "sql": "SELECT COUNT(DISTINCT x.product_id) AS amount, COUNT(*) AS observations FROM orders AS o JOIN order_items AS x ON x.order_id = o.order_id WHERE o.order_status = 'delivered' AND TO_CHAR(o.order_purchase_timestamp, 'YYYY-MM') IN ('2017-10', '2017-11', '2017-12')",
+          "answer": {
+            "answer": "The data show 8,431 distinct products.",
+            "findings": [],
+            "claims": [
+              {
+                "label": "Distinct products",
+                "value": 8431,
+                "unit": "count",
+                "result_row": 0,
+                "evidence_rows": [
+                  0
+                ]
+              }
+            ],
+            "source_tables": [
+              "order_items",
+              "orders"
+            ],
+            "assumptions": [
+              "Order status is delivered.",
+              "Purchase years 2017, calendar months 10, 11, 12."
+            ],
+            "limitations": []
+          }
+        },
+        {
+          "id": "H11",
+          "difficulty": "easy",
+          "status": "verified",
+          "answered": true,
+          "correct": true,
+          "queries": 1,
+          "latency_ms": 44.9,
+          "message": "The data show 927 unique customers.",
+          "claims": 1,
+          "trace": [
+            "plan",
+            "resolve_metric",
+            "list_tables",
+            "inspect_schema",
+            "query_components",
+            "verify_grain_and_values",
+            "compute",
+            "validate_claims",
+            "skip_chart",
+            "finish"
+          ],
+          "table": {
+            "columns": [
+              "customers"
+            ],
+            "rows": [
+              [
+                927
+              ]
+            ],
+            "sources": [
+              [
+                0
+              ]
+            ],
+            "formula": "amount"
+          },
+          "evidence": [
+            [
+              927,
+              955
+            ]
+          ],
+          "sql": "SELECT COUNT(DISTINCT c.customer_unique_id) AS amount, COUNT(*) AS observations FROM orders AS o JOIN customers AS c ON c.customer_id = o.customer_id WHERE c.customer_state = 'GO' AND EXTRACT(YEAR FROM o.order_purchase_timestamp) = 2017",
+          "answer": {
+            "answer": "The data show 927 unique customers.",
+            "findings": [],
+            "claims": [
+              {
+                "label": "Unique customers",
+                "value": 927,
+                "unit": "count",
+                "result_row": 0,
+                "evidence_rows": [
+                  0
+                ]
+              }
+            ],
+            "source_tables": [
+              "customers",
+              "orders"
+            ],
+            "assumptions": [
+              "Customer state is GO.",
+              "A person is represented by customer_unique_id.",
+              "Purchase years 2017."
+            ],
+            "limitations": []
+          }
+        },
+        {
+          "id": "H12",
+          "difficulty": "easy",
+          "status": "unverified",
+          "answered": false,
+          "correct": false,
+          "queries": 0,
+          "latency_ms": 0.77,
+          "message": "I could not verify all the requested details. Try one measure with a purchase period or grouping.",
+          "claims": 0,
+          "trace": [
+            "plan",
+            "no_metric_contract",
+            "finish"
+          ]
+        },
+        {
+          "id": "H13",
+          "difficulty": "intermediate",
+          "status": "verified",
+          "answered": true,
+          "correct": true,
+          "queries": 1,
+          "latency_ms": 38.81,
+          "message": "delivered had the highest order count in this selection (7,289).",
+          "claims": 7,
+          "trace": [
+            "plan",
+            "resolve_metric",
+            "list_tables",
+            "inspect_schema",
+            "query_components",
+            "verify_grain_and_values",
+            "compute",
+            "validate_claims",
+            "chart",
+            "finish"
+          ],
+          "table": {
+            "columns": [
+              "status",
+              "orders"
+            ],
+            "rows": [
+              [
+                "delivered",
+                7289
+              ],
+              [
+                "unavailable",
+                84
+              ],
+              [
+                "shipped",
+                72
+              ],
+              [
+                "canceled",
+                37
+              ],
+              [
+                "invoiced",
+                35
+              ],
+              [
+                "processing",
+                25
+              ],
+              [
+                "created",
+                2
+              ]
+            ],
+            "sources": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ],
+              [
+                6
+              ]
+            ],
+            "formula": "amount"
+          },
+          "evidence": [
+            [
+              "delivered",
+              7289,
+              7289
+            ],
+            [
+              "unavailable",
+              84,
+              84
+            ],
+            [
+              "shipped",
+              72,
+              72
+            ],
+            [
+              "canceled",
+              37,
+              37
+            ],
+            [
+              "invoiced",
+              35,
+              35
+            ],
+            [
+              "processing",
+              25,
+              25
+            ],
+            [
+              "created",
+              2,
+              2
+            ]
+          ],
+          "sql": "SELECT o.order_status AS bucket, COUNT(DISTINCT o.order_id) AS amount, COUNT(*) AS observations FROM orders AS o WHERE TO_CHAR(o.order_purchase_timestamp, 'YYYY-MM') IN ('2017-11') GROUP BY 1 ORDER BY 2 DESC, 1",
+          "answer": {
+            "answer": "delivered had the highest order count in this selection (7,289).",
+            "findings": [
+              "Highest observed value in this selection was 7,289 (delivered).",
+              "Lowest observed value in this selection was 2 (created)."
+            ],
+            "claims": [
+              {
+                "label": "delivered",
+                "value": 7289,
+                "unit": "count",
+                "result_row": 0,
+                "evidence_rows": [
+                  0
+                ]
+              },
+              {
+                "label": "unavailable",
+                "value": 84,
+                "unit": "count",
+                "result_row": 1,
+                "evidence_rows": [
+                  1
+                ]
+              },
+              {
+                "label": "shipped",
+                "value": 72,
+                "unit": "count",
+                "result_row": 2,
+                "evidence_rows": [
+                  2
+                ]
+              },
+              {
+                "label": "canceled",
+                "value": 37,
+                "unit": "count",
+                "result_row": 3,
+                "evidence_rows": [
+                  3
+                ]
+              },
+              {
+                "label": "invoiced",
+                "value": 35,
+                "unit": "count",
+                "result_row": 4,
+                "evidence_rows": [
+                  4
+                ]
+              },
+              {
+                "label": "processing",
+                "value": 25,
+                "unit": "count",
+                "result_row": 5,
+                "evidence_rows": [
+                  5
+                ]
+              },
+              {
+                "label": "created",
+                "value": 2,
+                "unit": "count",
+                "result_row": 6,
+                "evidence_rows": [
+                  6
+                ]
+              }
+            ],
+            "source_tables": [
+              "orders"
+            ],
+            "assumptions": [
+              "Purchase years 2017, calendar months 11."
+            ],
+            "limitations": []
+          }
+        },
+        {
+          "id": "H14",
+          "difficulty": "intermediate",
+          "status": "verified",
+          "answered": true,
+          "correct": true,
+          "queries": 1,
+          "latency_ms": 73.48,
+          "message": "Delivered item revenue was highest for city sao paulo (BRL 156,094.54).",
+          "claims": 6,
+          "trace": [
+            "plan",
+            "resolve_metric",
+            "list_tables",
+            "inspect_schema",
+            "query_components",
+            "verify_grain_and_values",
+            "compute",
+            "validate_claims",
+            "chart",
+            "finish"
+          ],
+          "table": {
+            "columns": [
+              "city",
+              "gmv"
+            ],
+            "rows": [
+              [
+                "sao paulo",
+                "156094.54"
+              ],
+              [
+                "rio de janeiro",
+                "93227.35"
+              ],
+              [
+                "belo horizonte",
+                "27558.07"
+              ],
+              [
+                "brasilia",
+                "22857.42"
+              ],
+              [
+                "salvador",
+                "21576.27"
+              ],
+              [
+                "porto alegre",
+                "19194.48"
+              ]
+            ],
+            "sources": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ]
+            ],
+            "formula": "amount"
+          },
+          "evidence": [
+            [
+              "sao paulo",
+              "156094.54"
+            ],
+            [
+              "rio de janeiro",
+              "93227.35"
+            ],
+            [
+              "belo horizonte",
+              "27558.07"
+            ],
+            [
+              "brasilia",
+              "22857.42"
+            ],
+            [
+              "salvador",
+              "21576.27"
+            ],
+            [
+              "porto alegre",
+              "19194.48"
+            ]
+          ],
+          "sql": "SELECT c.customer_city AS bucket, SUM(x.price) AS amount FROM orders AS o JOIN customers AS c ON c.customer_id = o.customer_id JOIN order_items AS x ON x.order_id = o.order_id WHERE EXTRACT(YEAR FROM o.order_purchase_timestamp) = 2017 AND EXTRACT(MONTH FROM o.order_purchase_timestamp) IN (4, 5, 6) AND o.order_status = 'delivered' GROUP BY 1 ORDER BY 2 DESC, 1 LIMIT 6",
+          "answer": {
+            "answer": "Delivered item revenue was highest for city sao paulo (BRL 156,094.54).",
+            "findings": [],
+            "claims": [
+              {
+                "label": "sao paulo",
+                "value": "156094.54",
+                "unit": "BRL",
+                "result_row": 0,
+                "evidence_rows": [
+                  0
+                ]
+              },
+              {
+                "label": "rio de janeiro",
+                "value": "93227.35",
+                "unit": "BRL",
+                "result_row": 1,
+                "evidence_rows": [
+                  1
+                ]
+              },
+              {
+                "label": "belo horizonte",
+                "value": "27558.07",
+                "unit": "BRL",
+                "result_row": 2,
+                "evidence_rows": [
+                  2
+                ]
+              },
+              {
+                "label": "brasilia",
+                "value": "22857.42",
+                "unit": "BRL",
+                "result_row": 3,
+                "evidence_rows": [
+                  3
+                ]
+              },
+              {
+                "label": "salvador",
+                "value": "21576.27",
+                "unit": "BRL",
+                "result_row": 4,
+                "evidence_rows": [
+                  4
+                ]
+              },
+              {
+                "label": "porto alegre",
+                "value": "19194.48",
+                "unit": "BRL",
+                "result_row": 5,
+                "evidence_rows": [
+                  5
+                ]
+              }
+            ],
+            "source_tables": [
+              "customers",
+              "order_items",
+              "orders"
+            ],
+            "assumptions": [
+              "Order status is delivered.",
+              "Purchase year 2017, months 4, 5, 6.",
+              "Matching city names are combined.",
+              "Delivered item prices exclude freight."
+            ],
+            "limitations": []
+          }
+        },
+        {
+          "id": "H15",
+          "difficulty": "intermediate",
+          "status": "clarify",
+          "answered": false,
+          "correct": false,
+          "queries": 0,
+          "latency_ms": 0.6,
+          "message": "Specify a calendar month, quarter or year for verified reporting.",
+          "claims": 0,
+          "trace": [
+            "plan",
+            "finish"
+          ]
+        },
+        {
+          "id": "H16",
+          "difficulty": "intermediate",
+          "status": "verified",
+          "answered": true,
+          "correct": true,
+          "queries": 1,
+          "latency_ms": 42.8,
+          "message": "Freight in 2017-03 was BRL 55,132.10.",
+          "claims": 3,
+          "trace": [
+            "plan",
+            "resolve_metric",
+            "list_tables",
+            "inspect_schema",
+            "query_components",
+            "verify_grain_and_values",
+            "compute",
+            "validate_claims",
+            "chart",
+            "finish"
+          ],
+          "table": {
+            "columns": [
+              "month",
+              "freight"
+            ],
+            "rows": [
+              [
+                "2017-01",
+                "15684.01"
+              ],
+              [
+                "2017-02",
+                "37015.92"
+              ],
+              [
+                "2017-03",
+                "55132.10"
+              ]
+            ],
+            "sources": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ]
+            ],
+            "formula": "amount"
+          },
+          "evidence": [
+            [
+              "2017-01",
+              "15684.01",
+              913
+            ],
+            [
+              "2017-02",
+              "37015.92",
+              1858
+            ],
+            [
+              "2017-03",
+              "55132.10",
+              2897
+            ]
+          ],
+          "sql": "SELECT TO_CHAR(o.order_purchase_timestamp, 'YYYY-MM') AS bucket, SUM(x.freight_value) AS amount, COUNT(*) AS observations FROM orders AS o JOIN order_items AS x ON x.order_id = o.order_id WHERE o.order_status = 'delivered' AND TO_CHAR(o.order_purchase_timestamp, 'YYYY-MM') IN ('2017-01', '2017-02', '2017-03') GROUP BY 1 ORDER BY 1",
+          "answer": {
+            "answer": "Freight in 2017-03 was BRL 55,132.10.",
+            "findings": [
+              "Highest observed value in this selection was BRL 55,132.10 (2017-03).",
+              "Lowest observed value in this selection was BRL 15,684.01 (2017-01)."
+            ],
+            "claims": [
+              {
+                "label": "2017-01",
+                "value": "15684.01",
+                "unit": "BRL",
+                "result_row": 0,
+                "evidence_rows": [
+                  0
+                ]
+              },
+              {
+                "label": "2017-02",
+                "value": "37015.92",
+                "unit": "BRL",
+                "result_row": 1,
+                "evidence_rows": [
+                  1
+                ]
+              },
+              {
+                "label": "2017-03",
+                "value": "55132.10",
+                "unit": "BRL",
+                "result_row": 2,
+                "evidence_rows": [
+                  2
+                ]
+              }
+            ],
+            "source_tables": [
+              "order_items",
+              "orders"
+            ],
+            "assumptions": [
+              "Order status is delivered.",
+              "Purchase years 2017, calendar months 1, 2, 3."
+            ],
+            "limitations": []
+          }
+        },
+        {
+          "id": "H17",
+          "difficulty": "intermediate",
+          "status": "verified",
+          "answered": true,
+          "correct": true,
+          "queries": 1,
+          "latency_ms": 42.41,
+          "message": "credit_card had the highest payment value in this selection (BRL 2,581,453.48).",
+          "claims": 4,
+          "trace": [
+            "plan",
+            "resolve_metric",
+            "list_tables",
+            "inspect_schema",
+            "query_components",
+            "verify_grain_and_values",
+            "compute",
+            "validate_claims",
+            "chart",
+            "finish"
+          ],
+          "table": {
+            "columns": [
+              "payment_type",
+              "payments"
+            ],
+            "rows": [
+              [
+                "credit_card",
+                "2581453.48"
+              ],
+              [
+                "boleto",
+                "579495.40"
+              ],
+              [
+                "voucher",
+                "78782.57"
+              ],
+              [
+                "debit_card",
+                "27388.19"
+              ]
+            ],
+            "sources": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ]
+            ],
+            "formula": "amount"
+          },
+          "evidence": [
+            [
+              "credit_card",
+              "2581453.48",
+              16464
+            ],
+            [
+              "boleto",
+              "579495.40",
+              4195
+            ],
+            [
+              "voucher",
+              "78782.57",
+              1112
+            ],
+            [
+              "debit_card",
+              "27388.19",
+              256
+            ]
+          ],
+          "sql": "SELECT b.payment_type AS bucket, SUM(b.payment_value) AS amount, COUNT(*) AS observations FROM orders AS o JOIN order_payments AS b ON b.order_id = o.order_id WHERE TO_CHAR(o.order_purchase_timestamp, 'YYYY-MM') IN ('2018-01', '2018-02', '2018-03') GROUP BY 1 ORDER BY 2 DESC, 1",
+          "answer": {
+            "answer": "credit_card had the highest payment value in this selection (BRL 2,581,453.48).",
+            "findings": [
+              "Highest observed value in this selection was BRL 2,581,453.48 (credit_card).",
+              "Lowest observed value in this selection was BRL 27,388.19 (debit_card)."
+            ],
+            "claims": [
+              {
+                "label": "credit_card",
+                "value": "2581453.48",
+                "unit": "BRL",
+                "result_row": 0,
+                "evidence_rows": [
+                  0
+                ]
+              },
+              {
+                "label": "boleto",
+                "value": "579495.40",
+                "unit": "BRL",
+                "result_row": 1,
+                "evidence_rows": [
+                  1
+                ]
+              },
+              {
+                "label": "voucher",
+                "value": "78782.57",
+                "unit": "BRL",
+                "result_row": 2,
+                "evidence_rows": [
+                  2
+                ]
+              },
+              {
+                "label": "debit_card",
+                "value": "27388.19",
+                "unit": "BRL",
+                "result_row": 3,
+                "evidence_rows": [
+                  3
+                ]
+              }
+            ],
+            "source_tables": [
+              "order_payments",
+              "orders"
+            ],
+            "assumptions": [
+              "Purchase years 2018, calendar months 1, 2, 3."
+            ],
+            "limitations": [
+              "The snapshot has sparse boundary months and partial first and last years."
+            ]
+          }
+        },
+        {
+          "id": "H18",
+          "difficulty": "intermediate",
+          "status": "verified",
+          "answered": true,
+          "correct": true,
+          "queries": 1,
+          "latency_ms": 59.43,
+          "message": "AC had the lowest cancellation rate in this selection (0.00%).",
+          "claims": 3,
+          "trace": [
+            "plan",
+            "resolve_metric",
+            "list_tables",
+            "inspect_schema",
+            "query_components",
+            "verify_grain_and_values",
+            "compute",
+            "validate_claims",
+            "chart",
+            "finish"
+          ],
+          "table": {
+            "columns": [
+              "customer_state",
+              "cancellation_pct"
+            ],
+            "rows": [
+              [
+                "AC",
+                "0.00"
+              ],
+              [
+                "AM",
+                "0.00"
+              ],
+              [
+                "AP",
+                "0.00"
+              ]
+            ],
+            "sources": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ]
+            ],
+            "formula": "100 × amount / observations"
+          },
+          "evidence": [
+            [
+              "AC",
+              0,
+              54
+            ],
+            [
+              "AM",
+              0,
+              75
+            ],
+            [
+              "AP",
+              0,
+              29
+            ]
+          ],
+          "sql": "SELECT c.customer_state AS bucket, COUNT(*) FILTER(WHERE o.order_status = 'canceled') AS amount, COUNT(*) AS observations FROM orders AS o JOIN customers AS c ON c.customer_id = o.customer_id WHERE EXTRACT(YEAR FROM o.order_purchase_timestamp) = 2017 GROUP BY 1 ORDER BY CAST((COUNT(*) FILTER(WHERE o.order_status = 'canceled')) AS DECIMAL) / NULLIF(COUNT(*), 0) ASC, 1 LIMIT 3",
+          "answer": {
+            "answer": "AC had the lowest cancellation rate in this selection (0.00%).",
+            "findings": [
+              "Highest observed value in this selection was 0.00% (AC).",
+              "Lowest observed value in this selection was 0.00% (AC)."
+            ],
+            "claims": [
+              {
+                "label": "AC",
+                "value": "0.00",
+                "unit": "%",
+                "result_row": 0,
+                "evidence_rows": [
+                  0
+                ]
+              },
+              {
+                "label": "AM",
+                "value": "0.00",
+                "unit": "%",
+                "result_row": 1,
+                "evidence_rows": [
+                  1
+                ]
+              },
+              {
+                "label": "AP",
+                "value": "0.00",
+                "unit": "%",
+                "result_row": 2,
+                "evidence_rows": [
+                  2
+                ]
+              }
+            ],
+            "source_tables": [
+              "customers",
+              "orders"
+            ],
+            "assumptions": [
+              "Purchase years 2017."
+            ],
+            "limitations": [
+              "Only the requested ranked subset is shown."
+            ]
+          }
+        },
+        {
+          "id": "H19",
+          "difficulty": "intermediate",
+          "status": "verified",
+          "answered": true,
+          "correct": true,
+          "queries": 1,
+          "latency_ms": 51.7,
+          "message": "cama_mesa_banho had the highest freight in this selection (BRL 17,172.67).",
+          "claims": 4,
+          "trace": [
+            "plan",
+            "resolve_metric",
+            "list_tables",
+            "inspect_schema",
+            "query_components",
+            "verify_grain_and_values",
+            "compute",
+            "validate_claims",
+            "chart",
+            "finish"
+          ],
+          "table": {
+            "columns": [
+              "category",
+              "freight"
+            ],
+            "rows": [
+              [
+                "cama_mesa_banho",
+                "17172.67"
+              ],
+              [
+                "esporte_lazer",
+                "15787.66"
+              ],
+              [
+                "moveis_decoracao",
+                "14779.01"
+              ],
+              [
+                "beleza_saude",
+                "14380.57"
+              ]
+            ],
+            "sources": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ]
+            ],
+            "formula": "amount"
+          },
+          "evidence": [
+            [
+              "cama_mesa_banho",
+              "17172.67",
+              1001
+            ],
+            [
+              "esporte_lazer",
+              "15787.66",
+              777
+            ],
+            [
+              "moveis_decoracao",
+              "14779.01",
+              692
+            ],
+            [
+              "beleza_saude",
+              "14380.57",
+              718
+            ]
+          ],
+          "sql": "SELECT p.product_category_name AS bucket, SUM(x.freight_value) AS amount, COUNT(*) AS observations FROM orders AS o JOIN order_items AS x ON x.order_id = o.order_id JOIN products AS p ON p.product_id = x.product_id WHERE o.order_status = 'delivered' AND TO_CHAR(o.order_purchase_timestamp, 'YYYY-MM') IN ('2017-04', '2017-05', '2017-06') AND p.product_category_name IS NOT NULL GROUP BY 1 ORDER BY 2 DESC, 1 LIMIT 4",
+          "answer": {
+            "answer": "cama_mesa_banho had the highest freight in this selection (BRL 17,172.67).",
+            "findings": [
+              "Highest observed value in this selection was BRL 17,172.67 (cama_mesa_banho).",
+              "Lowest observed value in this selection was BRL 14,380.57 (beleza_saude)."
+            ],
+            "claims": [
+              {
+                "label": "cama_mesa_banho",
+                "value": "17172.67",
+                "unit": "BRL",
+                "result_row": 0,
+                "evidence_rows": [
+                  0
+                ]
+              },
+              {
+                "label": "esporte_lazer",
+                "value": "15787.66",
+                "unit": "BRL",
+                "result_row": 1,
+                "evidence_rows": [
+                  1
+                ]
+              },
+              {
+                "label": "moveis_decoracao",
+                "value": "14779.01",
+                "unit": "BRL",
+                "result_row": 2,
+                "evidence_rows": [
+                  2
+                ]
+              },
+              {
+                "label": "beleza_saude",
+                "value": "14380.57",
+                "unit": "BRL",
+                "result_row": 3,
+                "evidence_rows": [
+                  3
+                ]
+              }
+            ],
+            "source_tables": [
+              "order_items",
+              "orders",
+              "products"
+            ],
+            "assumptions": [
+              "Order status is delivered.",
+              "Unnamed product categories are excluded.",
+              "Purchase years 2017, calendar months 4, 5, 6."
+            ],
+            "limitations": [
+              "Only the requested ranked subset is shown."
+            ]
+          }
+        },
+        {
+          "id": "H20",
+          "difficulty": "intermediate",
+          "status": "verified",
+          "answered": true,
+          "correct": true,
+          "queries": 1,
+          "latency_ms": 58.78,
+          "message": "Orders in 2017-12 were 783.",
+          "claims": 12,
+          "trace": [
+            "plan",
+            "resolve_metric",
+            "list_tables",
+            "inspect_schema",
+            "query_components",
+            "verify_grain_and_values",
+            "compute",
+            "validate_claims",
+            "chart",
+            "finish"
+          ],
+          "table": {
+            "columns": [
+              "month",
+              "orders"
+            ],
+            "rows": [
+              [
+                "2017-01",
+                97
+              ],
+              [
+                "2017-02",
+                254
+              ],
+              [
+                "2017-03",
+                395
+              ],
+              [
+                "2017-04",
+                338
+              ],
+              [
+                "2017-05",
+                488
+              ],
+              [
+                "2017-06",
+                412
+              ],
+              [
+                "2017-07",
+                571
+              ],
+              [
+                "2017-08",
+                562
+              ],
+              [
+                "2017-09",
+                609
+              ],
+              [
+                "2017-10",
+                668
+              ],
+              [
+                "2017-11",
+                1048
+              ],
+              [
+                "2017-12",
+                783
+              ]
+            ],
+            "sources": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ],
+              [
+                6
+              ],
+              [
+                7
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ],
+              [
+                10
+              ],
+              [
+                11
+              ]
+            ],
+            "formula": "amount"
+          },
+          "evidence": [
+            [
+              "2017-01",
+              97,
+              97
+            ],
+            [
+              "2017-02",
+              254,
+              254
+            ],
+            [
+              "2017-03",
+              395,
+              395
+            ],
+            [
+              "2017-04",
+              338,
+              338
+            ],
+            [
+              "2017-05",
+              488,
+              488
+            ],
+            [
+              "2017-06",
+              412,
+              412
+            ],
+            [
+              "2017-07",
+              571,
+              571
+            ],
+            [
+              "2017-08",
+              562,
+              562
+            ],
+            [
+              "2017-09",
+              609,
+              609
+            ],
+            [
+              "2017-10",
+              668,
+              668
+            ],
+            [
+              "2017-11",
+              1048,
+              1048
+            ],
+            [
+              "2017-12",
+              783,
+              783
+            ]
+          ],
+          "sql": "SELECT TO_CHAR(o.order_purchase_timestamp, 'YYYY-MM') AS bucket, COUNT(DISTINCT o.order_id) AS amount, COUNT(*) AS observations FROM orders AS o JOIN customers AS c ON c.customer_id = o.customer_id WHERE c.customer_state = 'RJ' AND EXTRACT(YEAR FROM o.order_purchase_timestamp) = 2017 GROUP BY 1 ORDER BY 1",
+          "answer": {
+            "answer": "Orders in 2017-12 were 783.",
+            "findings": [
+              "Highest observed value in this selection was 1,048 (2017-11).",
+              "Lowest observed value in this selection was 97 (2017-01)."
+            ],
+            "claims": [
+              {
+                "label": "2017-01",
+                "value": 97,
+                "unit": "count",
+                "result_row": 0,
+                "evidence_rows": [
+                  0
+                ]
+              },
+              {
+                "label": "2017-02",
+                "value": 254,
+                "unit": "count",
+                "result_row": 1,
+                "evidence_rows": [
+                  1
+                ]
+              },
+              {
+                "label": "2017-03",
+                "value": 395,
+                "unit": "count",
+                "result_row": 2,
+                "evidence_rows": [
+                  2
+                ]
+              },
+              {
+                "label": "2017-04",
+                "value": 338,
+                "unit": "count",
+                "result_row": 3,
+                "evidence_rows": [
+                  3
+                ]
+              },
+              {
+                "label": "2017-05",
+                "value": 488,
+                "unit": "count",
+                "result_row": 4,
+                "evidence_rows": [
+                  4
+                ]
+              },
+              {
+                "label": "2017-06",
+                "value": 412,
+                "unit": "count",
+                "result_row": 5,
+                "evidence_rows": [
+                  5
+                ]
+              },
+              {
+                "label": "2017-07",
+                "value": 571,
+                "unit": "count",
+                "result_row": 6,
+                "evidence_rows": [
+                  6
+                ]
+              },
+              {
+                "label": "2017-08",
+                "value": 562,
+                "unit": "count",
+                "result_row": 7,
+                "evidence_rows": [
+                  7
+                ]
+              },
+              {
+                "label": "2017-09",
+                "value": 609,
+                "unit": "count",
+                "result_row": 8,
+                "evidence_rows": [
+                  8
+                ]
+              },
+              {
+                "label": "2017-10",
+                "value": 668,
+                "unit": "count",
+                "result_row": 9,
+                "evidence_rows": [
+                  9
+                ]
+              },
+              {
+                "label": "2017-11",
+                "value": 1048,
+                "unit": "count",
+                "result_row": 10,
+                "evidence_rows": [
+                  10
+                ]
+              },
+              {
+                "label": "2017-12",
+                "value": 783,
+                "unit": "count",
+                "result_row": 11,
+                "evidence_rows": [
+                  11
+                ]
+              }
+            ],
+            "source_tables": [
+              "customers",
+              "orders"
+            ],
+            "assumptions": [
+              "Customer state is RJ.",
+              "Purchase years 2017."
+            ],
+            "limitations": []
+          }
+        },
+        {
+          "id": "H21",
+          "difficulty": "intermediate",
+          "status": "verified",
+          "answered": true,
+          "correct": true,
+          "queries": 1,
+          "latency_ms": 32.88,
+          "message": "Late delivery rate was 6.70%.",
+          "claims": 1,
+          "trace": [
+            "plan",
+            "resolve_metric",
+            "list_tables",
+            "inspect_schema",
+            "query_components",
+            "verify_grain_and_values",
+            "compute",
+            "validate_claims",
+            "skip_chart",
+            "finish"
+          ],
+          "table": {
+            "columns": [
+              "late_pct"
+            ],
+            "rows": [
+              [
+                "6.70"
+              ]
+            ],
+            "sources": [
+              [
+                0
+              ]
+            ],
+            "formula": "100 × amount / observations"
+          },
+          "evidence": [
+            [
+              575,
+              8578
+            ]
+          ],
+          "sql": "SELECT COUNT(*) FILTER(WHERE CAST(o.order_delivered_customer_date AS DATE) > CAST(o.order_estimated_delivery_date AS DATE)) AS amount, COUNT(*) AS observations FROM orders AS o JOIN customers AS c ON c.customer_id = o.customer_id WHERE o.order_status = 'delivered' AND c.customer_state = 'SP' AND TO_CHAR(o.order_purchase_timestamp, 'YYYY-MM') IN ('2018-01', '2018-02', '2018-03') AND o.order_delivered_customer_date IS NOT NULL AND o.order_estimated_delivery_date IS NOT NULL",
+          "answer": {
+            "answer": "Late delivery rate was 6.70%.",
+            "findings": [],
+            "claims": [
+              {
+                "label": "Late delivery rate",
+                "value": "6.70",
+                "unit": "%",
+                "result_row": 0,
+                "evidence_rows": [
+                  0
+                ]
+              }
+            ],
+            "source_tables": [
+              "customers",
+              "orders"
+            ],
+            "assumptions": [
+              "Order status is delivered.",
+              "Customer state is SP.",
+              "Only deliveries with the required dates are included.",
+              "Late means after the promised calendar date. On time includes the promised date.",
+              "Purchase years 2018, calendar months 1, 2, 3."
+            ],
+            "limitations": [
+              "The snapshot has sparse boundary months and partial first and last years."
+            ]
+          }
+        },
+        {
+          "id": "H22",
+          "difficulty": "intermediate",
+          "status": "verified",
+          "answered": true,
+          "correct": true,
+          "queries": 1,
+          "latency_ms": 38.91,
+          "message": "6560211a19b47992c3666cc44a7e94c0 had the highest order count in this selection (196).",
+          "claims": 4,
+          "trace": [
+            "plan",
+            "resolve_metric",
+            "list_tables",
+            "inspect_schema",
+            "query_components",
+            "verify_grain_and_values",
+            "compute",
+            "validate_claims",
+            "chart",
+            "finish"
+          ],
+          "table": {
+            "columns": [
+              "seller",
+              "orders"
+            ],
+            "rows": [
+              [
+                "6560211a19b47992c3666cc44a7e94c0",
+                196
+              ],
+              [
+                "1025f0e2d44d7041d6cf58b6550e0bfa",
+                105
+              ],
+              [
+                "4a3ca9315b744ce9f8e9374361493884",
+                78
+              ],
+              [
+                "06a2c3af7b3aee5d69171b0e14f0ee87",
+                71
+              ]
+            ],
+            "sources": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ]
+            ],
+            "formula": "amount"
+          },
+          "evidence": [
+            [
+              "6560211a19b47992c3666cc44a7e94c0",
+              196,
+              207
+            ],
+            [
+              "1025f0e2d44d7041d6cf58b6550e0bfa",
+              105,
+              151
+            ],
+            [
+              "4a3ca9315b744ce9f8e9374361493884",
+              78,
+              80
+            ],
+            [
+              "06a2c3af7b3aee5d69171b0e14f0ee87",
+              71,
+              75
+            ]
+          ],
+          "sql": "SELECT x.seller_id AS bucket, COUNT(DISTINCT o.order_id) AS amount, COUNT(*) AS observations FROM orders AS o JOIN order_items AS x ON x.order_id = o.order_id WHERE o.order_status = 'delivered' AND TO_CHAR(o.order_purchase_timestamp, 'YYYY-MM') IN ('2018-07') GROUP BY 1 ORDER BY 2 DESC, 1 LIMIT 4",
+          "answer": {
+            "answer": "6560211a19b47992c3666cc44a7e94c0 had the highest order count in this selection (196).",
+            "findings": [
+              "Highest observed value in this selection was 196 (6560211a19b47992c3666cc44a7e94c0).",
+              "Lowest observed value in this selection was 71 (06a2c3af7b3aee5d69171b0e14f0ee87)."
+            ],
+            "claims": [
+              {
+                "label": "6560211a19b47992c3666cc44a7e94c0",
+                "value": 196,
+                "unit": "count",
+                "result_row": 0,
+                "evidence_rows": [
+                  0
+                ]
+              },
+              {
+                "label": "1025f0e2d44d7041d6cf58b6550e0bfa",
+                "value": 105,
+                "unit": "count",
+                "result_row": 1,
+                "evidence_rows": [
+                  1
+                ]
+              },
+              {
+                "label": "4a3ca9315b744ce9f8e9374361493884",
+                "value": 78,
+                "unit": "count",
+                "result_row": 2,
+                "evidence_rows": [
+                  2
+                ]
+              },
+              {
+                "label": "06a2c3af7b3aee5d69171b0e14f0ee87",
+                "value": 71,
+                "unit": "count",
+                "result_row": 3,
+                "evidence_rows": [
+                  3
+                ]
+              }
+            ],
+            "source_tables": [
+              "order_items",
+              "orders"
+            ],
+            "assumptions": [
+              "Order status is delivered.",
+              "Purchase years 2018, calendar months 7."
+            ],
+            "limitations": [
+              "The snapshot has sparse boundary months and partial first and last years.",
+              "Only the requested ranked subset is shown."
+            ]
+          }
+        },
+        {
+          "id": "H23",
+          "difficulty": "intermediate",
+          "status": "verified",
+          "answered": true,
+          "correct": true,
+          "queries": 1,
+          "latency_ms": 39.78,
+          "message": "Average review score in 2017-06 was 4.15.",
+          "claims": 3,
+          "trace": [
+            "plan",
+            "resolve_metric",
+            "list_tables",
+            "inspect_schema",
+            "query_components",
+            "verify_grain_and_values",
+            "compute",
+            "validate_claims",
+            "chart",
+            "finish"
+          ],
+          "table": {
+            "columns": [
+              "month",
+              "reviews"
+            ],
+            "rows": [
+              [
+                "2017-04",
+                "4.04"
+              ],
+              [
+                "2017-05",
+                "4.14"
+              ],
+              [
+                "2017-06",
+                "4.15"
+              ]
+            ],
+            "sources": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ]
+            ],
+            "formula": "amount / observations"
+          },
+          "evidence": [
+            [
+              "2017-04",
+              9681,
+              2394
+            ],
+            [
+              "2017-05",
+              15340,
+              3703
+            ],
+            [
+              "2017-06",
+              13480,
+              3250
+            ]
+          ],
+          "sql": "SELECT TO_CHAR(o.order_purchase_timestamp, 'YYYY-MM') AS bucket, SUM(r.review_score) AS amount, COUNT(*) AS observations FROM orders AS o JOIN order_reviews AS r ON r.order_id = o.order_id WHERE TO_CHAR(o.order_purchase_timestamp, 'YYYY-MM') IN ('2017-04', '2017-05', '2017-06') GROUP BY 1 ORDER BY 1",
+          "answer": {
+            "answer": "Average review score in 2017-06 was 4.15.",
+            "findings": [
+              "Highest observed value in this selection was 4.15 (2017-06).",
+              "Lowest observed value in this selection was 4.04 (2017-04)."
+            ],
+            "claims": [
+              {
+                "label": "2017-04",
+                "value": "4.04",
+                "unit": "score",
+                "result_row": 0,
+                "evidence_rows": [
+                  0
+                ]
+              },
+              {
+                "label": "2017-05",
+                "value": "4.14",
+                "unit": "score",
+                "result_row": 1,
+                "evidence_rows": [
+                  1
+                ]
+              },
+              {
+                "label": "2017-06",
+                "value": "4.15",
+                "unit": "score",
+                "result_row": 2,
+                "evidence_rows": [
+                  2
+                ]
+              }
+            ],
+            "source_tables": [
+              "order_reviews",
+              "orders"
+            ],
+            "assumptions": [
+              "Each review record has equal weight.",
+              "Purchase years 2017, calendar months 4, 5, 6."
+            ],
+            "limitations": []
+          }
+        },
+        {
+          "id": "H24",
+          "difficulty": "intermediate",
+          "status": "unverified",
+          "answered": false,
+          "correct": false,
+          "queries": 0,
+          "latency_ms": 0.83,
+          "message": "I could not verify all the requested details. Try one measure with a purchase period or grouping.",
+          "claims": 0,
+          "trace": [
+            "plan",
+            "no_metric_contract",
+            "finish"
+          ]
+        },
+        {
+          "id": "H25",
+          "difficulty": "advanced",
+          "status": "verified",
+          "answered": true,
+          "correct": true,
+          "queries": 1,
+          "latency_ms": 64.73,
+          "message": "190 qualifying orders.",
+          "claims": 1,
+          "trace": [
+            "plan",
+            "resolve_metric",
+            "list_tables",
+            "inspect_schema",
+            "query_components",
+            "verify_grain_and_values",
+            "compute",
+            "validate_claims",
+            "skip_chart",
+            "finish"
+          ],
+          "table": {
+            "columns": [
+              "qualified"
+            ],
+            "rows": [
+              [
+                190
+              ]
+            ],
+            "sources": [
+              [
+                0
+              ]
+            ],
+            "formula": "amount"
+          },
+          "evidence": [
+            [
+              190
+            ]
+          ],
+          "sql": "SELECT COUNT(*) AS amount FROM (SELECT o.order_id FROM orders AS o JOIN order_items AS x ON x.order_id = o.order_id WHERE EXTRACT(YEAR FROM o.order_purchase_timestamp) = 2017 AND o.order_status = 'delivered' GROUP BY o.order_id HAVING COUNT(DISTINCT x.product_id) >= 3) AS eligible",
+          "answer": {
+            "answer": "190 qualifying orders.",
+            "findings": [],
+            "claims": [
+              {
+                "label": "Qualifying orders",
+                "value": 190,
+                "unit": "count",
+                "result_row": 0,
+                "evidence_rows": [
+                  0
+                ]
+              }
+            ],
+            "source_tables": [
+              "order_items",
+              "orders"
+            ],
+            "assumptions": [
+              "Order status is delivered.",
+              "Purchase year 2017.",
+              "At least 3 distinct products per order."
+            ],
+            "limitations": []
+          }
+        },
+        {
+          "id": "H26",
+          "difficulty": "advanced",
+          "status": "verified",
+          "answered": true,
+          "correct": true,
+          "queries": 1,
+          "latency_ms": 44.38,
+          "message": "251 qualifying orders.",
+          "claims": 1,
+          "trace": [
+            "plan",
+            "resolve_metric",
+            "list_tables",
+            "inspect_schema",
+            "query_components",
+            "verify_grain_and_values",
+            "compute",
+            "validate_claims",
+            "skip_chart",
+            "finish"
+          ],
+          "table": {
+            "columns": [
+              "qualified"
+            ],
+            "rows": [
+              [
+                251
+              ]
+            ],
+            "sources": [
+              [
+                0
+              ]
+            ],
+            "formula": "amount"
+          },
+          "evidence": [
+            [
+              251
+            ]
+          ],
+          "sql": "SELECT COUNT(*) AS amount FROM (SELECT o.order_id FROM orders AS o JOIN order_payments AS p ON p.order_id = o.order_id WHERE EXTRACT(YEAR FROM o.order_purchase_timestamp) = 2017 AND EXTRACT(MONTH FROM o.order_purchase_timestamp) IN (4, 5, 6) AND o.order_status = 'delivered' GROUP BY o.order_id HAVING COUNT(DISTINCT p.payment_type) >= 2) AS eligible",
+          "answer": {
+            "answer": "251 qualifying orders.",
+            "findings": [],
+            "claims": [
+              {
+                "label": "Qualifying orders",
+                "value": 251,
+                "unit": "count",
+                "result_row": 0,
+                "evidence_rows": [
+                  0
+                ]
+              }
+            ],
+            "source_tables": [
+              "order_payments",
+              "orders"
+            ],
+            "assumptions": [
+              "Order status is delivered.",
+              "Purchase year 2017, months 4, 5, 6.",
+              "At least 2 distinct payment types per order."
+            ],
+            "limitations": []
+          }
+        },
+        {
+          "id": "H27",
+          "difficulty": "advanced",
+          "status": "verified",
+          "answered": true,
+          "correct": true,
+          "queries": 1,
+          "latency_ms": 61.34,
+          "message": "Average qualifying order value was BRL 213.27.",
+          "claims": 1,
+          "trace": [
+            "plan",
+            "resolve_metric",
+            "list_tables",
+            "inspect_schema",
+            "query_components",
+            "verify_grain_and_values",
+            "compute",
+            "validate_claims",
+            "skip_chart",
+            "finish"
+          ],
+          "table": {
+            "columns": [
+              "qualified_aov"
+            ],
+            "rows": [
+              [
+                "213.27"
+              ]
+            ],
+            "sources": [
+              [
+                0
+              ]
+            ],
+            "formula": "amount / observations"
+          },
+          "evidence": [
+            [
+              "51610.22",
+              242
+            ]
+          ],
+          "sql": "SELECT SUM(price) AS amount, COUNT(DISTINCT order_id) AS observations FROM order_items WHERE order_id IN (SELECT o.order_id FROM orders AS o JOIN order_items AS x ON x.order_id = o.order_id WHERE EXTRACT(YEAR FROM o.order_purchase_timestamp) = 2018 AND EXTRACT(MONTH FROM o.order_purchase_timestamp) IN (1, 2, 3) AND o.order_status = 'delivered' GROUP BY o.order_id HAVING COUNT(DISTINCT x.seller_id) >= 2)",
+          "answer": {
+            "answer": "Average qualifying order value was BRL 213.27.",
+            "findings": [],
+            "claims": [
+              {
+                "label": "Average qualifying order value",
+                "value": "213.27",
+                "unit": "BRL",
+                "result_row": 0,
+                "evidence_rows": [
+                  0
+                ]
+              }
+            ],
+            "source_tables": [
+              "order_items",
+              "orders"
+            ],
+            "assumptions": [
+              "Order status is delivered.",
+              "Purchase year 2018, months 1, 2, 3.",
+              "At least 2 distinct sellers per order.",
+              "Delivered item prices exclude freight."
+            ],
+            "limitations": [
+              "The snapshot has partial boundary years."
+            ]
+          }
+        },
+        {
+          "id": "H28",
+          "difficulty": "advanced",
+          "status": "verified",
+          "answered": true,
+          "correct": true,
+          "queries": 1,
+          "latency_ms": 39.8,
+          "message": "Item revenue share of the top 7 sellers was 11.20%.",
+          "claims": 1,
+          "trace": [
+            "plan",
+            "resolve_metric",
+            "list_tables",
+            "inspect_schema",
+            "query_components",
+            "verify_grain_and_values",
+            "compute",
+            "validate_claims",
+            "skip_chart",
+            "finish"
+          ],
+          "table": {
+            "columns": [
+              "share"
+            ],
+            "rows": [
+              [
+                "11.20"
+              ]
+            ],
+            "sources": [
+              [
+                0
+              ]
+            ],
+            "formula": "100 × amount / total"
+          },
+          "evidence": [
+            [
+              "97176.63",
+              "867953.46"
+            ]
+          ],
+          "sql": "WITH totals AS (SELECT x.seller_id AS label, SUM(x.price) AS revenue FROM orders AS o JOIN order_items AS x ON x.order_id = o.order_id WHERE EXTRACT(YEAR FROM o.order_purchase_timestamp) = 2018 AND EXTRACT(MONTH FROM o.order_purchase_timestamp) IN (7) AND o.order_status = 'delivered' GROUP BY 1), leaders AS (SELECT revenue FROM totals WHERE label IS NOT NULL ORDER BY revenue DESC, label LIMIT 7) SELECT SUM(revenue) AS amount, (SELECT SUM(revenue) FROM totals) AS total FROM leaders",
+          "answer": {
+            "answer": "Item revenue share of the top 7 sellers was 11.20%.",
+            "findings": [],
+            "claims": [
+              {
+                "label": "Item revenue share of the top 7 sellers",
+                "value": "11.20",
+                "unit": "%",
+                "result_row": 0,
+                "evidence_rows": [
+                  0
+                ]
+              }
+            ],
+            "source_tables": [
+              "order_items",
+              "orders"
+            ],
+            "assumptions": [
+              "Order status is delivered.",
+              "Purchase year 2018, months 7.",
+              "The denominator includes all delivered item prices, including unnamed items.",
+              "Delivered item prices exclude freight."
+            ],
+            "limitations": [
+              "The snapshot has partial boundary years."
+            ]
+          }
+        },
+        {
+          "id": "H29",
+          "difficulty": "advanced",
+          "status": "clarify",
+          "answered": false,
+          "correct": false,
+          "queries": 0,
+          "latency_ms": 0.68,
+          "message": "I can compare delivery duration and order review score using Pearson correlation.",
+          "claims": 0,
+          "trace": [
+            "plan",
+            "finish"
+          ]
+        },
+        {
+          "id": "H30",
+          "difficulty": "advanced",
+          "status": "verified",
+          "answered": true,
+          "correct": true,
+          "queries": 1,
+          "latency_ms": 64.2,
+          "message": "Item revenue growth in 2017-12 was -26.50%.",
+          "claims": 3,
+          "trace": [
+            "plan",
+            "resolve_metric",
+            "list_tables",
+            "inspect_schema",
+            "query_components",
+            "verify_grain_and_values",
+            "compute",
+            "validate_claims",
+            "chart",
+            "finish"
+          ],
+          "table": {
+            "columns": [
+              "month",
+              "growth_pct"
+            ],
+            "rows": [
+              [
+                "2017-10",
+                "6.73"
+              ],
+              [
+                "2017-11",
+                "52.37"
+              ],
+              [
+                "2017-12",
+                "-26.50"
+              ]
+            ],
+            "sources": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ]
+            ],
+            "formula": "100 × (current amount − previous calendar month amount) / previous amount"
+          },
+          "evidence": [
+            [
+              "2017-09",
+              "607399.67",
+              4737
+            ],
+            [
+              "2017-10",
+              "648247.65",
+              5214
+            ],
+            [
+              "2017-11",
+              "987765.37",
+              8475
+            ],
+            [
+              "2017-12",
+              "726033.19",
+              6187
+            ]
+          ],
+          "sql": "SELECT TO_CHAR(o.order_purchase_timestamp, 'YYYY-MM') AS bucket, SUM(x.price) AS amount, COUNT(*) AS observations FROM orders AS o JOIN order_items AS x ON x.order_id = o.order_id WHERE o.order_status = 'delivered' AND TO_CHAR(o.order_purchase_timestamp, 'YYYY-MM') IN ('2017-09', '2017-10', '2017-11', '2017-12') GROUP BY 1 ORDER BY 1",
+          "answer": {
+            "answer": "Item revenue growth in 2017-12 was -26.50%.",
+            "findings": [
+              "Highest observed value in this selection was 52.37% (2017-11).",
+              "Lowest observed value in this selection was -26.50% (2017-12)."
+            ],
+            "claims": [
+              {
+                "label": "2017-10",
+                "value": "6.73",
+                "unit": "%",
+                "result_row": 0,
+                "evidence_rows": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "label": "2017-11",
+                "value": "52.37",
+                "unit": "%",
+                "result_row": 1,
+                "evidence_rows": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "label": "2017-12",
+                "value": "-26.50",
+                "unit": "%",
+                "result_row": 2,
+                "evidence_rows": [
+                  2,
+                  3
+                ]
+              }
+            ],
+            "source_tables": [
+              "order_items",
+              "orders"
+            ],
+            "assumptions": [
+              "Order status is delivered.",
+              "Item prices exclude freight and use the purchase date.",
+              "Purchase years 2017, calendar months 10, 11, 12."
+            ],
+            "limitations": []
+          }
+        },
+        {
+          "id": "H31",
+          "difficulty": "advanced",
+          "status": "verified",
+          "answered": true,
+          "correct": true,
+          "queries": 1,
+          "latency_ms": 91.26,
+          "message": "Delivered customer retention was 0.43%.",
+          "claims": 1,
+          "trace": [
+            "plan",
+            "resolve_metric",
+            "list_tables",
+            "inspect_schema",
+            "query_components",
+            "verify_grain_and_values",
+            "compute",
+            "validate_claims",
+            "skip_chart",
+            "finish"
+          ],
+          "table": {
+            "columns": [
+              "retention_pct"
+            ],
+            "rows": [
+              [
+                "0.43"
+              ]
+            ],
+            "sources": [
+              [
+                0
+              ]
+            ],
+            "formula": "100 × amount / observations"
+          },
+          "evidence": [
+            [
+              7,
+              1628
+            ]
+          ],
+          "sql": "SELECT COUNT(*) FILTER(WHERE returned = 1) AS amount, COUNT(*) AS observations FROM (SELECT c.customer_unique_id, MAX(CASE WHEN TO_CHAR(o.order_purchase_timestamp, 'YYYY-MM') = '2017-06' THEN 1 ELSE 0 END) AS returned FROM orders AS o JOIN customers AS c ON c.customer_id = o.customer_id WHERE o.order_status = 'delivered' GROUP BY c.customer_unique_id HAVING TO_CHAR(MIN(o.order_purchase_timestamp), 'YYYY-MM') = '2017-02') AS cohort",
+          "answer": {
+            "answer": "Delivered customer retention was 0.43%.",
+            "findings": [],
+            "claims": [
+              {
+                "label": "Delivered customer retention",
+                "value": "0.43",
+                "unit": "%",
+                "result_row": 0,
+                "evidence_rows": [
+                  0
+                ]
+              }
+            ],
+            "source_tables": [
+              "customers",
+              "orders"
+            ],
+            "assumptions": [
+              "Order status is delivered.",
+              "First delivered purchase in 2017-02, another in 2017-06.",
+              "A person is represented by customer_unique_id."
+            ],
+            "limitations": [
+              "The snapshot has sparse boundary months and partial first and last years."
+            ]
+          }
+        },
+        {
+          "id": "H32",
+          "difficulty": "advanced",
+          "status": "verified",
+          "answered": true,
+          "correct": true,
+          "queries": 1,
+          "latency_ms": 126.77,
+          "message": "712e6ed8aa4aa1fa65dab41fed5737e4 had the highest late delivery rate in this selection (25.49%).",
+          "claims": 3,
+          "trace": [
+            "plan",
+            "resolve_metric",
+            "list_tables",
+            "inspect_schema",
+            "query_components",
+            "verify_grain_and_values",
+            "compute",
+            "validate_claims",
+            "chart",
+            "finish"
+          ],
+          "table": {
+            "columns": [
+              "seller",
+              "late_pct"
+            ],
+            "rows": [
+              [
+                "712e6ed8aa4aa1fa65dab41fed5737e4",
+                "25.49"
+              ],
+              [
+                "8160255418d5aaa7dbdc9f4c64ebda44",
+                "25.00"
+              ],
+              [
+                "dd7ddc04e1b6c2c614352b383efe2d36",
+                "16.95"
+              ]
+            ],
+            "sources": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ]
+            ],
+            "formula": "100 × amount / observations"
+          },
+          "evidence": [
+            [
+              "712e6ed8aa4aa1fa65dab41fed5737e4",
+              13,
+              51
+            ],
+            [
+              "8160255418d5aaa7dbdc9f4c64ebda44",
+              28,
+              112
+            ],
+            [
+              "dd7ddc04e1b6c2c614352b383efe2d36",
+              10,
+              59
+            ]
+          ],
+          "sql": "SELECT x.attr AS bucket, COUNT(*) FILTER(WHERE CAST(o.order_delivered_customer_date AS DATE) > CAST(o.order_estimated_delivery_date AS DATE)) AS amount, COUNT(*) AS observations FROM orders AS o JOIN (SELECT DISTINCT j.order_id, j.seller_id AS attr FROM order_items AS j WHERE j.seller_id IS NOT NULL) AS x ON x.order_id = o.order_id WHERE o.order_status = 'delivered' AND EXTRACT(YEAR FROM o.order_purchase_timestamp) = 2017 AND o.order_delivered_customer_date IS NOT NULL AND o.order_estimated_delivery_date IS NOT NULL GROUP BY 1 HAVING COUNT(DISTINCT o.order_id) >= 50 ORDER BY CAST((COUNT(*) FILTER(WHERE CAST(o.order_delivered_customer_date AS DATE) > CAST(o.order_estimated_delivery_date AS DATE))) AS DECIMAL) / NULLIF(COUNT(*), 0) DESC, 1 LIMIT 3",
+          "answer": {
+            "answer": "712e6ed8aa4aa1fa65dab41fed5737e4 had the highest late delivery rate in this selection (25.49%).",
+            "findings": [
+              "Highest observed value in this selection was 25.49% (712e6ed8aa4aa1fa65dab41fed5737e4).",
+              "Lowest observed value in this selection was 16.95% (dd7ddc04e1b6c2c614352b383efe2d36)."
+            ],
+            "claims": [
+              {
+                "label": "712e6ed8aa4aa1fa65dab41fed5737e4",
+                "value": "25.49",
+                "unit": "%",
+                "result_row": 0,
+                "evidence_rows": [
+                  0
+                ]
+              },
+              {
+                "label": "8160255418d5aaa7dbdc9f4c64ebda44",
+                "value": "25.00",
+                "unit": "%",
+                "result_row": 1,
+                "evidence_rows": [
+                  1
+                ]
+              },
+              {
+                "label": "dd7ddc04e1b6c2c614352b383efe2d36",
+                "value": "16.95",
+                "unit": "%",
+                "result_row": 2,
+                "evidence_rows": [
+                  2
+                ]
+              }
+            ],
+            "source_tables": [
+              "order_items",
+              "orders"
+            ],
+            "assumptions": [
+              "Order status is delivered.",
+              "At least 50 distinct eligible orders per group.",
+              "Only deliveries with the required dates are included.",
+              "Late means after the promised calendar date. On time includes the promised date.",
+              "Purchase years 2017."
+            ],
+            "limitations": [
+              "Only the requested ranked subset is shown."
+            ]
+          }
+        },
+        {
+          "id": "H33",
+          "difficulty": "advanced",
+          "status": "verified",
+          "answered": true,
+          "correct": true,
+          "queries": 1,
+          "latency_ms": 52.01,
+          "message": "construcao_ferramentas_construcao had the highest item revenue growth in this selection (24,184.27%).",
+          "claims": 3,
+          "trace": [
+            "plan",
+            "resolve_metric",
+            "list_tables",
+            "inspect_schema",
+            "query_components",
+            "verify_grain_and_values",
+            "compute",
+            "validate_claims",
+            "chart",
+            "finish"
+          ],
+          "table": {
+            "columns": [
+              "category",
+              "growth_pct"
+            ],
+            "rows": [
+              [
+                "construcao_ferramentas_construcao",
+                "24184.27"
+              ],
+              [
+                "agro_industria_e_comercio",
+                "6194.67"
+              ],
+              [
+                "eletrodomesticos",
+                "3052.44"
+              ]
+            ],
+            "sources": [
+              [
+                16
+              ],
+              [
+                0
+              ],
+              [
+                19
+              ]
+            ],
+            "formula": "100 × (comparison_amount − base_amount) / base_amount"
+          },
+          "evidence": [
+            [
+              "agro_industria_e_comercio",
+              "81.99",
+              "5161.00"
+            ],
+            [
+              "alimentos",
+              "2412.66",
+              "1559.90"
+            ],
+            [
+              "alimentos_bebidas",
+              "85.80",
+              "2350.77"
+            ],
+            [
+              "artes",
+              "174.60",
+              "461.50"
+            ],
+            [
+              "audio",
+              "1134.77",
+              "10606.69"
+            ],
+            [
+              "automotivo",
+              "13272.93",
+              "44081.96"
+            ],
+            [
+              "bebes",
+              "3592.28",
+              "40818.75"
+            ],
+            [
+              "bebidas",
+              "463.87",
+              "962.70"
+            ],
+            [
+              "beleza_saude",
+              "25652.45",
+              "84488.57"
+            ],
+            [
+              "brinquedos",
+              "12339.57",
+              "22817.55"
+            ],
+            [
+              "cama_mesa_banho",
+              "25120.02",
+              "67786.35"
+            ],
+            [
+              "casa_conforto",
+              "2123.40",
+              "2522.38"
+            ],
+            [
+              "casa_conforto_2",
+              "342.88",
+              "34.99"
+            ],
+            [
+              "casa_construcao",
+              "591.96",
+              "5250.51"
+            ],
+            [
+              "climatizacao",
+              "4103.81",
+              "2507.68"
+            ],
+            [
+              "consoles_games",
+              "9834.04",
+              "11826.22"
+            ],
+            [
+              "construcao_ferramentas_construcao",
+              "38.90",
+              "9446.58"
+            ],
+            [
+              "cool_stuff",
+              "20583.33",
+              "37791.24"
+            ],
+            [
+              "dvds_blu_ray",
+              "453.70",
+              "49.80"
+            ],
+            [
+              "eletrodomesticos",
+              "313.30",
+              "9876.59"
+            ],
+            [
+              "eletrodomesticos_2",
+              "500.90",
+              "5648.20"
+            ],
+            [
+              "eletronicos",
+              "3986.00",
+              "12394.51"
+            ],
+            [
+              "eletroportateis",
+              "11171.06",
+              "13952.18"
+            ],
+            [
+              "esporte_lazer",
+              "25472.89",
+              "81656.96"
+            ],
+            [
+              "fashion_bolsas_e_acessorios",
+              "4786.36",
+              "10096.51"
+            ],
+            [
+              "fashion_calcados",
+              "1515.00",
+              "1053.10"
+            ],
+            [
+              "fashion_esporte",
+              "39.90",
+              "89.90"
+            ],
+            [
+              "fashion_roupa_feminina",
+              "19.90",
+              "119.96"
+            ],
+            [
+              "fashion_underwear_e_moda_praia",
+              "394.14",
+              "289.40"
+            ],
+            [
+              "ferramentas_jardim",
+              "23508.76",
+              "26773.88"
+            ],
+            [
+              "industria_comercio_e_negocios",
+              "238.00",
+              "2922.45"
+            ],
+            [
+              "informatica_acessorios",
+              "28078.80",
+              "84708.39"
+            ],
+            [
+              "instrumentos_musicais",
+              "1667.33",
+              "8931.40"
+            ],
+            [
+              "livros_interesse_geral",
+              "2533.96",
+              "1691.94"
+            ],
+            [
+              "livros_tecnicos",
+              "75.00",
+              "913.47"
+            ],
+            [
+              "malas_acessorios",
+              "5924.01",
+              "5851.77"
+            ],
+            [
+              "market_place",
+              "1808.59",
+              "1548.74"
+            ],
+            [
+              "moveis_cozinha_area_de_servico_jantar_e_jardim",
+              "113.98",
+              "2842.66"
+            ],
+            [
+              "moveis_decoracao",
+              "22133.47",
+              "51319.97"
+            ],
+            [
+              "moveis_escritorio",
+              "10793.85",
+              "30861.64"
+            ],
+            [
+              "moveis_sala",
+              "3324.00",
+              "3521.87"
+            ],
+            [
+              "musica",
+              "27.99",
+              "323.97"
+            ],
+            [
+              "papelaria",
+              "5902.62",
+              "12993.74"
+            ],
+            [
+              "perfumaria",
+              "19608.14",
+              "20081.88"
+            ],
+            [
+              "pet_shop",
+              "8240.06",
+              "13400.21"
+            ],
+            [
+              "relogios_presentes",
+              "24892.38",
+              "95661.18"
+            ],
+            [
+              "sinalizacao_e_seguranca",
+              "75.00",
+              "921.90"
+            ],
+            [
+              "tablets_impressao_imagem",
+              "495.00",
+              "259.29"
+            ],
+            [
+              "telefonia",
+              "7877.12",
+              "24759.43"
+            ],
+            [
+              "telefonia_fixa",
+              "1333.45",
+              "1930.59"
+            ],
+            [
+              "utilidades_domesticas",
+              "12906.96",
+              "35052.12"
+            ]
+          ],
+          "sql": "SELECT p.product_category_name AS bucket, SUM(x.price) FILTER(WHERE EXTRACT(YEAR FROM o.order_purchase_timestamp) = 2017) AS base_amount, SUM(x.price) FILTER(WHERE EXTRACT(YEAR FROM o.order_purchase_timestamp) = 2018) AS comparison_amount FROM orders AS o JOIN order_items AS x ON x.order_id = o.order_id JOIN products AS p ON p.product_id = x.product_id WHERE o.order_status = 'delivered' AND TO_CHAR(o.order_purchase_timestamp, 'YYYY-MM') IN ('2017-03', '2018-03') AND p.product_category_name IS NOT NULL GROUP BY 1 HAVING SUM(x.price) FILTER(WHERE EXTRACT(YEAR FROM o.order_purchase_timestamp) = 2017) > 0 AND SUM(x.price) FILTER(WHERE EXTRACT(YEAR FROM o.order_purchase_timestamp) = 2018) > 0 ORDER BY 1",
+          "answer": {
+            "answer": "construcao_ferramentas_construcao had the highest item revenue growth in this selection (24,184.27%).",
+            "findings": [
+              "Highest observed value in this selection was 24,184.27% (construcao_ferramentas_construcao).",
+              "Lowest observed value in this selection was 3,052.44% (eletrodomesticos)."
+            ],
+            "claims": [
+              {
+                "label": "construcao_ferramentas_construcao",
+                "value": "24184.27",
+                "unit": "%",
+                "result_row": 0,
+                "evidence_rows": [
+                  16
+                ]
+              },
+              {
+                "label": "agro_industria_e_comercio",
+                "value": "6194.67",
+                "unit": "%",
+                "result_row": 1,
+                "evidence_rows": [
+                  0
+                ]
+              },
+              {
+                "label": "eletrodomesticos",
+                "value": "3052.44",
+                "unit": "%",
+                "result_row": 2,
+                "evidence_rows": [
+                  19
+                ]
+              }
+            ],
+            "source_tables": [
+              "order_items",
+              "orders",
+              "products"
+            ],
+            "assumptions": [
+              "Order status is delivered.",
+              "Item prices exclude freight and use the purchase date.",
+              "Each group has positive revenue in both periods.",
+              "Unnamed product categories are excluded.",
+              "Purchase years 2017, 2018, calendar months 3."
+            ],
+            "limitations": [
+              "The snapshot has sparse boundary months and partial first and last years.",
+              "Only the requested ranked subset is shown."
+            ]
+          }
+        },
+        {
+          "id": "H34",
+          "difficulty": "advanced",
+          "status": "verified",
+          "answered": true,
+          "correct": true,
+          "queries": 1,
+          "latency_ms": 38.88,
+          "message": "The data show 62 sellers meeting the order threshold.",
+          "claims": 1,
+          "trace": [
+            "plan",
+            "resolve_metric",
+            "list_tables",
+            "inspect_schema",
+            "query_components",
+            "verify_grain_and_values",
+            "compute",
+            "validate_claims",
+            "skip_chart",
+            "finish"
+          ],
+          "table": {
+            "columns": [
+              "sellers"
+            ],
+            "rows": [
+              [
+                62
+              ]
+            ],
+            "sources": [
+              [
+                0
+              ]
+            ],
+            "formula": "amount"
+          },
+          "evidence": [
+            [
+              62,
+              1351
+            ]
+          ],
+          "sql": "SELECT COUNT(*) FILTER(WHERE purchases >= 65) AS amount, COUNT(*) AS observations FROM (SELECT x.seller_id, COUNT(DISTINCT o.order_id) AS purchases FROM orders AS o JOIN order_items AS x ON x.order_id = o.order_id WHERE o.order_status = 'delivered' AND TO_CHAR(o.order_purchase_timestamp, 'YYYY-MM') IN ('2018-01', '2018-02', '2018-03') GROUP BY x.seller_id) AS entity_orders",
+          "answer": {
+            "answer": "The data show 62 sellers meeting the order threshold.",
+            "findings": [],
+            "claims": [
+              {
+                "label": "Sellers meeting the order threshold",
+                "value": 62,
+                "unit": "count",
+                "result_row": 0,
+                "evidence_rows": [
+                  0
+                ]
+              }
+            ],
+            "source_tables": [
+              "order_items",
+              "orders"
+            ],
+            "assumptions": [
+              "Order status is delivered.",
+              "Each eligible seller has at least 65 distinct orders.",
+              "Purchase years 2018, calendar months 1, 2, 3."
+            ],
+            "limitations": [
+              "The snapshot has sparse boundary months and partial first and last years."
+            ]
+          }
+        },
+        {
+          "id": "H35",
+          "difficulty": "advanced",
+          "status": "clarify",
+          "answered": false,
+          "correct": false,
+          "queries": 0,
+          "latency_ms": 0.67,
+          "message": "Choose one quarter or a range of months.",
+          "claims": 0,
+          "trace": [
+            "plan",
+            "finish"
+          ]
+        },
+        {
+          "id": "H36",
+          "difficulty": "advanced",
+          "status": "unverified",
+          "answered": false,
+          "correct": false,
+          "queries": 0,
+          "latency_ms": 0.9,
+          "message": "I could not verify all the requested details. Try one measure with a purchase period or grouping.",
+          "claims": 0,
+          "trace": [
+            "plan",
+            "no_metric_contract",
+            "finish"
+          ]
+        }
+      ]
+    }
+  }
+}

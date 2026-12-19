@@ -1,0 +1,19 @@
+{
+  "orders": "Total orders = count of orders, all statuses unless specified.",
+  "customers": "Unique customers = distinct customers.customer_unique_id. orders.customer_id joins customers.customer_id and identifies an order-specific record.",
+  "gmv": "Item revenue (GMV, BRL) = sum of order_items.price on orders with order_status = 'delivered'. Exclude freight_value. GMV is not profit.",
+  "freight": "Freight (BRL) = sum of order_items.freight_value for the specified orders.",
+  "payments": "Total payment value (BRL) = sum of order_payments.payment_value, all payment records unless filtered. Never multiply by installments.",
+  "aov": "Average order value (AOV) = delivered item revenue divided by distinct delivered order IDs with items.",
+  "monthly": "Monthly revenue = delivered item revenue grouped by purchase month (order_purchase_timestamp), using calendar months and half-open date ranges.",
+  "growth": "Revenue growth % = 100.0 * (current - previous) / previous over comparable periods. Return NULL for a missing or zero base.",
+  "repeat": "Repeat customer rate % = 100.0 * people with at least two distinct orders / people with any order in the period, all statuses unless specified.",
+  "cancellation": "Cancellation rate % = 100.0 * orders with order_status = 'canceled' / all orders.",
+  "reviews": "Average review score = arithmetic mean of review_score across review rows unless the question specifies equal weight per order.",
+  "duration": "Average delivery duration in days = mean elapsed seconds from purchase to customer delivery / 86400. Use delivered orders with actual delivery recorded.",
+  "late": "Late delivery rate % = 100.0 * delivered orders with actual customer delivery DATE strictly after estimated delivery DATE / delivered orders with both dates. Ignore time of day.",
+  "categories": "Category performance = delivered item revenue grouped by products.product_category_name. Exclude NULL labels for named rankings. For English labels left join product_category_name_translation and fall back to the original label.",
+  "sellers": "Seller performance = delivered item revenue and distinct delivered orders attributed to each order_items.seller_id.",
+  "retention": "Monthly retention % = share of people in a first delivered purchase month cohort purchasing again in the specified later calendar month. Count people once per month and omit unobserved months.",
+  "coverage": "Purchases span Sep 2016 to Oct 2018 with sparse boundary months. Use Jan-Jul in both years for 2017 vs 2018 unless specified."
+}
