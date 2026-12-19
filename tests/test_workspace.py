@@ -98,3 +98,41 @@ def test_expiry(monkeypatch):
             ).status_code
             == 401
         )
+
+
+def test_cloud_proposal_is_only_a_plan(monkeypatch):
+    from workspace import agent
+
+    class FakeResponse:
+        def raise_for_status(self):
+            pass
+
+        def json(self):
+            return {
+                "candidates": [
+                    {
+                        "content": {
+                            "parts": [
+                                {
+                                    "text": '{"operation":"sum","metric":"revenue","group":"category"}'
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+
+    def propose(*args, **kwargs):
+        import json
+
+        payload = json.loads(kwargs["json"]["contents"][0]["parts"][0]["text"])
+        assert set(payload) == {"schema", "question", "previous"}
+        assert "Notebook" not in str(payload)
+        return FakeResponse()
+
+    monkeypatch.setenv("GEMINI_FREE_ONLY", "1")
+    monkeypatch.setenv("GEMINI_API_KEY", "test")
+    monkeypatch.setattr(agent.httpx, "post", propose)
+    r = analyse(sample("sales"), "Total revenue by category", cloud=True)
+    assert "Gemini tool proposal" in r["steps"]
+    assert r["rows"][0] == {"category": "Tech", "sum revenue": 111165}

@@ -196,7 +196,7 @@ def proposal(s):
         "previous": s["previous"].model_dump() if s.get("previous") else None,
     }
     r = httpx.post(
-        "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent",
+        "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent",
         headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"]},
         json={
             "system_instruction": {
@@ -211,13 +211,13 @@ def proposal(s):
             "generationConfig": {
                 "responseMimeType": "application/json",
                 "temperature": 0,
-                "maxOutputTokens": 512,
+                "maxOutputTokens": 768,
             },
         },
         timeout=7,
     )
     r.raise_for_status()
-    return Plan.model_validate_json(r.json()["candidates"][0]["content"]["parts"][0]["text"])
+    return Plan.model_validate_json(r.json()["candidates"][0]["content"]["parts"][-1]["text"])
 
 
 def plan(s):

@@ -1,6 +1,6 @@
 # What an Olist row represents
 
-All counts below come from the downloaded snapshot. [File hashes and per-column null counts](../reports/evaluation/data_quality.json) and [the schema declaration](../src/analyst/database/schema.py) document the physical layout and types. The SQL schema is `bi`. The raw CSV column names and order are retained.
+All counts below come from the downloaded snapshot. The locally generated `data/processed/quality.json` and [the schema declaration](../src/analyst/database/schema.py) document the physical layout and types. The SQL schema is `bi`. The raw CSV column names and order are retained.
 
 | Table | Rows | One row | Primary key | Foreign keys |
 |---|---:|---|---|---|

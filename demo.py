@@ -156,6 +156,7 @@ class Question(BaseModel):
 def health():
     return {
         "ready": True,
+        "planner_model": "gemini-3.1-flash-lite",
         "gemini": bool(os.getenv("GEMINI_API_KEY") and os.getenv("GEMINI_FREE_ONLY") == "1"),
     }
 

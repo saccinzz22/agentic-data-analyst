@@ -1,6 +1,6 @@
 # Local application and API
 
-[Setup and launch](../README.md#launch-the-application) · [Model and query budgets](phase2.md) · [Business definitions](data_dictionary.md)
+[Setup and launch](../README.md#separate-local-postgresql-lab) · [Business definitions](data_dictionary.md)
 
 The Python package under `src/analyst` and the root dependency lock reproduce the original studies. The application installs that package into a second uv environment and runs the [extended analyst](../insights/agent.py) from the repository root. The original CLI continues to use the earlier verified graph.
 
@@ -80,10 +80,10 @@ The reader verifies the role before use, checks keys and column names on selecte
 
 Structured application events go to Uvicorn logging. Each includes the request ID returned in `X-Request-ID`, route, HTTP and workflow status, model, stage names, validation summary, query and retry counts, SQL duration, total time and usage. SQL timings reflect recorded analytical executions, excluding schema inspection. Retry count covers provider attempts after the first, including transport retries. Questions, session IDs, returned rows, private model reasoning and credentials are excluded. Disable Uvicorn access logging as shown in the README. Redirect output to a private ignored file if desired. Evaluation evidence and operational logs have different sensitivity and retention needs.
 
-The [manifest](../api/report_manifest.json) detects changes to the artifacts served by [the report reader](../api/reports.py). It cannot establish authorship if both files and manifest are replaced. Use the offline replay for numerical verification. The analysis path does not read reference answers.
+The [manifest](../api/report_manifest.json) detects changes to the artifacts served by [the report reader](../api/reports.py). It cannot establish authorship if both files and manifest are replaced. The public release includes selected study outputs. Raw replay traces stay outside this release. The analysis path does not read reference answers.
 
 ## Operations
 
 If readiness fails, run `uv run python scripts/local_postgres.py status` and `uv run python scripts/inspect_database.py` from the root. Keep the generated reader password and project database paired. For model failures, check `OLLAMA_HOST=127.0.0.1:11435 ollama list` and the configured local model. The default analyst can work while Ollama is stopped. A missing evaluation file requires restoring the matching release artifacts. Regenerating a digest alone would defeat the integrity check.
 
-The app is intended for one local user. Session IDs are context keys, with no authentication. Before exposing any endpoint beyond loopback, require TLS, authenticated identities, per-user session ownership, data authorization, request-size and rate limits, concurrency quotas, log retention controls, origin restrictions and review of SQL and evidence visibility. Multiple workers would need shared, expiring session storage and consistent locking. No public deployment was performed.
+The app is intended for one local user. Session IDs are context keys, with no authentication. Before exposing any endpoint beyond loopback, require TLS, authenticated identities, per-user session ownership, data authorization, request-size and rate limits, concurrency quotas, log retention controls, origin restrictions and review of SQL and evidence visibility. Multiple workers would need shared, expiring session storage and consistent locking. Only the separate CSV workspace is deployed publicly.
