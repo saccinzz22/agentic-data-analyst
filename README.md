@@ -1,8 +1,8 @@
 # Pivot · Agentic data analyst
 
-[Live app](https://agentic-data-analyst-s22.onrender.com) · [API reference](https://agentic-data-analyst-s22.onrender.com/docs) · [Health](https://agentic-data-analyst-s22.onrender.com/health)
+**[Live app](https://agentic-data-analyst-s22.vercel.app)** · [Render mirror](https://agentic-data-analyst-s22.onrender.com) · [API reference](https://agentic-data-analyst-s22.onrender.com/docs) · [Health](https://agentic-data-analyst-s22.onrender.com/health)
 
-The free service sleeps when idle. Allow about a minute for the first request.
+The Vercel dashboard loads independently. The first calculation or search after inactivity can take 60–90 seconds while the free Render API wakes up.
 
 A question like “Which product generated the highest revenue?” requires choosing the measure, grouping the rows, sorting the totals and checking the result. Pivot turns that question into a typed plan and runs it against a small CSV. Try **Online sales**, **Compare total revenue across categories**, then **Now by region**. Inspect Analysis steps, switch between chart and table, export JSON or reset the session.
 

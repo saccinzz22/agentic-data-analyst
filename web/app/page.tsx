@@ -224,7 +224,12 @@ export default function Page() {
     if (file.current) file.current.value = "";
     if (dataset)
       try {
-        await api("/session", { method: "DELETE", headers: auth });
+        // Finish the deletion even if the user reloads as soon as the form clears.
+        await api("/session", {
+          method: "DELETE",
+          headers: auth,
+          keepalive: true,
+        });
       } catch {
         warn(
           "Cleared on this device. Server data expires automatically within 15 minutes.",
