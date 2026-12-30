@@ -56,22 +56,3 @@ Open http://localhost:8000 or /docs. GET /datasets lists examples. POST /sample 
 Use render.yaml for a single free Python worker with bash build.sh. Apply supabase/001_counts.sql for optional daily event counts. Set SUPABASE_URL and SUPABASE_SERVICE_KEY only on the backend. Optional Gemini 3.1 Flash-Lite planning requires a free project with GEMINI_API_KEY and GEMINI_FREE_ONLY=1. There are eight attempts per process per UTC day, resetting on restart. No credentials belong in the web build. For a separate Vercel frontend deploy web/ with NEXT_PUBLIC_API_URL set to the API origin and set ALLOWED_ORIGINS on the API to the exact frontend origin.
 
 Use non-sensitive data only. Limits are 1 MB, 5,000 rows, 30 columns and 50,000 cells. Sessions expire after 15 minutes or on restart. A periodic sweep frees expired entries. Reset deletes the associated entry. Questions and files stay out of the usage database. Cloud planning is opt-in. The server limits concurrent work, rejects malformed input and allows one repair. Ambiguity, invalid dates and unsupported requests can require clarification. Confirm the displayed plan before relying on a result. Future work includes unit-aware calculations, a blind evaluation and shared expiring storage for multiple workers.
-
-## Separate local PostgreSQL lab
-
-The original Olist analysis path lives in src/analyst, api/, decision/, insights/ and frontend/. It uses a guarded PostgreSQL reader, Streamlit and Plotly. It has a different dataset, API and evaluation. The saved generalization study matched 30/36 with local verification. Its question set and results are included for the lab dashboard. Data and experiment traces stay outside the release.
-
-See [data setup](data/README.md) and [schema](docs/data_dictionary.md). From the repository root, use a separate local environment on macOS.
-
-```sh
-uv sync --locked
-uv sync --project app --locked
-sh scripts/build_postgres.sh
-uv run python scripts/local_postgres.py start
-uv run python scripts/download_data.py
-uv run python scripts/ingest_data.py
-uv run python scripts/inspect_database.py
-uv run --project app --locked python -m uvicorn api.main:app --host 127.0.0.1 --port 8765 --no-access-log
-# In another terminal
-uv run --project app --locked python -m streamlit run frontend/app.py --server.address 127.0.0.1 --server.port 8512
-```
